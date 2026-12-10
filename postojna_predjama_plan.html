@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Postojna Cave & Predjama Castle Plan</title>
+<style>
+  :root{
+    --bg:#f3f1ea; --fg:#2b2822; --muted:#6b665c; --accent:#1f5c4e; --accent-soft:#e3ece7; --line:#dcd7c9;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#1b1d1b; --fg:#ece8df; --muted:#9a958a; --accent:#7fcfb6; --accent-soft:#23312c; --line:#3a3c38; }
+  }
+  *{box-sizing:border-box}
+  body{margin:0; background:var(--bg); color:var(--fg); font-family:'Segoe UI',system-ui,sans-serif; padding:32px 16px;}
+  .wrap{max-width:860px; margin:0 auto; display:flex; flex-direction:column; gap:28px;}
+  .eyebrow{font-family:'Consolas',monospace; font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:var(--muted);}
+  h1{font-size:clamp(28px,5vw,38px); margin:4px 0 6px; font-weight:700;}
+  h2{font-size:21px; margin:0 0 10px; font-weight:700;}
+  .sub{color:var(--muted); font-size:15px; max-width:70ch; margin:0;}
+  .status{display:inline-flex; align-items:center; gap:8px; font-family:'Consolas',monospace; font-size:12px; letter-spacing:.04em; background:var(--accent-soft); color:var(--accent); padding:6px 12px; border-radius:999px; width:fit-content;}
+  .status::before{content:"\25CF"; font-size:10px;}
+  .facts{display:grid; grid-template-columns:repeat(2,1fr); gap:1px; background:var(--line); border:1px solid var(--line); border-radius:10px; overflow:hidden;}
+  .fact{background:var(--bg); padding:14px 16px; min-width:0;}
+  .fact .k{font-family:'Consolas',monospace; font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); margin-bottom:4px;}
+  .fact .v{font-size:15px; line-height:1.4;}
+  @media (max-width:480px){ .facts{grid-template-columns:1fr;} }
+  table.stops{width:100%; border-collapse:collapse; font-size:14px;}
+  table.stops th{text-align:left; font-family:'Consolas',monospace; font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); padding:0 8px 8px 0; border-bottom:1px solid var(--line);}
+  table.stops td{padding:10px 8px 10px 0; border-bottom:1px solid var(--line); vertical-align:top; line-height:1.5;}
+  table.stops tr:last-child td{border-bottom:none;}
+  .options{display:flex; flex-direction:column; gap:14px;}
+  .option{border:1px solid var(--line); border-radius:12px; padding:18px 20px; background:var(--bg); min-width:0;}
+  .option h3{font-size:18px; margin:0 0 6px; font-weight:700;}
+  .option p{margin:0; font-size:14.5px; line-height:1.55;}
+  .option .tag{font-family:'Consolas',monospace; font-size:11px; color:var(--muted); letter-spacing:.04em; margin-top:8px; display:block;}
+  .combo{border-left:3px solid var(--accent); padding:4px 0 4px 16px; font-size:14.5px; line-height:1.65;}
+  .combo b{color:var(--fg);}
+  .note{border-left:3px solid var(--accent); padding:4px 0 4px 16px; font-size:14px; color:var(--muted); line-height:1.6;}
+  .foot{font-family:'Consolas',monospace; font-size:11.5px; color:var(--muted); border-top:1px solid var(--line); padding-top:14px;}
+  a{color:var(--accent); text-decoration-color:var(--line);}
+  .gallery{display:flex; flex-direction:column; gap:14px;}
+  figure{margin:0; display:flex; gap:16px; border:1px solid var(--line); border-radius:12px; overflow:hidden; background:var(--accent-soft); min-width:0;}
+  figure img{width:220px; height:160px; object-fit:cover; display:block; flex:0 0 auto;}
+  figcaption{padding:14px 16px 14px 0; font-size:13.5px; color:var(--fg); line-height:1.5; display:flex; flex-direction:column; justify-content:center; gap:4px;}
+  figcaption .time{font-family:'Consolas',monospace; font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted);}
+  figcaption .desc{color:var(--muted); font-size:13px;}
+  @media (max-width:560px){ figure{flex-direction:column;} figure img{width:100%; height:180px;} figcaption{padding:12px 14px;} }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div>
+    <div class="eyebrow">Day trip &middot; from Ljubljana</div>
+    <h1>Postojna Cave &amp; Predjama Castle</h1>
+    <p class="sub">The standard local pairing &mdash; almost nobody visits Postojna Cave alone. The karst cave system (electric train + guided walk, olms in the "Vivarium") sits ~9km from Predjama Castle, the Renaissance castle built into the mouth of a cliff cave. Both open year-round, every day, including Sundays and holidays.</p>
+  </div>
+
+  <div class="note"><b>Reference site:</b> <a href="https://www.postojnska-jama.eu/en/" target="_blank" rel="noopener">postojnska-jama.eu</a> (cave &amp; Predjama Castle tickets)</div>
+
+  <div class="status">Both sites open daily in winter, incl. Sundays/holidays &mdash; confirm exact tour departure times before the day</div>
+
+  <div class="facts">
+    <div class="fact"><div class="k">Drive from Ljubljana</div><div class="v">&approx;45&ndash;50 min to Postojna Cave; Predjama Castle is a further &approx;15 min</div></div>
+    <div class="fact"><div class="k">Winter hours</div><div class="v">Open daily incl. Sundays/holidays &mdash; reduced winter tour frequency (roughly hourly, not half-hourly); confirm exact Dec/Jan departure times before the day</div></div>
+    <div class="fact"><div class="k">Cave tour length</div><div class="v">&approx;1.5h (1h underground walk/train + waiting)</div></div>
+    <div class="fact"><div class="k">Combo ticket price</div><div class="v">"Two Adventures" package &mdash; &euro;49.90/adult (was &euro;58.90). <b>4 adults &times; &euro;49.90 = &euro;199.60 total.</b> <a href="https://www.postojnska-jama.eu/en/tickets/two-adventures/" target="_blank" rel="noopener">confirm current fare</a></div></div>
+    <div class="fact"><div class="k">Postojna Cave GPS</div><div class="v">45.7831, 14.2016 &mdash; <a href="https://www.google.com/maps?q=45.7831,14.2016" target="_blank" rel="noopener">map</a></div></div>
+    <div class="fact"><div class="k">Predjama Castle GPS</div><div class="v">45.7925, 14.1322 &mdash; <a href="https://www.google.com/maps?q=45.7925,14.1322" target="_blank" rel="noopener">map</a></div></div>
+  </div>
+
+  <div>
+    <h2>Schedule (cave first, castle after)</h2>
+    <p style="font-size:14.5px; line-height:1.6; margin:0 0 10px;">Order matters: do Postojna Cave in the morning when tour slots are freshest, then drive the short ~15 min hop to Predjama Castle for early-mid afternoon, leaving a buffer before winter's early (&approx;16:00&ndash;16:20) sunset for the drive back to Ljubljana.</p>
+    <table class="stops">
+      <tr>
+        <th>Time</th><th>Stop</th>
+      </tr>
+      <tr><td>8:45am</td><td>Depart Ljubljana, drive &approx;45&ndash;50 min to Postojna Cave</td></tr>
+      <tr><td>9:30am</td><td>Arrive Postojna Cave, park, collect tickets (arrive &approx;30 min before tour time)</td></tr>
+      <tr><td>10:00am</td><td>Cave tour: electric train in, guided walk past stalactites/stalagmites, Vivarium (olms), train out &mdash; confirm exact winter departure time on arrival</td></tr>
+      <tr><td>11:30am</td><td>Tour ends, short walk back to car park</td></tr>
+      <tr><td>11:45am</td><td>Drive &approx;15 min to Predjama Castle</td></tr>
+      <tr><td>12:00&ndash;1:00pm</td><td>Predjama Castle self-guided visit (audio guide included) &mdash; cliff-face exterior, interior rooms, castle cave entrance (cave itself closed in winter for bat hibernation)</td></tr>
+      <tr><td>1:00pm</td><td>Lunch/free time near Predjama village, or push straight back</td></tr>
+      <tr><td>2:00pm</td><td>Depart back to Ljubljana, arrive &approx;2:50pm</td></tr>
+    </table>
+  </div>
+
+  <div>
+    <h2>Stops &mdash; tickets &amp; GPS</h2>
+    <table class="stops">
+      <tr>
+        <th>Stop</th><th>Time</th><th>Ticket</th><th>GPS / Map</th>
+      </tr>
+      <tr>
+        <td><b>Postojna Cave</b> &mdash; electric train + guided walk <a href="https://www.postojnska-jama.eu/en/tickets/meet-the-queen-of-caves/" target="_blank" rel="noopener">🔗</a></td>
+        <td>10:00am</td>
+        <td>Solo adult &euro;34.90, or included in "Two Adventures" combo &mdash; confirm exact tour time on arrival</td>
+        <td><a href="https://www.google.com/maps?q=45.7831,14.2016" target="_blank" rel="noopener">45.7831, 14.2016</a></td>
+      </tr>
+      <tr>
+        <td><b>Predjama Castle</b> &mdash; cliff-face castle, self-guided with audio guide <a href="https://www.postojnska-jama.eu/en/predjama-castle/" target="_blank" rel="noopener">🔗</a></td>
+        <td>12:00pm</td>
+        <td>Included in "Two Adventures" combo (audio guide app included; physical audio guide device +&euro;2.90 if wanted). Last entry 30 min before closing</td>
+        <td><a href="https://www.google.com/maps?q=45.7925,14.1322" target="_blank" rel="noopener">45.7925, 14.1322</a></td>
+      </tr>
+      <tr>
+        <td><b>Predjama Cave</b> (under the castle) <br><span style="color:var(--muted)">Closed roughly Oct&ndash;May for bat hibernation &mdash; <b>not available in Dec/Jan</b></span></td>
+        <td>&mdash;</td>
+        <td>Only open June&ndash;Aug (weekday 11:00, weekend/holiday also 13:00 &amp; 16:00 in-season) &mdash; confirm before counting on it</td>
+        <td><a href="https://www.google.com/maps?q=45.7925,14.1322" target="_blank" rel="noopener">45.7925, 14.1322</a></td>
+      </tr>
+    </table>
+  </div>
+
+  <div class="options">
+    <div class="option">
+      <h3>Option A &mdash; dedicated day trip</h3>
+      <p>Treat it as its own half-day out from Ljubljana, back by early-mid afternoon. Leaves the rest of the day free, but doubles up on a day that may already have other Ljubljana activities planned.</p>
+      <span class="tag">From Ljubljana base</span>
+    </div>
+    <div class="option">
+      <h3>Option B &mdash; en route to/from the coast or Lake Bled direction</h3>
+      <p>Postojna sits on the way south/southwest of Ljubljana &mdash; if the route ever extends toward the coast (Piran) or back from it, this pairs naturally as a stopover rather than a there-and-back trip.</p>
+      <span class="tag">Only relevant if the route changes</span>
+    </div>
+  </div>
+
+  <div>
+    <h2>What each stop looks like</h2>
+    <div class="gallery">
+      <figure>
+        <img src="images/postojna_train.jpg" alt="Electric train inside Postojna Cave">
+        <figcaption><span class="time">10:00am</span><b>Postojna Cave train</b><span class="desc">Electric train carries visitors ~2km into the karst system before the guided walking section begins</span></figcaption>
+      </figure>
+      <figure>
+        <img src="images/postojna_interior.jpg" alt="Visitors among stalactites and stalagmites inside Postojna Cave">
+        <figcaption><span class="time">10:15am</span><b>Cave interior formations</b><span class="desc">Stalactites and stalagmites along the guided walking route &mdash; included in the tour</span></figcaption>
+      </figure>
+      <figure>
+        <img src="images/predjama_castle.jpg" alt="Predjama Castle built into a cliff face in Slovenia">
+        <figcaption><span class="time">12:00pm</span><b>Predjama Castle</b><span class="desc">Renaissance castle built directly into the mouth of a cliff cave &mdash; self-guided visit with audio guide</span></figcaption>
+      </figure>
+      <figure>
+        <img src="images/predjama_castle_alt.jpg" alt="Predjama Castle exterior view, Slovenia">
+        <figcaption><span class="time">&mdash;</span><b>Predjama Castle, alternate view</b><span class="desc">Context shot of the cliff setting, not a scheduled stop</span></figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <div>
+    <h2>What most people pair it with</h2>
+    <p class="combo">
+      Postojna Cave and Predjama Castle are almost always visited together &mdash; they're only ~9km apart (&approx;15 min drive) and the official ticket office sells a combined "Two Adventures" ticket that's cheaper than buying each separately (&euro;49.90/adult vs. &euro;34.90 cave-only + castle entry on its own). The standard local day is: cave tour first (morning, when tour slots are freshest), then the short drive to the castle for early afternoon, then back to Ljubljana. Some itineraries extend the day with <b>Škocjan Caves</b> (UNESCO, a further ~30&ndash;40 min away) instead of or in addition to Postojna, but that makes for a very full day and is usually a separate trip rather than a third stop on the same one.
+    </p>
+    <p style="font-size:14.5px; line-height:1.6; margin:10px 0 0;">
+      <b>Ticket &mdash; "Two Adventures" combo (buy at <a href="https://www.postojnska-jama.eu/en/tickets/two-adventures/" target="_blank" rel="noopener">postojnska-jama.eu/tickets/two-adventures</a>):</b>
+    </p>
+    <ul style="font-size:14px; line-height:1.6; margin:6px 0 0; padding-left:20px;">
+      <li>Adult: &euro;58.90 struck through &rarr; &euro;49.90 current. <b>4 adults &times; &euro;49.90 = &euro;199.60 total.</b></li>
+      <li>Student (16&ndash;25): &euro;47.00 &rarr; &euro;39.90</li>
+      <li>Child (6&ndash;15): &euro;35.10 &rarr; &euro;29.90; child up to 5: &euro;2.00</li>
+    </ul>
+    <p style="font-size:14px; line-height:1.6; margin:8px 0 0;">
+      <b>Where to buy:</b> Online in advance at <a href="https://www.postojnska-jama.eu/en/tickets/two-adventures/" target="_blank" rel="noopener">postojnska-jama.eu</a> (official site, covers both the cave and the castle), or at the ticket counters on arrival. Booking ahead for winter is lower-risk than summer but still recommended for the first tour slot of the day. Site does not state when the discounted price ends &mdash; confirm before buying.
+    </p>
+  </div>
+
+  <div class="note">
+    GPS pins are approximate &mdash; confirm exact pins against the linked map before the day. Winter tour departure times run on a reduced schedule vs. summer; confirm the exact Dec 2026 timetable (cave tour slots, castle opening hours) on the official site or by phone before locking the day. The cave under Predjama Castle itself is closed in winter (bat hibernation, roughly Oct&ndash;May) &mdash; only the castle building is visitable in December.
+  </div>
+
+  <div class="foot">Slovenia / Austria Trip &middot; DASHBOARD_v3 plan card &middot; cave train &amp; interior photos via Wikimedia Commons (CC BY-SA 4.0, Bingar1234 / Sebastiaan Broekhoven); castle photos via Wikimedia Commons (CC BY-SA 4.0, Danny Alexander Lettkemann / Sheeba Samuel)</div>
+</div>
+</body>
+</html>

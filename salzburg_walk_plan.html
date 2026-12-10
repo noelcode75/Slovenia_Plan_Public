@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Salzburg Altstadt Walk Plan</title>
+<style>
+  :root{
+    --bg:#f3f1ea; --fg:#2b2822; --muted:#6b665c; --accent:#1f5c4e; --accent-soft:#e3ece7; --line:#dcd7c9;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#1b1d1b; --fg:#ece8df; --muted:#9a958a; --accent:#7fcfb6; --accent-soft:#23312c; --line:#3a3c38; }
+  }
+  *{box-sizing:border-box}
+  body{margin:0; background:var(--bg); color:var(--fg); font-family:'Segoe UI',system-ui,sans-serif; padding:32px 16px;}
+  .wrap{max-width:860px; margin:0 auto; display:flex; flex-direction:column; gap:28px;}
+  .eyebrow{font-family:'Consolas',monospace; font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:var(--muted);}
+  h1{font-size:clamp(28px,5vw,38px); margin:4px 0 6px; font-weight:700;}
+  h2{font-size:21px; margin:0 0 10px; font-weight:700;}
+  .sub{color:var(--muted); font-size:15px; max-width:70ch; margin:0;}
+  .status{display:inline-flex; align-items:center; gap:8px; font-family:'Consolas',monospace; font-size:12px; letter-spacing:.04em; background:var(--accent-soft); color:var(--accent); padding:6px 12px; border-radius:999px; width:fit-content;}
+  .status::before{content:"\25CF"; font-size:10px;}
+  .facts{display:grid; grid-template-columns:repeat(2,1fr); gap:1px; background:var(--line); border:1px solid var(--line); border-radius:10px; overflow:hidden;}
+  .fact{background:var(--bg); padding:14px 16px; min-width:0;}
+  .fact .k{font-family:'Consolas',monospace; font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); margin-bottom:4px;}
+  .fact .v{font-size:15px; line-height:1.4;}
+  @media (max-width:480px){ .facts{grid-template-columns:1fr;} }
+  table.stops{width:100%; border-collapse:collapse; font-size:14px;}
+  table.stops th{text-align:left; font-family:'Consolas',monospace; font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); padding:0 8px 8px 0; border-bottom:1px solid var(--line);}
+  table.stops td{padding:10px 8px 10px 0; border-bottom:1px solid var(--line); vertical-align:top; line-height:1.5;}
+  table.stops tr:last-child td{border-bottom:none;}
+  .note{border-left:3px solid var(--accent); padding:4px 0 4px 16px; font-size:14px; color:var(--muted); line-height:1.6;}
+  .foot{font-family:'Consolas',monospace; font-size:11.5px; color:var(--muted); border-top:1px solid var(--line); padding-top:14px;}
+  a{color:var(--accent); text-decoration-color:var(--line);}
+  .gallery{display:flex; flex-direction:column; gap:14px;}
+  figure{margin:0; display:flex; gap:16px; border:1px solid var(--line); border-radius:12px; overflow:hidden; background:var(--accent-soft); min-width:0;}
+  figure img{width:220px; height:160px; object-fit:cover; display:block; flex:0 0 auto;}
+  figcaption{padding:14px 16px 14px 0; font-size:13.5px; color:var(--fg); line-height:1.5; display:flex; flex-direction:column; justify-content:center; gap:4px;}
+  figcaption .time{font-family:'Consolas',monospace; font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted);}
+  figcaption .desc{color:var(--muted); font-size:13px;}
+  @media (max-width:560px){ figure{flex-direction:column;} figure img{width:100%; height:180px;} figcaption{padding:12px 14px;} }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div>
+    <div class="eyebrow">Day 13 &middot; Salzburg base</div>
+    <h1>Salzburg Altstadt Walk</h1>
+    <p class="sub">Tue 29 Dec &mdash; full-day walking loop through the Altstadt (Old Town): Mirabell Gardens, river bridge, Mozart sights, Getreidegasse, the Festungsbahn funicular up to Hohensalzburg Fortress, the Cathedral, and the Residenzplatz Christmas market. All stops are within &approx;15&ndash;20 min walk of each other.</p>
+  </div>
+
+  <div class="note"><b>Reference sites:</b> <a href="http://salzburg.info/" target="_blank" rel="noopener">salzburg.info</a> (tourism/fortress) &middot; <a href="http://mozarteum.at/" target="_blank" rel="noopener">mozarteum.at</a> (Mozart sights) &middot; <a href="http://5schaetze.at/" target="_blank" rel="noopener">5schaetze.at</a></div>
+
+  <div class="status">Planned route &mdash; only the Cathedral has a ticket cost; everything else is free to walk through</div>
+
+  <div class="facts">
+    <div class="fact"><div class="k">Base</div><div class="v">Walking from apartment in Salzburg &mdash; no parking needed for the loop itself</div></div>
+    <div class="fact"><div class="k">Route</div><div class="v">Mirabell Palace &rarr; Makartsteg &rarr; Mozartplatz &rarr; Getreidegasse &rarr; Festungsbahn &rarr; Hohensalzburg Fortress &rarr; Cathedral/Domplatz &rarr; Residenzplatz Xmas Market</div></div>
+    <div class="fact"><div class="k">Walking time</div><div class="v">&approx;2&ndash;3h total between stops, excluding dwell time and the fortress visit</div></div>
+    <div class="fact"><div class="k">Total ticketed cost</div><div class="v">&euro;28 (Cathedral only, 4 pax) &mdash; plus Festungsbahn + Fortress combo ticket, price TBC/confirm on arrival; rest free to walk through</div></div>
+  </div>
+
+  <div>
+    <h2>Schedule</h2>
+    <table class="stops">
+      <tr>
+        <th>Time</th><th>Stop</th>
+      </tr>
+      <tr><td>7:30am</td><td>Breakfast at apartment</td></tr>
+      <tr><td>8:00am</td><td>Mirabell Palace &amp; Gardens</td></tr>
+      <tr><td>8:30am</td><td>Makartsteg Bridge</td></tr>
+      <tr><td>8:45am</td><td>Mozartplatz</td></tr>
+      <tr><td>9:30am</td><td>Getreidegasse &amp; Mozart's Birthplace</td></tr>
+      <tr><td>12:00pm</td><td>Lunch: Balkan Grill</td></tr>
+      <tr><td>1:00pm</td><td>Festungsbahn Funicular</td></tr>
+      <tr><td>1:15pm</td><td>Hohensalzburg Fortress</td></tr>
+      <tr><td>3:45pm</td><td>Salzburg Cathedral (Dom) &amp; Domplatz</td></tr>
+      <tr><td>4:00pm</td><td>Residenzplatz Christmas Market</td></tr>
+      <tr><td>6:00pm</td><td>Dinner: St. Peter Stiftskeller</td></tr>
+    </table>
+  </div>
+
+  <div>
+    <h2>Stops &mdash; tickets &amp; GPS</h2>
+    <table class="stops">
+      <tr>
+        <th>Stop</th><th>Time</th><th>Ticket</th><th>GPS / Map</th>
+      </tr>
+      <tr>
+        <td><b>Mirabell Palace &amp; Gardens</b> (Schloss Mirabell)</td>
+        <td>8:00am</td>
+        <td>Free &mdash; gardens open to the public</td>
+        <td><a href="https://www.google.com/maps?q=47.805658,13.043761" target="_blank" rel="noopener">47.8057, 13.0438</a></td>
+      </tr>
+      <tr>
+        <td><b>Makartsteg Bridge</b></td>
+        <td>8:30am</td>
+        <td>Free</td>
+        <td><a href="https://www.google.com/maps?q=47.8023,13.0423" target="_blank" rel="noopener">47.8023, 13.0423</a></td>
+      </tr>
+      <tr>
+        <td><b>Mozartplatz</b> &mdash; Mozart monument <a href="http://salzburg.info/" target="_blank" rel="noopener">🔗</a></td>
+        <td>8:45am</td>
+        <td>Free</td>
+        <td><a href="https://www.google.com/maps?q=47.798778,13.047417" target="_blank" rel="noopener">47.7988, 13.0474</a></td>
+      </tr>
+      <tr>
+        <td><b>Getreidegasse &amp; Mozart's Birthplace</b> <a href="http://mozarteum.at/" target="_blank" rel="noopener">🔗</a><br><span style="color:var(--muted)">Street free to walk; Mozart's Birthplace museum entry priced separately if visited</span></td>
+        <td>9:30am</td>
+        <td>Street free; museum optional (not booked)</td>
+        <td><a href="https://www.google.com/maps?q=47.799980,13.042060" target="_blank" rel="noopener">47.8000, 13.0421</a></td>
+      </tr>
+      <tr>
+        <td><b>Festungsbahn Funicular</b></td>
+        <td>1:00pm</td>
+        <td>Funicular + Fortress combo ticket &mdash; price TBC, confirm on arrival</td>
+        <td><a href="https://www.google.com/maps?q=47.7972,13.0458" target="_blank" rel="noopener">47.7972, 13.0458</a></td>
+      </tr>
+      <tr>
+        <td><b>Hohensalzburg Fortress</b> <a href="http://5schaetze.at/" target="_blank" rel="noopener">🔗</a></td>
+        <td>1:15pm</td>
+        <td>Included in Festungsbahn combo ticket &mdash; price TBC</td>
+        <td><a href="https://www.google.com/maps?q=47.795,13.047" target="_blank" rel="noopener">47.7950, 13.0470</a></td>
+      </tr>
+      <tr>
+        <td><b>Salzburg Cathedral</b> (Dom) &amp; Domplatz</td>
+        <td>3:45pm</td>
+        <td>&euro;28 total (4 pax)</td>
+        <td><a href="https://www.google.com/maps?q=47.798145,13.044992" target="_blank" rel="noopener">47.7981, 13.0450</a></td>
+      </tr>
+      <tr>
+        <td><b>Residenzplatz Christmas Market</b></td>
+        <td>4:00pm</td>
+        <td>Free entry; stalls priced individually</td>
+        <td><a href="https://www.google.com/maps?q=47.7988,13.0456" target="_blank" rel="noopener">47.7988, 13.0456</a></td>
+      </tr>
+    </table>
+  </div>
+
+  <div>
+    <h2>What each stop looks like</h2>
+    <div class="gallery">
+      <figure>
+        <img src="images/sbg_mirabell.jpg" alt="Mirabell Palace and its Baroque gardens in Salzburg">
+        <figcaption><span class="time">8:00am</span><b>Mirabell Palace &amp; Gardens</b><span class="desc">Baroque palace with terraced gardens, view toward Hohensalzburg &mdash; free, gardens open to the public</span></figcaption>
+      </figure>
+      <figure>
+        <img src="images/sbg_makartsteg.jpg" alt="Makartsteg pedestrian bridge over the Salzach river">
+        <figcaption><span class="time">8:30am</span><b>Makartsteg Bridge</b><span class="desc">Pedestrian crossing over the Salzach, lined with padlocks &mdash; free</span></figcaption>
+      </figure>
+      <figure>
+        <img src="images/sbg_mozartplatz.jpg" alt="Mozartplatz square with the Mozart monument statue">
+        <figcaption><span class="time">8:45am</span><b>Mozartplatz</b><span class="desc">The Mozart monument, unveiled 1842 &mdash; free</span></figcaption>
+      </figure>
+      <figure>
+        <img src="images/sbg_getreidegasse.jpg" alt="Getreidegasse shopping street with ornate wrought-iron shop signs">
+        <figcaption><span class="time">9:30am</span><b>Getreidegasse &amp; Mozart's Birthplace</b><span class="desc">Historic shopping street, free to walk; Mozart's Birthplace museum at No. 9 is a separate optional entry (not booked)</span></figcaption>
+      </figure>
+      <figure>
+        <img src="images/sbg_festungsbahn.jpg" alt="Festungsbahn funicular car on the track up to the fortress">
+        <figcaption><span class="time">1:00pm</span><b>Festungsbahn Funicular</b><span class="desc">Funicular railway up to Hohensalzburg Fortress &mdash; combo ticket with fortress, price TBC/confirm on arrival</span></figcaption>
+      </figure>
+      <figure>
+        <img src="images/sbg_fortress.jpg" alt="Hohensalzburg Fortress on its hill above Salzburg">
+        <figcaption><span class="time">1:15pm</span><b>Hohensalzburg Fortress</b><span class="desc">One of Europe's largest fully-preserved castles &mdash; included in Festungsbahn combo ticket, price TBC</span></figcaption>
+      </figure>
+      <figure>
+        <img src="images/sbg_cathedral.jpg" alt="Salzburg Cathedral facade on Domplatz">
+        <figcaption><span class="time">3:45pm</span><b>Salzburg Cathedral (Dom) &amp; Domplatz</b><span class="desc">Baroque facade on Domplatz &mdash; &euro;28 total (4 pax), the one paid stop of the day</span></figcaption>
+      </figure>
+      <figure>
+        <img src="images/sbg_xmas_market.jpg" alt="Christmas market stalls on Residenzplatz in Salzburg">
+        <figcaption><span class="time">4:00pm</span><b>Residenzplatz Christmas Market</b><span class="desc">Salzburg's main Christkindlmarkt &mdash; free entry, stalls priced individually</span></figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <div class="note">
+    GPS pins are approximate Altstadt coordinates for each landmark &mdash; confirm exact pins against the linked map before the day. Cathedral ticket (&euro;28) and Festungsbahn/Fortress combo ticket are the only paid stops; everything else is free to walk through. Confirm current Festungsbahn + Fortress combo pricing on arrival.
+  </div>
+
+  <div class="foot">Slovenia / Austria Trip &middot; DASHBOARD_v3 reference card &middot; Day 13 (29 Dec) consolidated stop list &middot; photos via Wikimedia Commons (CC BY-SA 4.0 / CC BY 4.0, individual photographers credited on each file's Commons page)</div>
+</div>
+</body>
+</html>

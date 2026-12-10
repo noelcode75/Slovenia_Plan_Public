@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Soča Valley Gorge, Waterfalls &amp; Kobarid Heritage Day Trip</title>
+<style>
+  :root{
+    --bg:#f3f1ea; --fg:#2b2822; --muted:#6b665c; --accent:#1f5c4e; --accent-soft:#e3ece7; --line:#dcd7c9;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#1b1d1b; --fg:#ece8df; --muted:#9a958a; --accent:#7fcfb6; --accent-soft:#23312c; --line:#3a3c38; }
+  }
+  *{box-sizing:border-box}
+  body{margin:0; background:var(--bg); color:var(--fg); font-family:'Segoe UI',system-ui,sans-serif; padding:32px 16px;}
+  .wrap{max-width:860px; margin:0 auto; display:flex; flex-direction:column; gap:28px;}
+  .eyebrow{font-family:'Consolas',monospace; font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:var(--muted);}
+  h1{font-size:clamp(28px,5vw,38px); margin:4px 0 6px; font-weight:700;}
+  h2{font-size:21px; margin:0 0 10px; font-weight:700;}
+  .sub{color:var(--muted); font-size:15px; max-width:70ch; margin:0;}
+  .status{display:inline-flex; align-items:center; gap:8px; font-family:'Consolas',monospace; font-size:12px; letter-spacing:.04em; background:var(--accent-soft); color:var(--accent); padding:6px 12px; border-radius:999px; width:fit-content;}
+  .status::before{content:"\25CF"; font-size:10px;}
+  .facts{display:grid; grid-template-columns:repeat(2,1fr); gap:1px; background:var(--line); border:1px solid var(--line); border-radius:10px; overflow:hidden;}
+  .fact{background:var(--bg); padding:14px 16px; min-width:0;}
+  .fact .k{font-family:'Consolas',monospace; font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); margin-bottom:4px;}
+  .fact .v{font-size:15px; line-height:1.4;}
+  @media (max-width:480px){ .facts{grid-template-columns:1fr;} }
+  table.stops{width:100%; border-collapse:collapse; font-size:14px;}
+  table.stops th{text-align:left; font-family:'Consolas',monospace; font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); padding:0 8px 8px 0; border-bottom:1px solid var(--line);}
+  table.stops td{padding:10px 8px 10px 0; border-bottom:1px solid var(--line); vertical-align:top; line-height:1.5;}
+  table.stops tr:last-child td{border-bottom:none;}
+  .note{border-left:3px solid var(--accent); padding:4px 0 4px 16px; font-size:14px; color:var(--muted); line-height:1.6;}
+  .warn{border-left:3px solid #c1440e; padding:4px 0 4px 16px; font-size:14px; color:var(--fg); line-height:1.6;}
+  .foot{font-family:'Consolas',monospace; font-size:11.5px; color:var(--muted); border-top:1px solid var(--line); padding-top:14px;}
+  a{color:var(--accent); text-decoration-color:var(--line);}
+  .gallery{display:flex; flex-direction:column; gap:14px;}
+  figure{margin:0; display:flex; gap:16px; border:1px solid var(--line); border-radius:12px; overflow:hidden; background:var(--accent-soft); min-width:0;}
+  figure img{width:220px; height:160px; object-fit:cover; display:block; flex:0 0 auto;}
+  figcaption{padding:14px 16px 14px 0; font-size:13.5px; color:var(--fg); line-height:1.5; display:flex; flex-direction:column; justify-content:center; gap:4px;}
+  figcaption .time{font-family:'Consolas',monospace; font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted);}
+  figcaption .desc{color:var(--muted); font-size:13px;}
+  @media (max-width:560px){ figure{flex-direction:column;} figure img{width:100%; height:180px;} figcaption{padding:12px 14px;} }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div>
+    <div class="eyebrow">Day trip &middot; 24 Dec (Thu) &middot; from Kranjska Gora</div>
+    <h1>Soča Valley Gorge, Waterfalls &amp; Kobarid Heritage</h1>
+    <p class="sub">A south loop down the Soča Valley (Posočje) via the Bohinjsko sedlo/Soriška Planina saddle: the turquoise Great Soča Gorge, Boka Waterfall, Kozjak Waterfall near Kobarid, and the Kobarid WWI Museum. All four stops are sightseeing/short-walk only &mdash; no activity operator runs at any of them. All are within Slovenia.</p>
+  </div>
+
+  <div class="note"><b>Reference sites:</b> <a href="https://www.kobariski-muzej.si/en" target="_blank" rel="noopener">kobariski-muzej.si</a> (Kobarid Museum) &middot; <a href="https://www.soca-valley.com/en" target="_blank" rel="noopener">soca-valley.com</a> (region info/road status)</div>
+
+  <div class="status">Planned &mdash; route via Soriška Planina (Slovenia-only, no seasonal gate)</div>
+
+  <div class="warn">
+    <b>Route:</b> Kranjska Gora &rarr; Jesenice &rarr; Bled &rarr; Bohinjska Bistrica &rarr; over the <b>Bohinjsko sedlo / Soriška Planina</b> saddle &rarr; Tolmin &rarr; Kobarid/Bovec, and back the same way. This road is classified <b>"open year-round"</b> &mdash; not a seasonally gated pass like Vršič (which is closed for the winter and not used by this plan). It can still need snow tires/chains in active snowfall, like any mountain road in winter, but there's no scheduled winter shutdown to gamble on. It stays entirely within Slovenia &mdash; no border crossing. Confirm current road status close to 24 Dec at <a href="https://promet.si/en" target="_blank" rel="noopener">promet.si</a> or Soča Valley's <a href="https://www.soca-valley.com/en/soca-valley/news" target="_blank" rel="noopener">road closures page</a>.
+  </div>
+
+  <div>
+    <h2>Route schematic</h2>
+    <img src="images/soca_daytrip_route_schematic.jpg" alt="Schematic map showing the route via Soriska Planina in blue, and the closed Vrsic Pass in grey for reference only" style="width:100%; border-radius:12px; border:1px solid var(--line);">
+    <p style="font-size:13px; color:var(--muted); margin:8px 0 0;">Schematic only (approximate GPS positions, not real road geometry) &mdash; blue is the route used. Always re-check the live route in Google/Apple Maps the morning of.</p>
+  </div>
+
+  <div class="facts">
+    <div class="fact"><div class="k">Country</div><div class="v">All 4 stops are in Slovenia (Posočje/Soča Valley region, near the Italian border)</div></div>
+    <div class="fact"><div class="k">Route via</div><div class="v">Bohinjsko sedlo/Soriška Planina (Slovenia-only, no seasonal gate) &mdash; Vršič not used, closed in winter</div></div>
+    <div class="fact"><div class="k">Drive time (one way)</div><div class="v">&approx;2h&ndash;2h15 Kranjska Gora &rarr; Bovec/Kobarid area</div></div>
+    <div class="fact"><div class="k">Total day</div><div class="v">&approx;8&ndash;9h incl. driving, walks &amp; museum</div></div>
+    <div class="fact"><div class="k">Footwear</div><div class="v">Grippy winter boots / microspikes &mdash; all 3 nature stops can have icy, unmaintained paths this time of year</div></div>
+    <div class="fact"><div class="k">Cost estimate</div><div class="v">Gorge &amp; Boka free; Kozjak free (booth closed off-season); Kobarid Museum &euro;8/adult (&euro;20 family ticket) &mdash; confirm current rate</div></div>
+  </div>
+
+  <div>
+    <h2>Winter access &mdash; what I found</h2>
+    <table class="stops">
+      <tr><th>Stop</th><th>Winter status</th></tr>
+      <tr>
+        <td><b>Great Soča Gorge</b></td>
+        <td>No official closure or opening hours found &mdash; free, unrestricted. Soča Valley tourism advises against exposed/slippery spots in cold, icy conditions; walk the boardwalk carefully, don't improvise off-path.</td>
+      </tr>
+      <tr>
+        <td><b>Boka Waterfall</b></td>
+        <td>No closure found. It's visible from the Bovec&ndash;Žaga road without leaving the car; the ~15 min walk to the closer viewpoint can be icy &mdash; treat as optional depending on conditions. Flow can be weaker in a cold, dry December (best after rain/snowmelt).</td>
+      </tr>
+      <tr>
+        <td><b>Kozjak Waterfall</b></td>
+        <td>Sources conflict: one says the ticket booth/official season is roughly Apr&ndash;Oct and winter access is "at your own risk, unmaintained, possibly icy"; a separate undated notice says a footbridge on the Kobarid historical trail (possibly the one linking to Napoleon Bridge) is closed. <b>Not a blanket closure</b>, but check with Kobarid TIC (+386 5 380 04 90) the morning of, and turn back if the path/footbridge looks unsafe.</td>
+      </tr>
+      <tr>
+        <td><b>Kobarid Museum</b></td>
+        <td>Indoor, weatherproof. Winter hours 10:00&ndash;17:00 daily (per most recent notice found), open through the holiday period. Lowest-risk stop of the four &mdash; good anchor if the others get cut short.</td>
+      </tr>
+    </table>
+  </div>
+
+  <div>
+    <h2>Route &amp; stops &mdash; GPS</h2>
+    <table class="stops">
+      <tr><th>#</th><th>Stop</th><th>GPS / Map</th></tr>
+      <tr>
+        <td>Start</td>
+        <td><b>Kranjska Gora Airbnb</b> (Apartma Gorna)</td>
+        <td><a href="https://maps.app.goo.gl/CuWHo7G5Lj9LAGmP6" target="_blank" rel="noopener">map</a></td>
+      </tr>
+      <tr>
+        <td>1</td>
+        <td><b>Great Soča Gorge</b>, 5232 Soča</td>
+        <td><a href="https://maps.app.goo.gl/ebcRfdqYVM2xG4hc7" target="_blank" rel="noopener">map</a></td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td><b>Boka Waterfall</b> parking, Bovec</td>
+        <td><a href="https://maps.app.goo.gl/svodewREvPU3SFu8A" target="_blank" rel="noopener">map</a></td>
+      </tr>
+      <tr>
+        <td>3</td>
+        <td><b>Kozjak Waterfall</b> parking, Ladra 1b, Kobarid</td>
+        <td><a href="https://maps.app.goo.gl/hSFkkdUPViVmCn8g7" target="_blank" rel="noopener">map</a></td>
+      </tr>
+      <tr>
+        <td>4</td>
+        <td><b>Kobarid Museum</b> parking, Gregorčičeva ulica 10, Kobarid</td>
+        <td><a href="https://maps.app.goo.gl/NVEEMpJdA3Rx9s5L9" target="_blank" rel="noopener">map</a></td>
+      </tr>
+      <tr>
+        <td>Return</td>
+        <td>Kobarid &rarr; Tolmin &rarr; Soriška Planina &rarr; Bohinjska Bistrica &rarr; Bled &rarr; Jesenice &rarr; Kranjska Gora Airbnb</td>
+        <td>&approx;2h&ndash;2h15</td>
+      </tr>
+    </table>
+  </div>
+
+  <div>
+    <h2>What each stop looks like</h2>
+    <div class="gallery">
+      <figure>
+        <img src="images/soca_gorge.jpg" alt="Great Soča Gorge, a narrow turquoise river gorge near Bovec, Slovenia">
+        <figcaption><span class="time">Stop 1</span><b>Great Soča Gorge</b><span class="desc">750m-long, few metres wide, 15m-deep carved gorge with the emerald Soča below &mdash; free, boardwalk viewpoint</span></figcaption>
+      </figure>
+      <figure>
+        <img src="images/boka_falls.jpg" alt="Boka Waterfall, a tall waterfall cascading down a cliff face near Bovec, Slovenia">
+        <figcaption><span class="time">Stop 2</span><b>Boka Waterfall</b><span class="desc">One of Slovenia's tallest (106&ndash;144m, sources vary) &mdash; visible from the Bovec&ndash;Žaga road, short walk to a closer viewpoint</span></figcaption>
+      </figure>
+      <figure>
+        <img src="images/kozjak_falls.jpg" alt="Kozjak Waterfall, a waterfall inside a round rock amphitheatre near Kobarid, Slovenia">
+        <figcaption><span class="time">Stop 3</span><b>Kozjak Waterfall</b><span class="desc">Hidden inside a natural rock amphitheatre, reached by a ~30&ndash;45min forest/canyon walk &mdash; free, booth closed off-season</span></figcaption>
+      </figure>
+      <figure>
+        <img src="images/kobarid_museum.jpg" alt="Kobarid Museum building exterior, Gregorčičeva ulica, Kobarid, Slovenia">
+        <figcaption><span class="time">Stop 4</span><b>Kobarid Museum</b><span class="desc">WWI/Isonzo Front history museum &mdash; indoor, weatherproof, &euro;8/adult, open daily 10:00&ndash;17:00 through the holidays</span></figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <div class="note">
+    Order follows the valley downstream (Soča village &rarr; Bovec/Boka &rarr; Kobarid), so there's no backtracking until the final return leg. Soča Gorge and Boka are quick stops (20&ndash;45 min each); budget the most time for Kozjak (45&ndash;60 min round trip walk) and the museum (1&ndash;1.5h). This is a full day on its own &mdash; it's being added alongside the existing 24 Dec Zelenci walk, Jasna Lake snowshoe and Christmas Eve dinner, so expect an early start and/or dropping one of those if the day runs long.
+  </div>
+
+  <div class="foot">Slovenia / Austria Trip &middot; DASHBOARD_v3 reference card &middot; photos via Wikimedia Commons: Soča Gorge &amp; Kobarid Museum &copy; Krzysztof Golik (CC BY-SA 4.0), Boka Falls &copy; Doremo (CC BY-SA 3.0), Kozjak Waterfall &copy; Stephen Colebourne (CC BY 2.0)</div>
+</div>
+</body>
+</html>

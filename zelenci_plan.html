@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zelenci Nature Reserve Plan</title>
+<style>
+  :root{
+    --bg:#f3f1ea; --fg:#2b2822; --muted:#6b665c; --accent:#1f5c4e; --accent-soft:#e3ece7; --line:#dcd7c9;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#1b1d1b; --fg:#ece8df; --muted:#9a958a; --accent:#7fcfb6; --accent-soft:#23312c; --line:#3a3c38; }
+  }
+  *{box-sizing:border-box}
+  body{margin:0; background:var(--bg); color:var(--fg); font-family:'Segoe UI',system-ui,sans-serif; padding:32px 16px;}
+  .wrap{max-width:860px; margin:0 auto; display:flex; flex-direction:column; gap:28px;}
+  .eyebrow{font-family:'Consolas',monospace; font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:var(--muted);}
+  h1{font-size:clamp(28px,5vw,38px); margin:4px 0 6px; font-weight:700;}
+  h2{font-size:21px; margin:0 0 10px; font-weight:700;}
+  .sub{color:var(--muted); font-size:15px; max-width:70ch; margin:0;}
+  .status{display:inline-flex; align-items:center; gap:8px; font-family:'Consolas',monospace; font-size:12px; letter-spacing:.04em; background:var(--accent-soft); color:var(--accent); padding:6px 12px; border-radius:999px; width:fit-content;}
+  .status::before{content:"\25CF"; font-size:10px;}
+  .facts{display:grid; grid-template-columns:repeat(2,1fr); gap:1px; background:var(--line); border:1px solid var(--line); border-radius:10px; overflow:hidden;}
+  .fact{background:var(--bg); padding:14px 16px; min-width:0;}
+  .fact .k{font-family:'Consolas',monospace; font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); margin-bottom:4px;}
+  .fact .v{font-size:15px; line-height:1.4;}
+  @media (max-width:480px){ .facts{grid-template-columns:1fr;} }
+  .note{border-left:3px solid var(--accent); padding:4px 0 4px 16px; font-size:14px; color:var(--muted); line-height:1.6;}
+  .foot{font-family:'Consolas',monospace; font-size:11.5px; color:var(--muted); border-top:1px solid var(--line); padding-top:14px;}
+  a{color:var(--accent); text-decoration-color:var(--line);}
+  .gallery{display:flex; flex-direction:column; gap:14px;}
+  figure{margin:0; display:flex; gap:16px; border:1px solid var(--line); border-radius:12px; overflow:hidden; background:var(--accent-soft); min-width:0;}
+  figure img{width:220px; height:160px; object-fit:cover; display:block; flex:0 0 auto;}
+  figcaption{padding:14px 16px 14px 0; font-size:13.5px; color:var(--fg); line-height:1.5; display:flex; flex-direction:column; justify-content:center; gap:4px;}
+  figcaption .time{font-family:'Consolas',monospace; font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted);}
+  figcaption .desc{color:var(--muted); font-size:13px;}
+  @media (max-width:560px){ figure{flex-direction:column;} figure img{width:100%; height:180px;} figcaption{padding:12px 14px;} }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div>
+    <div class="eyebrow">Short stop &middot; Kranjska Gora base</div>
+    <h1>Zelenci Nature Reserve</h1>
+    <p class="sub">A turquoise spring lake &mdash; the second source of the Sava Dolinka river &mdash; that never freezes even in deep winter, framed by snow-covered peaks. An easy, flat add-on near Podkoren, not a full excursion.</p>
+  </div>
+
+  <div class="note"><b>Reference site:</b> <a href="https://www.tnp.si/en/" target="_blank" rel="noopener">tnp.si</a> (Triglav National Park, which Zelenci sits within)</div>
+
+  <div class="status">Easy add-on &mdash; 20&ndash;30 min round trip from the car</div>
+
+  <div class="facts">
+    <div class="fact"><div class="k">Parking</div><div class="v">Small dirt lot on Road 202, between Podkoren &amp; Rate&#269;e (marked "Zelenci Nature Reserve parking lot" on Google Maps). Free. Fills up quickly.</div></div>
+    <div class="fact"><div class="k">Walk</div><div class="v">&approx;0.5&ndash;0.8km one-way (&approx;1&ndash;1.5km round trip), flat forest path + wooden boardwalk</div></div>
+    <div class="fact"><div class="k">Entry fee</div><div class="v">Free (parking + entry)</div></div>
+    <div class="fact"><div class="k">Winter note</div><div class="v">Water stays 5&ndash;6&deg;C and never freezes; the walking path can still be icy/snowy &mdash; wear grippy boots</div></div>
+  </div>
+
+  <div>
+    <h2>What it looks like in winter</h2>
+    <div class="gallery">
+      <figure>
+        <img src="images/zelenci_springs_winter.jpg" alt="Zelenci spring lake in winter at sunrise, snow-covered peaks reflected in turquoise water">
+        <figcaption><span class="time">Any time &mdash; 24/7</span><b>Sunrise at the springs</b><span class="desc">Snowy peaks reflected in the unfrozen turquoise water &mdash; free</span></figcaption>
+      </figure>
+      <figure>
+        <img src="images/zelenci_winter_2013.jpg" alt="Zelenci lake in winter with snow banks and ducks swimming in open water">
+        <figcaption><span class="time">Any time &mdash; 24/7</span><b>Snow banks to the water's edge</b><span class="desc">Ducks still swim here year-round since the spring never freezes &mdash; free</span></figcaption>
+      </figure>
+      <figure>
+        <img src="images/zelenci_04.jpg" alt="Mountain reflected in Zelenci lake with light winter snow on surrounding peaks">
+        <figcaption><span class="time">Any time &mdash; 24/7</span><b>Julian Alps reflection</b><span class="desc">Mountains mirrored in the spring-fed water &mdash; free</span></figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <div>
+    <h2>Getting there &amp; walking it</h2>
+    <p style="font-size:14.5px; line-height:1.6; margin:0;">
+      From Kranjska Gora it's about a 5&ndash;10 minute drive west toward Rate&#269;e/the Italian border &mdash; the marked dirt car park sits right off Road 202 just past Podkoren (see satellite view below). From the car park, a signed forest path (named "Podkoren" on the map) winds downhill through the trees to the lake, finishing on a wooden boardwalk that's stroller/wheelchair-friendly in dry conditions. It ends at a two-story wooden observation tower overlooking the springs. Total walking time is about 5&ndash;10 minutes each way &mdash; so 15&ndash;20 minutes round trip at an easy pace, call it 30 minutes with photo stops.
+    </p>
+    <div class="gallery" style="margin-top:14px;">
+      <figure>
+        <img src="images/zelenci_car_park.jpg" alt="Street view of the Zelenci Nature Reserve parking area entrance off the main road at Podkoren">
+        <figcaption><span class="time">On arrival</span><b>Car park entrance</b><span class="desc">Right off the main road at Podkoren &mdash; free, fills up quickly</span></figcaption>
+      </figure>
+      <figure>
+        <img src="images/zelenci_route.jpg" alt="Satellite map showing the Zelenci Nature Reserve parking lot on Road 202 and the forest path down to the lake">
+        <figcaption><span class="time">Route</span><b>Parking &rarr; lake path</b><span class="desc">Satellite view: lot on Road 202, forest path down to the lake (bottom right) &mdash; &approx;5&ndash;10 min each way</span></figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <div class="note">
+    Open 24/7, year-round, no ticket needed. Good as a quick stop on the way in/out of Kranjska Gora (e.g. combined with the Rate&#269;e side of a driving day) rather than a dedicated half-day trip &mdash; most of the "reserve" is the wetland/swamp itself (&approx;1,200m long), which you view from the boardwalk rather than walk through.
+  </div>
+
+  <div class="foot">Slovenia / Austria Trip &middot; Kranjska Gora reference card &middot; winter photos via Wikimedia Commons</div>
+</div>
+</body>
+</html>

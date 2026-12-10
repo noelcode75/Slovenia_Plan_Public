@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ice Kingdom, Climbing &amp; Nativity Show Plan</title>
+<style>
+  :root{
+    --bg:#f3f1ea; --fg:#2b2822; --muted:#6b665c; --accent:#1f5c4e; --accent-soft:#e3ece7; --line:#dcd7c9;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#1b1d1b; --fg:#ece8df; --muted:#9a958a; --accent:#7fcfb6; --accent-soft:#23312c; --line:#3a3c38; }
+  }
+  *{box-sizing:border-box}
+  body{margin:0; background:var(--bg); color:var(--fg); font-family:'Segoe UI',system-ui,sans-serif; padding:32px 16px;}
+  .wrap{max-width:860px; margin:0 auto; display:flex; flex-direction:column; gap:28px;}
+  .eyebrow{font-family:'Consolas',monospace; font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:var(--muted);}
+  h1{font-size:clamp(28px,5vw,38px); margin:4px 0 6px; font-weight:700;}
+  h2{font-size:21px; margin:0 0 10px; font-weight:700;}
+  h3{font-size:17px; margin:0; font-weight:700;}
+  .sub{color:var(--muted); font-size:15px; max-width:70ch; margin:0;}
+  .status{display:inline-flex; align-items:center; gap:8px; font-family:'Consolas',monospace; font-size:12px; letter-spacing:.04em; background:#3a2f0f; color:#f5c451; padding:6px 12px; border-radius:999px; width:fit-content;}
+  .status::before{content:"\25CF"; font-size:10px;}
+  .status.off{background:#4a1f1f; color:#f07a7a;}
+  .facts{display:grid; grid-template-columns:repeat(2,1fr); gap:1px; background:var(--line); border:1px solid var(--line); border-radius:10px; overflow:hidden;}
+  .fact{background:var(--bg); padding:14px 16px; min-width:0;}
+  .fact .k{font-family:'Consolas',monospace; font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); margin-bottom:4px;}
+  .fact .v{font-size:15px; line-height:1.4;}
+  @media (max-width:480px){ .facts{grid-template-columns:1fr;} }
+  .note{border-left:3px solid var(--accent); padding:4px 0 4px 16px; font-size:14px; color:var(--muted); line-height:1.6;}
+  .note.warn{border-left-color:#c0392b;}
+  .pricetable{width:100%; border-collapse:collapse; font-size:14px;}
+  .pricetable th, .pricetable td{text-align:left; padding:8px 10px; border-bottom:1px solid var(--line);}
+  .pricetable th{color:var(--muted); font-family:'Consolas',monospace; font-size:11.5px; text-transform:uppercase; letter-spacing:.04em;}
+  .pricetable td.amt{text-align:right; font-variant-numeric:tabular-nums; font-weight:600;}
+  .foot{font-family:'Consolas',monospace; font-size:11.5px; color:var(--muted); border-top:1px solid var(--line); padding-top:14px;}
+  a{color:var(--accent); text-decoration-color:var(--line);}
+  code{background:var(--accent-soft); padding:1px 6px; border-radius:4px; font-size:12.5px;}
+
+  .schedule{display:flex; flex-direction:column; gap:0;}
+  .step{position:relative; padding-left:52px; padding-bottom:28px;}
+  .step:last-child{padding-bottom:0;}
+  .step::before{content:""; position:absolute; left:17px; top:40px; bottom:0; width:2px; background:var(--line);}
+  .step:last-child::before{display:none;}
+  .stepnum{position:absolute; left:0; top:0; width:36px; height:36px; border-radius:50%; background:var(--accent); color:var(--bg); display:flex; align-items:center; justify-content:center; font-family:'Consolas',monospace; font-weight:700; font-size:14px;}
+  .steptime{font-family:'Consolas',monospace; font-size:12px; color:var(--muted); letter-spacing:.04em; margin-bottom:2px;}
+  .stepcard{border:1px solid var(--line); border-radius:12px; padding:18px 20px; background:var(--bg); display:flex; flex-direction:column; gap:14px;}
+  .stepcard.disabled{opacity:.72;}
+  .gallery{display:flex; flex-direction:column; gap:14px;}
+  figure{margin:0; display:flex; gap:16px; border:1px solid var(--line); border-radius:12px; overflow:hidden; background:var(--accent-soft); min-width:0;}
+  figure img{width:220px; height:160px; object-fit:cover; display:block; flex:0 0 auto;}
+  figcaption{padding:14px 16px 14px 0; font-size:13.5px; color:var(--fg); line-height:1.5; display:flex; flex-direction:column; justify-content:center; gap:4px;}
+  figcaption .time{font-family:'Consolas',monospace; font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted);}
+  figcaption .desc{color:var(--muted); font-size:13px;}
+  @media (max-width:560px){ figure{flex-direction:column;} figure img{width:100%; height:180px;} figcaption{padding:12px 14px;} }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div>
+    <div class="eyebrow">Winter activity &middot; Mojstrana / Mlačca gorge (near Kranjska Gora)</div>
+    <h1>Ice Kingdom &amp; Ice Climbing &mdash; Mlačca Gorge, Mojstrana</h1>
+    <p class="sub">Same operator (Ledno plezanje / Društvo lednih plezalcev Mojstrana), all on one site in the Mlačca gorge, a ~20 min drive from Kranjska Gora. Suggested running order below: walk first, climb midday, show in the evening.</p>
+    <div class="note" style="margin-top:14px;"><b>Reference sites:</b> <a href="https://lednoplezanje.com/ledeno-kraljestvo/" target="_blank" rel="noopener">lednoplezanje.com</a> (operator) &middot; <a href="https://vstopnice.ledenokraljestvo.com/sl/vstopnice/zive-jaslice-v-ledu/" target="_blank" rel="noopener">vstopnice.ledenokraljestvo.com</a> (tickets)</div>
+  </div>
+
+  <div class="facts">
+    <div class="fact"><div class="k">Venue (all 3)</div><div class="v">Mlačca gorge entrance, Mojstrana &mdash; Triglavska cesta 59, 4281 Mojstrana, Slovenia.</div></div>
+    <div class="fact"><div class="k">GPS / Maps</div><div class="v"><a href="https://maps.google.com/?q=Triglavska+cesta+59,+4281+Mojstrana,+Slovenia" target="_blank" rel="noopener">🔗 Open in Google Maps</a> (exit Jesenice-Hrušica off the Gorenjska motorway &rarr; toward Kranjska Gora &rarr; Mojstrana &rarr; Kot/Krma junction &rarr; sharp right at "Mlačca" sign; free parking ~100m on, by the tennis courts. Alt: park at Slovenian Alpine Museum/Vrt Viharnik, Mojstrana, 5 min walk via Triglavska ulica.)</div></div>
+    <div class="fact"><div class="k">Phone (reservations)</div><div class="v"><a href="tel:+38631495275">+386 31 495 275</a></div></div>
+    <div class="fact"><div class="k">Email</div><div class="v"><a href="mailto:info@lednoplezanje.com">info@lednoplezanje.com</a></div></div>
+  </div>
+
+  <div class="schedule">
+
+    <div class="step">
+      <div class="stepnum">A</div>
+      <div class="stepcard">
+        <div>
+          <div class="steptime">~10:00 &middot; ~1h</div>
+          <h3>Ice Kingdom walk (Ledeno kraljestvo)</h3>
+        </div>
+        <p class="sub" style="margin:0;">Self-guided circular walk among ice-covered trees, ice curtains, roses, bridges and streams to the crystal hall of ice waterfalls &mdash; alpine village, ice throne, giant snowflake and photo gallery, mystical forest, pavilion of hidden wishes. Easy/flat path, strollers &amp; wheelchairs OK. No dogs.</p>
+        <div class="facts">
+          <div class="fact"><div class="k">Hours</div><div class="v">Planned open from 15 Dec 2026, weekends &amp; public holidays 10:00&ndash;19:00 (lights on ~4pm), weather permitting. 25 Dec is a public holiday so should be running.</div></div>
+          <div class="fact"><div class="k">Booking</div><div class="v">None needed (only required for groups 30+). Cash only on site.</div></div>
+          <div class="fact"><div class="k">Price (4 adults)</div><div class="v">€10 pp &times; 4 = <b>€40.00</b> (S$59.16)</div></div>
+          <div class="fact"><div class="k">Page</div><div class="v"><a href="https://lednoplezanje.com/ledeno-kraljestvo/" target="_blank" rel="noopener">lednoplezanje.com — Ledeno kraljestvo</a></div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="stepnum">B</div>
+      <div class="stepcard">
+        <div>
+          <div class="steptime">~11:30 &middot; day ticket window 10:00&ndash;16:00</div>
+          <h3>Ice climbing (Ledno plezanje)</h3>
+        </div>
+        <p class="sub" style="margin:0;">Guided top-rope climbing on 25m ice falls in the gorge, built fresh each winter &mdash; beginner instruction available. Top-rope only (no lead/solo). Helmet &amp; harness mandatory, rentable on site.</p>
+        <div class="facts">
+          <div class="fact"><div class="k">Booking</div><div class="v"><b>✅ Reserved</b> for 25 Dec by phone via <a href="tel:+38631495275">+386 31 495 275</a>.</div></div>
+          <div class="fact"><div class="k">Equipment</div><div class="v">Helmet €5, harness €5, ice axes (pair) €10, crampons €5, rope €10 &mdash; per person unless shared; instructor "by arrangement" (ask quote).</div></div>
+          <div class="fact"><div class="k">Price (4 adults, day entry)</div><div class="v">€20 pp &times; 4 = <b>€80.00</b> (S$118.33), + rental gear if needed</div></div>
+          <div class="fact"><div class="k">Page</div><div class="v"><a href="https://lednoplezanje.com/ledno-plezanje/" target="_blank" rel="noopener">lednoplezanje.com — Ledno plezanje</a></div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="stepnum">C</div>
+      <div class="stepcard disabled">
+        <div>
+          <div class="steptime">evening &middot; typical slots 16:00 / 17:15 / 18:30 &middot; 50 min</div>
+          <h3>Live Nativity Scene in Ice (Žive jaslice v ledu)</h3>
+        </div>
+        <div class="status off">❌ Cancelled until 2027 &mdash; removed from the plan</div>
+        <p class="sub" style="margin:0;">Theater performance with 24 actors staged against the gorge's ice falls: 20 short scenes interleaving the biblical nativity story with reflective modern vignettes. Uses sound, light &amp; pyrotechnic effects; arrive 30 min early. No stated minimum age.</p>
+        <div class="facts">
+          <div class="fact"><div class="k">Booking</div><div class="v">Online (new) at <a href="https://vstopnice.ledenokraljestvo.com/sl/vstopnice/zive-jaslice-v-ledu/" target="_blank" rel="noopener">vstopnice.ledenokraljestvo.com</a>, or cash on site.</div></div>
+          <div class="fact"><div class="k">2025 schedule (for reference)</div><div class="v">Ran daily through 30 Dec 2025 at 16:00, 17:15 &amp; 18:30 &mdash; 2026 schedule not published since the show is paused this season.</div></div>
+          <div class="fact"><div class="k">Price (4 adults, if it runs)</div><div class="v">€22 pp &times; 4 = <b>€88.00</b> (S$130.16)</div></div>
+          <div class="fact"><div class="k">Page</div><div class="v"><a href="https://lednoplezanje.com/zive-jaslice/" target="_blank" rel="noopener">lednoplezanje.com — Žive jaslice</a></div></div>
+        </div>
+        <p style="font-size:13px; color:var(--muted); margin:0;">The site's exact line: <i>"Predstav Živih jaslic v ledu v letu 2026 ni. Vabljeni decembra 2027!"</i> (No Live Nativity in Ice performances in 2026. See you in December 2027!). Call ahead of 25 Dec in case this changes &mdash; otherwise treat this slot as a backup/rain-check for a future trip rather than part of the day plan.</p>
+      </div>
+    </div>
+
+  </div>
+
+  <div>
+    <h2>Cost for 4 pax (all adults)</h2>
+    <table class="pricetable">
+      <thead><tr><th>Item</th><th style="text-align:right">EUR</th><th style="text-align:right">SGD</th></tr></thead>
+      <tbody>
+        <tr><td>A. Ice Kingdom walk, x4 (€10pp)</td><td class="amt">€40.00</td><td class="amt">S$59.16</td></tr>
+        <tr><td>B. Ice climbing, day entry x4 (€20pp)</td><td class="amt">€80.00</td><td class="amt">S$118.33</td></tr>
+        <tr><td>B. Full gear rental x4 (€35pp, if all need it)</td><td class="amt">€140.00</td><td class="amt">S$207.07</td></tr>
+        <tr><td><b>Total A+B (booked, 25 Dec 2026)</b></td><td class="amt"><b>€260.00</b></td><td class="amt"><b>S$384.57</b></td></tr>
+      </tbody>
+    </table>
+    <p style="font-size:13px; color:var(--muted); margin-top:8px;">Rope &amp; some climbing hardware can likely be shared/skipped if not everyone climbs &mdash; confirm per-person vs per-setup pricing by phone. Instructor fee ("po dogovoru") not included above.</p>
+  </div>
+
+  <div>
+    <h2>What it looks like</h2>
+    <div class="gallery">
+      <figure>
+        <img src="images/lednoplezanje_ice_kingdom.jpg" alt="Ice sculptures lit up at Ledeno kraljestvo, Mojstrana">
+        <figcaption><span class="time">A &middot; ~10:00</span><b>Ice Kingdom sculpture walk</b><span class="desc">Mlačca gorge entrance &mdash; €10pp, no booking needed</span></figcaption>
+      </figure>
+      <figure>
+        <img src="images/lednoplezanje_ice_climbing.jpg" alt="Climber top-roping an ice fall at the Mlačca gorge ice climbing wall">
+        <figcaption><span class="time">B &middot; ~11:30</span><b>Top-rope ice climbing</b><span class="desc">On the Mlačca ice falls &mdash; €20pp day entry, phone booking mandatory</span></figcaption>
+      </figure>
+      <figure>
+        <img src="images/lednoplezanje_nativity_1.jpg" alt="Live Nativity Scene in Ice performance against the ice falls">
+        <figcaption><span class="time">C &middot; evening</span><b>Live Nativity Scene in Ice</b><span class="desc">Theater against the ice falls &mdash; not running in 2026, back in Dec 2027</span></figcaption>
+      </figure>
+      <figure>
+        <img src="images/lednoplezanje_nativity_2.jpg" alt="Actors performing the Live Nativity Scene in Ice among ice sculptures">
+        <figcaption><span class="time">C &middot; reference</span><b>Nativity show scenes</b><span class="desc">Amid the ice, from the 2025 run &mdash; €22pp if reinstated</span></figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <div class="note warn">
+    Call <a href="tel:+38631495275">+386 31 495 275</a> ahead of 25 Dec to: (1) confirm Ice Kingdom has opened for the season, (2) reserve the ice-climbing slot (mandatory, no walk-ins), and (3) double-check whether the Nativity show has been reinstated for 2026 &mdash; the website said it hadn't as of 5 Nov 2026.
+  </div>
+
+  <div class="foot">Slovenia / Austria Trip &middot; Kranjska Gora reference card &middot; details via lednoplezanje.com (Nov 2026); photos via lednoplezanje.com galleries</div>
+</div>
+</body>
+</html>

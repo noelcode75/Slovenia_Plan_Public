@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Slovenian &amp; Austrian Food Guide</title>
+<style>
+  :root{
+    --bg:#f3f1ea; --fg:#2b2822; --muted:#6b665c; --accent:#1f5c4e; --accent-soft:#e3ece7; --line:#dcd7c9;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#1b1d1b; --fg:#ece8df; --muted:#9a958a; --accent:#7fcfb6; --accent-soft:#23312c; --line:#3a3c38; }
+  }
+  *{box-sizing:border-box}
+  body{margin:0; background:var(--bg); color:var(--fg); font-family:'Segoe UI',system-ui,sans-serif; padding:32px 16px;}
+  .wrap{max-width:780px; margin:0 auto; display:flex; flex-direction:column; gap:28px;}
+  .eyebrow{font-family:'Consolas',monospace; font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:var(--muted);}
+  h1{font-size:clamp(28px,5vw,38px); margin:4px 0 6px; font-weight:700;}
+  h2{font-size:22px; margin:0 0 4px; font-weight:700; border-bottom:2px solid var(--accent); padding-bottom:8px;}
+  .sub{color:var(--muted); font-size:15px; max-width:70ch; margin:0;}
+  .foodblocks{display:flex; flex-direction:column; gap:18px;}
+  .foodcard{display:grid; grid-template-columns:220px 1fr; gap:18px; border:1px solid var(--line); border-radius:12px; overflow:hidden; background:var(--accent-soft); min-width:0;}
+  .foodcard img{width:100%; height:100%; min-height:160px; object-fit:cover; display:block;}
+  .foodcard .text{padding:16px 18px 16px 0; min-width:0;}
+  .foodcard .text h3{font-size:18px; margin:0 0 6px; font-weight:700;}
+  .foodcard .text p{margin:0; font-size:14.5px; line-height:1.55; color:var(--fg);}
+  .foodcard .native{font-family:'Consolas',monospace; font-size:11.5px; color:var(--muted); letter-spacing:.03em; display:block; margin-bottom:6px;}
+  @media (max-width:560px){
+    .foodcard{grid-template-columns:1fr;}
+    .foodcard img{height:180px;}
+    .foodcard .text{padding:0 16px 16px;}
+  }
+  .foot{font-family:'Consolas',monospace; font-size:11.5px; color:var(--muted); border-top:1px solid var(--line); padding-top:14px;}
+  a{color:var(--accent); text-decoration-color:var(--line);}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div>
+    <div class="eyebrow">Reference card &middot; all bases</div>
+    <h1>Slovenian &amp; Austrian Food Guide</h1>
+    <p class="sub">Iconic local dishes to look for along the route, organised block by block &mdash; Slovenia first, then Austria. Not a restaurant list, just what to recognise on a menu or at a Christmas market stall.</p>
+  </div>
+
+  <div>
+    <h2>🇸🇮 Slovenia</h2>
+    <div class="foodblocks">
+
+      <div class="foodcard">
+        <img src="images/food/kranjska_klobasa.jpg" alt="Kranjska klobasa, Slovenian Carniolan sausage, sliced and served with mustard and bread">
+        <div class="text">
+          <span class="native">Kranjska klobasa</span>
+          <h3>Carniolan Sausage</h3>
+          <p>Slovenia's signature pork sausage, lightly smoked and seasoned with garlic and pepper &mdash; EU-protected, so the real thing only comes from this region. Usually sliced and served simply with mustard, horseradish, sauerkraut and bread. Look for it at Ljubljana's Central Market or any "klobasarna" stall.</p>
+        </div>
+      </div>
+
+      <div class="foodcard">
+        <img src="images/food/potica.jpg" alt="Potica, rolled Slovenian walnut cake, sliced to show the spiral filling">
+        <div class="text">
+          <span class="native">Potica</span>
+          <h3>Rolled Walnut Cake</h3>
+          <p>A rolled, yeasted pastry cake with a spiral of walnut filling, traditionally baked for Christmas and Easter. Other versions use poppy seed, tarragon or chocolate, but walnut is the classic. Served in thick slices with coffee &mdash; this is the dessert to try in December.</p>
+        </div>
+      </div>
+
+      <div class="foodcard">
+        <img src="images/food/struklji.jpg" alt="Struklji, Slovenian rolled dumplings, sliced and plated">
+        <div class="text">
+          <span class="native">Štruklji</span>
+          <h3>Rolled Dumplings</h3>
+          <p>Rolled dough parcels that can be sweet or savoury, filled most often with tarragon cottage cheese (skuta), then boiled or baked and sliced into rounds. Served either as a side to a meat main or on its own with breadcrumb butter. One of the most common items on any traditional Slovenian menu.</p>
+        </div>
+      </div>
+
+      <div class="foodcard">
+        <img src="images/food/jota.jpg" alt="Jota, Slovenian bean and sauerkraut stew in a bowl">
+        <div class="text">
+          <span class="native">Jota</span>
+          <h3>Bean &amp; Sauerkraut Stew</h3>
+          <p>A thick winter stew of beans, sauerkraut (or sour turnip), potato and smoked pork ribs or bacon &mdash; hearty, sour-edged comfort food from the Slovenian Littoral/Karst region. Exactly the kind of dish to order on a cold December day after a day outdoors.</p>
+        </div>
+      </div>
+
+      <div class="foodcard">
+        <img src="images/food/zlikrofi.jpg" alt="Idrijski zlikrofi, Slovenian potato-filled dumplings with a meat sauce">
+        <div class="text">
+          <span class="native">Idrijski žlikrofi</span>
+          <h3>Idrija Dumplings</h3>
+          <p>Small, ear-shaped pasta parcels filled with mashed potato, onion and bacon fat, boiled and typically topped with a bolognese-style meat sauce (bakalca). Native to the mining town of Idrija and the first Slovenian dish to earn EU-protected status &mdash; worth a detour if the route passes nearby.</p>
+        </div>
+      </div>
+
+      <div class="foodcard">
+        <img src="images/food/gibanica.jpg" alt="Prekmurska gibanica, layered Slovenian pastry with poppy seed, walnut, apple and quark fillings">
+        <div class="text">
+          <span class="native">Prekmurska gibanica</span>
+          <h3>Layered Poppy-Seed Pastry</h3>
+          <p>A dense, many-layered pastry stacking poppy seed, walnut, apple and quark (cottage cheese) fillings between sheets of filo, from the Prekmurje region near the Hungarian border. Rich and filling &mdash; one slice with coffee is usually enough. Also EU-protected as a Traditional Speciality.</p>
+        </div>
+      </div>
+
+      <div class="foodcard">
+        <img src="images/food/kremsnita.jpg" alt="Blejska kremsnita, Bled cream cake, a square of vanilla and whipped cream between puff pastry layers">
+        <div class="text">
+          <span class="native">Blejska kremšnita</span>
+          <h3>Bled Cream Cake</h3>
+          <p>A thick square of vanilla custard and whipped cream sandwiched between layers of crisp puff pastry, invented at Bled's Hotel Park in 1953 and still its signature dessert &mdash; millions sold since. A natural stop while at Lake Bled: grab a slice with a lake view.</p>
+        </div>
+      </div>
+
+      <div class="foodcard">
+        <img src="images/food/kuhano_vino.jpg" alt="Mug of mulled wine, kuhano vino, at a winter Christmas market stall">
+        <div class="text">
+          <span class="native">Kuhano vino</span>
+          <h3>Mulled Wine</h3>
+          <p>Red wine warmed with cinnamon, cloves and citrus, sold at every Christmas market stall from Ljubljana's Prešeren Square to the smaller town markets. The default way to stay warm while wandering the markets in the evening &mdash; cheap, and usually served in a keepsake mug.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div>
+    <h2>🇦🇹 Austria</h2>
+    <div class="foodblocks">
+
+      <div class="foodcard">
+        <img src="images/food/wiener_schnitzel.jpg" alt="Wiener Schnitzel, breaded veal cutlet, served with lemon and potato salad">
+        <div class="text">
+          <span class="native">Wiener Schnitzel</span>
+          <h3>Viennese Schnitzel</h3>
+          <p>A thin veal cutlet, breaded and pan-fried until golden and crisp, traditionally served with a lemon wedge and parsley or potato salad. Austria's best-known dish and on nearly every traditional menu in Vienna and Salzburg &mdash; the veal version is the authentic one, pork (Schweinsschnitzel) is the common cheaper substitute.</p>
+        </div>
+      </div>
+
+      <div class="foodcard">
+        <img src="images/food/kaiserschmarrn.jpg" alt="Kaiserschmarrn, shredded Austrian pancake dusted with sugar, served with apple sauce">
+        <div class="text">
+          <span class="native">Kaiserschmarrn</span>
+          <h3>Shredded Sugar Pancake</h3>
+          <p>A fluffy, caramelised pancake torn into irregular pieces, dusted with powdered sugar and served with stewed apples (Apfelmus) or plum compote. Supposedly created for Emperor Franz Joseph I &mdash; a classic après-ski/mountain-hut dessert, so a good fit after a day in Ramsau or Hallstatt.</p>
+        </div>
+      </div>
+
+      <div class="foodcard">
+        <img src="images/food/sachertorte.jpg" alt="Sachertorte, Viennese chocolate cake with apricot jam layer and chocolate icing, served with whipped cream">
+        <div class="text">
+          <span class="native">Sachertorte</span>
+          <h3>Viennese Chocolate Cake</h3>
+          <p>A dense chocolate sponge cake with a thin layer of apricot jam, coated in dark chocolate icing and served with a dollop of unsweetened whipped cream. Invented at Vienna's Hotel Sacher in 1832 and still their signature slice &mdash; worth having the "original" at Café Sacher itself while in Vienna.</p>
+        </div>
+      </div>
+
+      <div class="foodcard">
+        <img src="images/food/tafelspitz.jpg" alt="Tafelspitz, Austrian boiled beef, sliced and served with broth and horseradish">
+        <div class="text">
+          <span class="native">Tafelspitz</span>
+          <h3>Boiled Beef</h3>
+          <p>Prime boiled beef simmered slowly in root-vegetable broth, served sliced with the broth as a soup course first, then the meat with horseradish, apple-horseradish sauce and roast potatoes. A reputed favourite of Emperor Franz Joseph I &mdash; the classic Viennese Sunday lunch.</p>
+        </div>
+      </div>
+
+      <div class="foodcard">
+        <img src="images/food/apfelstrudel.jpg" alt="Apfelstrudel, Austrian apple strudel, sliced and served with vanilla sauce">
+        <div class="text">
+          <span class="native">Apfelstrudel</span>
+          <h3>Apple Strudel</h3>
+          <p>Thin layers of flaky pastry rolled around a spiced apple, raisin and breadcrumb filling, served warm with vanilla sauce or whipped cream. Available everywhere from Vienna's grand cafés to mountain-hut menus &mdash; an easy, reliable dessert order anywhere on the Austrian leg.</p>
+        </div>
+      </div>
+
+      <div class="foodcard">
+        <img src="images/food/semmelknodel.jpg" alt="Semmelknodel, Austrian bread dumplings, sliced and served as a side dish">
+        <div class="text">
+          <span class="native">Semmelknödel</span>
+          <h3>Bread Dumplings</h3>
+          <p>Dense dumplings made from stale bread rolls, egg and herbs, boiled and sliced into rounds &mdash; the standard side dish for goulash, roast pork or game dishes instead of potatoes. A good gravy-soaking companion on a cold-weather menu.</p>
+        </div>
+      </div>
+
+      <div class="foodcard">
+        <img src="images/food/kasespatzle.jpg" alt="Kasespatzle, Austrian cheese noodles topped with fried onions">
+        <div class="text">
+          <span class="native">Käsespätzle</span>
+          <h3>Cheese Noodles</h3>
+          <p>Small, soft egg-noodle dumplings baked or tossed with melted mountain cheese and topped with crispy fried onions &mdash; the Austrian/Alpine answer to mac and cheese. A filling, comforting order after a day on the slopes in Ramsau or Salzburg's surrounding hills.</p>
+        </div>
+      </div>
+
+      <div class="foodcard">
+        <img src="images/food/gluhwein.jpg" alt="Christmas market stall in Vienna selling mulled wine and punch in winter">
+        <div class="text">
+          <span class="native">Glühwein / Punsch</span>
+          <h3>Mulled Wine &amp; Punch</h3>
+          <p>Austria's Christmas market staple &mdash; spiced mulled wine (Glühwein) or a stronger spiced-rum punch (Punsch), served hot in a souvenir mug (a small deposit is usually added and refunded on return). Vienna's and Salzburg's markets both run exactly through the trip dates &mdash; budget time to just stand around one with a mug.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="foot">Slovenia / Austria Trip &middot; food reference card &middot; all photos via Wikimedia Commons</div>
+</div>
+</body>
+</html>

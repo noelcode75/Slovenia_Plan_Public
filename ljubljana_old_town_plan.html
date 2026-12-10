@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ljubljana Old Town Walk Plan</title>
+<style>
+  :root{
+    --bg:#f3f1ea; --fg:#2b2822; --muted:#6b665c; --accent:#1f5c4e; --accent-soft:#e3ece7; --line:#dcd7c9;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#1b1d1b; --fg:#ece8df; --muted:#9a958a; --accent:#7fcfb6; --accent-soft:#23312c; --line:#3a3c38; }
+  }
+  *{box-sizing:border-box}
+  body{margin:0; background:var(--bg); color:var(--fg); font-family:'Segoe UI',system-ui,sans-serif; padding:32px 16px;}
+  .wrap{max-width:860px; margin:0 auto; display:flex; flex-direction:column; gap:28px;}
+  .eyebrow{font-family:'Consolas',monospace; font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:var(--muted);}
+  h1{font-size:clamp(28px,5vw,38px); margin:4px 0 6px; font-weight:700;}
+  h2{font-size:21px; margin:0 0 10px; font-weight:700;}
+  .sub{color:var(--muted); font-size:15px; max-width:70ch; margin:0;}
+  .status{display:inline-flex; align-items:center; gap:8px; font-family:'Consolas',monospace; font-size:12px; letter-spacing:.04em; background:var(--accent-soft); color:var(--accent); padding:6px 12px; border-radius:999px; width:fit-content;}
+  .status::before{content:"\25CF"; font-size:10px;}
+  .facts{display:grid; grid-template-columns:repeat(2,1fr); gap:1px; background:var(--line); border:1px solid var(--line); border-radius:10px; overflow:hidden;}
+  .fact{background:var(--bg); padding:14px 16px; min-width:0;}
+  .fact .k{font-family:'Consolas',monospace; font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); margin-bottom:4px;}
+  .fact .v{font-size:15px; line-height:1.4;}
+  @media (max-width:480px){ .facts{grid-template-columns:1fr;} }
+  table.stops{width:100%; border-collapse:collapse; font-size:14px;}
+  table.stops th{text-align:left; font-family:'Consolas',monospace; font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); padding:0 8px 8px 0; border-bottom:1px solid var(--line);}
+  table.stops td{padding:10px 8px 10px 0; border-bottom:1px solid var(--line); vertical-align:top; line-height:1.5;}
+  table.stops tr:last-child td{border-bottom:none;}
+  .note{border-left:3px solid var(--accent); padding:4px 0 4px 16px; font-size:14px; color:var(--muted); line-height:1.6;}
+  .foot{font-family:'Consolas',monospace; font-size:11.5px; color:var(--muted); border-top:1px solid var(--line); padding-top:14px;}
+  a{color:var(--accent); text-decoration-color:var(--line);}
+  .gallery{display:flex; flex-direction:column; gap:14px;}
+  figure{margin:0; display:flex; gap:16px; border:1px solid var(--line); border-radius:12px; overflow:hidden; background:var(--accent-soft); min-width:0;}
+  figure img{width:220px; height:160px; object-fit:cover; display:block; flex:0 0 auto;}
+  figcaption{padding:14px 16px 14px 0; font-size:13.5px; color:var(--fg); line-height:1.5; display:flex; flex-direction:column; justify-content:center; gap:4px;}
+  figcaption .time{font-family:'Consolas',monospace; font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted);}
+  figcaption .desc{color:var(--muted); font-size:13px;}
+  @media (max-width:560px){ figure{flex-direction:column;} figure img{width:100%; height:180px;} figcaption{padding:12px 14px;} }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div>
+    <div class="eyebrow">Day 3 &middot; Ljubljana base</div>
+    <h1>Ljubljana Old Town Walk</h1>
+    <p class="sub">Sat 19 Dec &mdash; geographically-ordered walking loop through the Old Town (castle, market, cathedral, arcades, bridges, squares &amp; Christmas markets), then a short drive to Tivoli Park for Jakopič Promenade and the National Museum of Contemporary History. Old Town stops are within &approx;15 min walk of each other.</p>
+  </div>
+
+  <div class="note"><b>Reference sites:</b> <a href="http://ljubljanskigrad.si/" target="_blank" rel="noopener">ljubljanskigrad.si</a> (Ljubljana Castle) &middot; <a href="https://www.nms.si/en/" target="_blank" rel="noopener">nms.si</a> (National Museum)</div>
+
+  <div class="status">Confirmed route &mdash; Ljubljana Castle ticket booked, rest walk-in / free</div>
+
+  <div class="facts">
+    <div class="fact"><div class="k">Parking</div><div class="v">Car park at Ljubljana Castle ticketing for the Old Town loop (rate/app TBC); drive back and re-park at Tivoli Park car park for the museum/promenade leg</div></div>
+    <div class="fact"><div class="k">Route</div><div class="v">Castle (Xmas Market) &rarr; Central Market &rarr; Cathedral &rarr; Plečnik's Arcades &rarr; Dragon Bridge &rarr; Butchers' Bridge &rarr; Triple Bridge &rarr; Prešeren Sq (Xmas Market) &rarr; Congress Sq (Xmas Market) &rarr; back to Castle car park &rarr; drive to Tivoli Park car park &rarr; Jakopič Promenade &rarr; National Museum of Contemporary History &rarr; home &mdash; <a href="https://www.google.com/maps/dir/Ljubljana+Castle,+Grajska+planota+1,+1000+Ljubljana,+Slovenia/Ljubljana+Central+Market,+Vodnikov+trg,+1000+Ljubljana,+Slovenia/Roman+Catholic+Cathedral+of+St.+Nicholas,+Dolni%C4%8Darjeva+ulica+1,+1000+Ljubljana,+Slovenia/Ple%C4%8Dnik's+Arcades,+Adami%C4%8D-Lundrovo+nabre%C5%BEje,+1000+Ljubljana,+Slovenia/Dragon+Bridge,+Resljeva+c.+2,+1000+Ljubljana,+Slovenia/Butchers'+Bridge,+Petkov%C5%A1kovo+nabre%C5%BEje,+1000+Ljubljana,+Slovenia/Triple+Bridge,+Adami%C4%8D-Lundrovo+nabre%C5%BEje+1,+1000+Ljubljana,+Slovenia/Pre%C5%A1ernov+trg,+1,+1000+Ljubljana,+Slovenia/Kongresni+Trg,+Kongresni+trg,+1000+Ljubljana,+Slovenia/Tivoli+City+Park,+Ljubljana,+Slovenia/National+Museum+of+Contemporary+History,+Prešernova+cesta+23,+1000+Ljubljana,+Slovenia/@46.0512942,14.4991454,15.42z" target="_blank" rel="noopener">Google Maps route</a></div></div>
+    <div class="fact"><div class="k">Walking / drive time</div><div class="v">&approx;2.5&ndash;3h walking the Old Town loop, excluding castle dwell time; &approx;10min drive to Tivoli Park; &approx;1&ndash;1.5h for promenade + museum</div></div>
+    <div class="fact"><div class="k">Total ticketed cost</div><div class="v">&euro;100 (4 pax &mdash; &euro;76 Castle + funicular walk-up ticket, &euro;24 National Museum of Contemporary History, planned not yet booked) &mdash; everything else free to walk through</div></div>
+  </div>
+
+  <div>
+    <h2>Schedule</h2>
+    <table class="stops">
+      <tr>
+        <th>Time</th><th>Stop</th>
+      </tr>
+      <tr><td>9:00am</td><td>Breakfast at apartment</td></tr>
+      <tr><td>9:45am</td><td>Park at Ljubljana Castle car park</td></tr>
+      <tr><td>10:15am</td><td>Ljubljana Castle (Courtyard Christmas Market)</td></tr>
+      <tr><td>11:45am</td><td>Ljubljana Central Market (fresh food)</td></tr>
+      <tr><td>12:00pm</td><td>St. Nicholas's Cathedral</td></tr>
+      <tr><td>12:15pm</td><td>Plečnik's Arcades</td></tr>
+      <tr><td>12:30pm</td><td>Dragon Bridge (cross it)</td></tr>
+      <tr><td>12:45pm</td><td>The Butchers' Bridge</td></tr>
+      <tr><td>1:00pm</td><td>Triple Bridge</td></tr>
+      <tr><td>1:15pm</td><td>Lunch near Prešeren Square</td></tr>
+      <tr><td>1:45pm</td><td>Prešeren Square (Christmas Market)</td></tr>
+      <tr><td>2:15pm</td><td>Congress Square (Christmas Market)</td></tr>
+      <tr><td>2:45pm</td><td>Back to Ljubljana Castle car park</td></tr>
+      <tr><td>3:00pm</td><td>Drive to National Museum of Contemporary History @ Tivoli Park, car park</td></tr>
+      <tr><td>3:15pm</td><td>Jakopič Promenade</td></tr>
+      <tr><td>3:45pm</td><td>Walk back &mdash; National Museum of Contemporary History</td></tr>
+      <tr><td>5:00pm</td><td>Go home</td></tr>
+    </table>
+  </div>
+
+  <div>
+    <h2>Stops &mdash; tickets &amp; GPS</h2>
+    <table class="stops">
+      <tr>
+        <th>Stop</th><th>Time</th><th>Ticket</th><th>GPS / Map</th>
+      </tr>
+      <tr>
+        <td><b>Ljubljana Castle</b> (Ljubljanski grad) <a href="http://ljubljanskigrad.si/" target="_blank" rel="noopener">🔗</a><br><span style="color:var(--muted)">Viewing Tower, Funicular, Virtual Castle (Time Machine), Slovenian History Exhibition, Puppet Museum, Chapel of St. George; courtyard also hosts a small Christmas Market</span></td>
+        <td>10:15am</td>
+        <td>&euro;76 total (4 pax) &mdash; booked</td>
+        <td><a href="https://www.google.com/maps?q=46.0489,14.5086" target="_blank" rel="noopener">46.0489, 14.5086</a></td>
+      </tr>
+      <tr>
+        <td><b>Ljubljana Central Market</b> (Vodnikov trg / Pogačarjev trg)</td>
+        <td>11:45am</td>
+        <td>Free to browse; produce &amp; food stalls priced individually</td>
+        <td><a href="https://www.google.com/maps?q=46.0512,14.5069" target="_blank" rel="noopener">46.0512, 14.5069</a></td>
+      </tr>
+      <tr>
+        <td><b>St. Nicholas's Cathedral</b> (Ljubljanska stolnica)</td>
+        <td>12:00pm</td>
+        <td>Free</td>
+        <td><a href="https://www.google.com/maps?q=46.0512,14.5058" target="_blank" rel="noopener">46.0512, 14.5058</a></td>
+      </tr>
+      <tr>
+        <td><b>Plečnik's Arcades</b> (Plečnikove arkade)</td>
+        <td>12:15pm</td>
+        <td>Free to browse; stalls priced individually</td>
+        <td><a href="https://www.google.com/maps?q=46.0511,14.5066" target="_blank" rel="noopener">46.0511, 14.5066</a></td>
+      </tr>
+      <tr>
+        <td><b>Dragon Bridge</b> (Zmajski most) &mdash; cross it</td>
+        <td>12:30pm</td>
+        <td>Free</td>
+        <td><a href="https://www.google.com/maps?q=46.0509,14.5083" target="_blank" rel="noopener">46.0509, 14.5083</a></td>
+      </tr>
+      <tr>
+        <td><b>The Butchers' Bridge</b> (Mesarski most) &mdash; glass-floor footbridge, dragon &amp; frog sculptures, love-lock cables</td>
+        <td>12:45pm</td>
+        <td>Free</td>
+        <td><a href="https://www.google.com/maps?q=46.0514,14.5074" target="_blank" rel="noopener">46.0514, 14.5074</a></td>
+      </tr>
+      <tr>
+        <td><b>Triple Bridge</b> (Tromostovje)</td>
+        <td>1:00pm</td>
+        <td>Free</td>
+        <td><a href="https://www.google.com/maps?q=46.0505,14.5054" target="_blank" rel="noopener">46.0505, 14.5054</a></td>
+      </tr>
+      <tr>
+        <td><b>Prešeren Square</b> (Prešernov trg) &mdash; Christmas Market</td>
+        <td>1:45pm</td>
+        <td>Free; stalls priced individually</td>
+        <td><a href="https://www.google.com/maps?q=46.0509,14.5058" target="_blank" rel="noopener">46.0509, 14.5058</a></td>
+      </tr>
+      <tr>
+        <td><b>Congress Square</b> (Kongresni trg) &mdash; Christmas Market</td>
+        <td>2:15pm</td>
+        <td>Free; stalls priced individually</td>
+        <td><a href="https://www.google.com/maps?q=46.0498,14.5050" target="_blank" rel="noopener">46.0498, 14.5050</a></td>
+      </tr>
+      <tr>
+        <td><b>Jakopič Promenade</b> (Jakopičevo sprehajališče, Tivoli Park)</td>
+        <td>3:15pm</td>
+        <td>Free</td>
+        <td><a href="https://www.google.com/maps?q=46.0525,14.4978" target="_blank" rel="noopener">46.0525, 14.4978</a></td>
+      </tr>
+      <tr>
+        <td><b>National Museum of Contemporary History</b> (Muzej novejše zgodovine Slovenije, Cekin Mansion) <a href="https://www.nms.si/en/" target="_blank" rel="noopener">🔗</a></td>
+        <td>3:45pm</td>
+        <td>&euro;24 total (4 pax) &mdash; planned, not yet booked</td>
+        <td><a href="https://www.google.com/maps?q=46.0557,14.4947" target="_blank" rel="noopener">46.0557, 14.4947</a></td>
+      </tr>
+    </table>
+  </div>
+
+  <div>
+    <h2>What each stop looks like</h2>
+    <div class="gallery">
+      <figure>
+        <img src="images/lj_castle.jpg" alt="Ljubljana Castle on its hill above the city">
+        <figcaption><span class="time">10:15am</span><b>Ljubljana Castle</b><span class="desc">Hilltop fortress overlooking the Old Town, courtyard Christmas Market &mdash; &euro;76 total (4 pax), booked</span></figcaption>
+      </figure>
+      <figure>
+        <img src="images/lj_central_market.jpg" alt="Pogačarjev trg, site of Ljubljana's Central Market">
+        <figcaption><span class="time">11:45am</span><b>Ljubljana Central Market</b><span class="desc">Fresh produce &amp; food stalls &mdash; free to browse, stalls priced individually</span></figcaption>
+      </figure>
+      <figure>
+        <img src="images/lj_cathedral_interior.jpg" alt="Interior nave of Ljubljana Cathedral of St. Nicholas">
+        <figcaption><span class="time">12:00pm</span><b>St. Nicholas's Cathedral</b><span class="desc">Baroque interior &mdash; free</span></figcaption>
+      </figure>
+      <figure>
+        <img src="images/lj_plecnik_arcades.jpg" alt="Plečnik's Arcades along the Ljubljanica riverfront at dusk, cathedral towers behind">
+        <figcaption><span class="time">12:15pm</span><b>Plečnik's Arcades</b><span class="desc">Riverside colonnade market hall, cathedral behind &mdash; free to browse</span></figcaption>
+      </figure>
+      <figure>
+        <img src="images/lj_dragon_bridge.jpg" alt="Dragon Bridge with one of its four dragon statues">
+        <figcaption><span class="time">12:30pm</span><b>Dragon Bridge</b><span class="desc">One of the four dragon statues guarding the bridge &mdash; cross it, free</span></figcaption>
+      </figure>
+      <figure>
+        <img src="images/lj_butchers_bridge.jpg" alt="View from the Butchers' Bridge toward Plečnik's Arcades, with love-lock railings in the foreground">
+        <figcaption><span class="time">12:45pm</span><b>The Butchers' Bridge</b><span class="desc">Glass-floor footbridge with dragon &amp; frog sculptures and love-lock railings &mdash; free</span></figcaption>
+      </figure>
+      <figure>
+        <img src="images/lj_triple_bridge.jpg" alt="Triple Bridge (Tromostovje) over the Ljubljanica river">
+        <figcaption><span class="time">1:00pm</span><b>Triple Bridge</b><span class="desc">Three-way crossing (Tromostovje) into the Old Town &mdash; free</span></figcaption>
+      </figure>
+      <figure>
+        <img src="images/lj_preseren_sq.jpg" alt="Triple Bridge and Prešeren Square seen from the Ljubljanica river">
+        <figcaption><span class="time">1:45pm</span><b>Prešeren Square</b><span class="desc">Main square &amp; Christmas Market &mdash; free; stalls priced individually</span></figcaption>
+      </figure>
+      <figure>
+        <img src="images/lj_congress_sq.jpg" alt="Congress Square in Ljubljana">
+        <figcaption><span class="time">2:15pm</span><b>Congress Square</b><span class="desc">Christmas Market &mdash; free; stalls priced individually</span></figcaption>
+      </figure>
+      <figure>
+        <img src="images/lj_tivoli_park.jpg" alt="Jakopič Promenade, the main tree-lined path through Tivoli City Park">
+        <figcaption><span class="time">3:15pm</span><b>Jakopič Promenade</b><span class="desc">Tree-lined main promenade through Tivoli Park &mdash; free</span></figcaption>
+      </figure>
+      <figure>
+        <img src="images/lj_national_museum.jpg" alt="Cekin Mansion in Tivoli Park, home of the National Museum of Contemporary History">
+        <figcaption><span class="time">3:45pm</span><b>National Museum of Contemporary History</b><span class="desc">Cekin Mansion, inside Tivoli Park &mdash; &euro;24 total (4 pax), planned</span></figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <div class="note">
+    GPS pins are approximate coordinates for each landmark &mdash; confirm exact pins against the linked map before the day. Stop order follows geographic proximity for an efficient walking loop. Castle ticket is set; the Old Town loop and museum visit are planned, rest is flexible. Confirm both car park rates/apps on arrival.
+  </div>
+
+  <div class="foot">Slovenia / Austria Trip &middot; DASHBOARD_v3 reference card &middot; Day 3 (19 Dec) consolidated stop list &middot; most photos via Wikimedia Commons (CC BY-SA / CC BY, individual photographers credited on each file's Commons page); Tivoli Park, Plečnik's Arcades &amp; The Butchers' Bridge photos via visitljubljana.com, National Museum of Contemporary History photo via muzej-nz.si</div>
+</div>
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ice Skating at Ledena Planica Plan</title>
+<style>
+  :root{
+    --bg:#f3f1ea; --fg:#2b2822; --muted:#6b665c; --accent:#1f5c4e; --accent-soft:#e3ece7; --line:#dcd7c9;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#1b1d1b; --fg:#ece8df; --muted:#9a958a; --accent:#7fcfb6; --accent-soft:#23312c; --line:#3a3c38; }
+  }
+  *{box-sizing:border-box}
+  body{margin:0; background:var(--bg); color:var(--fg); font-family:'Segoe UI',system-ui,sans-serif; padding:32px 16px;}
+  .wrap{max-width:860px; margin:0 auto; display:flex; flex-direction:column; gap:28px;}
+  .eyebrow{font-family:'Consolas',monospace; font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:var(--muted);}
+  h1{font-size:clamp(28px,5vw,38px); margin:4px 0 6px; font-weight:700;}
+  h2{font-size:21px; margin:0 0 10px; font-weight:700;}
+  .sub{color:var(--muted); font-size:15px; max-width:70ch; margin:0;}
+  .status{display:inline-flex; align-items:center; gap:8px; font-family:'Consolas',monospace; font-size:12px; letter-spacing:.04em; background:var(--accent-soft); color:var(--accent); padding:6px 12px; border-radius:999px; width:fit-content;}
+  .status::before{content:"\25CF"; font-size:10px;}
+  .facts{display:grid; grid-template-columns:repeat(2,1fr); gap:1px; background:var(--line); border:1px solid var(--line); border-radius:10px; overflow:hidden;}
+  .fact{background:var(--bg); padding:14px 16px; min-width:0;}
+  .fact .k{font-family:'Consolas',monospace; font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); margin-bottom:4px;}
+  .fact .v{font-size:15px; line-height:1.4;}
+  @media (max-width:480px){ .facts{grid-template-columns:1fr;} }
+  .note{border-left:3px solid var(--accent); padding:4px 0 4px 16px; font-size:14px; color:var(--muted); line-height:1.6;}
+  .pricetable{width:100%; border-collapse:collapse; font-size:14px;}
+  .pricetable th, .pricetable td{text-align:left; padding:8px 10px; border-bottom:1px solid var(--line);}
+  .pricetable th{color:var(--muted); font-family:'Consolas',monospace; font-size:11.5px; text-transform:uppercase; letter-spacing:.04em;}
+  .pricetable td.amt{text-align:right; font-variant-numeric:tabular-nums; font-weight:600;}
+  .foot{font-family:'Consolas',monospace; font-size:11.5px; color:var(--muted); border-top:1px solid var(--line); padding-top:14px;}
+  a{color:var(--accent); text-decoration-color:var(--line);}
+  .gallery{display:flex; flex-direction:column; gap:14px;}
+  figure{margin:0; display:flex; gap:16px; border:1px solid var(--line); border-radius:12px; overflow:hidden; background:var(--accent-soft); min-width:0;}
+  figure img{width:220px; height:160px; object-fit:cover; display:block; flex:0 0 auto;}
+  figcaption{padding:14px 16px 14px 0; font-size:13.5px; color:var(--fg); line-height:1.5; display:flex; flex-direction:column; justify-content:center; gap:4px;}
+  figcaption .time{font-family:'Consolas',monospace; font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted);}
+  figcaption .desc{color:var(--muted); font-size:13px;}
+  @media (max-width:560px){ figure{flex-direction:column;} figure img{width:100%; height:180px;} figcaption{padding:12px 14px;} }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div>
+    <div class="eyebrow">Winter activity &middot; Rateče / Planica Nordic Centre</div>
+    <h1>Ice Skating &mdash; Ledena Planica</h1>
+    <p class="sub">Outdoor public ice rink at the Planica Nordic Centre in Rateče, a few km from Kranjska Gora town. Easy walk-in skating session &mdash; no reservation needed, unlike the guided curling lanes at the same rink.</p>
+  </div>
+
+  <div class="note"><b>Reference site:</b> <a href="https://www.nc-planica.si/en/activities/ice-skating-rink-ledena-planica/" target="_blank" rel="noopener">nc-planica.si</a></div>
+
+  <div class="status">Walk-in &mdash; no booking required, pay on arrival</div>
+
+  <div class="facts">
+    <div class="fact"><div class="k">Venue</div><div class="v">Ledena Planica ice rink, Planica Nordic Centre &mdash; Rateče 167, 4283 Rateče-Planica, Slovenia (same site as the ski jumping hills &amp; curling lanes)</div></div>
+    <div class="fact"><div class="k">GPS / Maps</div><div class="v"><a href="https://maps.google.com/?q=Nordijski+center+Planica,+Rate%C4%8De+167,+4283+Rate%C4%8De-Planica" target="_blank" rel="noopener">🔗 Open in Google Maps</a> (search pin on venue address &mdash; no exact lat/long published)</div></div>
+    <div class="fact"><div class="k">Booking</div><div class="v">None needed &mdash; public daily skating, pay at the rink</div></div>
+    <div class="fact"><div class="k">Skate/helmet rental</div><div class="v">Available on-site &mdash; no need to bring your own</div></div>
+  </div>
+
+  <div>
+    <h2>Cost for 4 pax (2 adults + 2 kids)</h2>
+    <table class="pricetable">
+      <thead><tr><th>Item</th><th style="text-align:right">EUR</th><th style="text-align:right">SGD</th></tr></thead>
+      <tbody>
+        <tr><td>Daily public skating entry &mdash; family package (2 adults + 2 kids)</td><td class="amt">€20</td><td class="amt">S$29.60</td></tr>
+        <tr><td>Skate + helmet rental &mdash; family package (3&ndash;4 people, up to 1.5h)</td><td class="amt">€15</td><td class="amt">S$22.20</td></tr>
+        <tr><td><b>Total for our 4 pax</b></td><td class="amt"><b>€35</b></td><td class="amt"><b>S$51.80</b></td></tr>
+      </tbody>
+    </table>
+    <p style="font-size:13px; color:var(--muted); margin-top:8px;">Individual rates if family packages don't apply: entry €8/adult, €6/child up to 14; skate rental €5pp (1.5h), helmet €1pp. Prices are from the venue's published 2025/26 season list &mdash; reconfirm for Dec 2026.</p>
+  </div>
+
+  <div>
+    <h2>What it looks like</h2>
+    <div class="gallery">
+      <figure>
+        <img src="images/planica_winter_scene.jpg" alt="People ice skating on the Ledena Planica rink with the ski jumping hills in the background">
+        <figcaption><span class="time">Walk-in</span><b>Ledena Planica rink</b><span class="desc">Skaters on the public rink, ski jumping hills behind &mdash; €20 family entry (2 adults + 2 kids)</span></figcaption>
+      </figure>
+      <figure>
+        <img src="images/planica_skater_actual.jpg" alt="Person lacing up figure skates rinkside at Ledena Planica">
+        <figcaption><span class="time">On arrival</span><b>Rental skates</b><span class="desc">Lacing up rinkside &mdash; skate + helmet rental available on-site, €15 family package (up to 1.5h)</span></figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <div class="note">
+    No reservation needed &mdash; just show up, pay entry + rental at the counter. Good as a low-key follow-on to the booked curling session the same day (22 Dec), since it's the same venue. Confirm current-season hours and prices via <a href="https://www.nc-planica.si/en/activities/ice-skating-rink-ledena-planica/" target="_blank" rel="noopener">nc-planica.si</a> or <a href="mailto:info@nc-planica.si">info@nc-planica.si</a> closer to the date.
+  </div>
+
+  <div class="foot">Slovenia / Austria Trip &middot; Kranjska Gora reference card &middot; pricing via nc-planica.si (Nov 2026, 2025/26 season list); photos via nc-planica.si press/gallery images</div>
+</div>
+</body>
+</html>

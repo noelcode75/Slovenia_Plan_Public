@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alpska Vasica (Alpine Village) Plan</title>
+<style>
+  :root{
+    --bg:#f3f1ea; --fg:#2b2822; --muted:#6b665c; --accent:#1f5c4e; --accent-soft:#e3ece7; --line:#dcd7c9;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#1b1d1b; --fg:#ece8df; --muted:#9a958a; --accent:#7fcfb6; --accent-soft:#23312c; --line:#3a3c38; }
+  }
+  *{box-sizing:border-box}
+  body{margin:0; background:var(--bg); color:var(--fg); font-family:'Segoe UI',system-ui,sans-serif; padding:32px 16px;}
+  .wrap{max-width:860px; margin:0 auto; display:flex; flex-direction:column; gap:28px;}
+  .eyebrow{font-family:'Consolas',monospace; font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:var(--muted);}
+  h1{font-size:clamp(28px,5vw,38px); margin:4px 0 6px; font-weight:700;}
+  h2{font-size:21px; margin:0 0 10px; font-weight:700;}
+  .sub{color:var(--muted); font-size:15px; max-width:70ch; margin:0;}
+  .status{display:inline-flex; align-items:center; gap:8px; font-family:'Consolas',monospace; font-size:12px; letter-spacing:.04em; background:var(--accent-soft); color:var(--accent); padding:6px 12px; border-radius:999px; width:fit-content;}
+  .status::before{content:"\25CF"; font-size:10px;}
+  .facts{display:grid; grid-template-columns:repeat(2,1fr); gap:1px; background:var(--line); border:1px solid var(--line); border-radius:10px; overflow:hidden;}
+  .fact{background:var(--bg); padding:14px 16px; min-width:0;}
+  .fact .k{font-family:'Consolas',monospace; font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); margin-bottom:4px;}
+  .fact .v{font-size:15px; line-height:1.4;}
+  @media (max-width:480px){ .facts{grid-template-columns:1fr;} }
+  table.stops{width:100%; border-collapse:collapse; font-size:14px;}
+  table.stops th{text-align:left; font-family:'Consolas',monospace; font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); padding:0 8px 8px 0; border-bottom:1px solid var(--line);}
+  table.stops td{padding:10px 8px 10px 0; border-bottom:1px solid var(--line); vertical-align:top; line-height:1.5;}
+  table.stops tr:last-child td{border-bottom:none;}
+  .note{border-left:3px solid var(--accent); padding:4px 0 4px 16px; font-size:14px; color:var(--muted); line-height:1.6;}
+  .foot{font-family:'Consolas',monospace; font-size:11.5px; color:var(--muted); border-top:1px solid var(--line); padding-top:14px;}
+  a{color:var(--accent); text-decoration-color:var(--line);}
+  .gallery{display:flex; flex-direction:column; gap:14px;}
+  figure{margin:0; display:flex; gap:16px; border:1px solid var(--line); border-radius:12px; overflow:hidden; background:var(--accent-soft); min-width:0;}
+  figure img{width:220px; height:160px; object-fit:cover; display:block; flex:0 0 auto;}
+  figcaption{padding:14px 16px 14px 0; font-size:13.5px; color:var(--fg); line-height:1.5; display:flex; flex-direction:column; justify-content:center; gap:4px;}
+  figcaption .time{font-family:'Consolas',monospace; font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted);}
+  figcaption .desc{color:var(--muted); font-size:13px;}
+  @media (max-width:560px){ figure{flex-direction:column;} figure img{width:100%; height:180px;} figcaption{padding:12px 14px;} }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div>
+    <div class="eyebrow">Evening add-on &middot; Kranjska Gora base</div>
+    <h1>Alpska Vasica &mdash; Alpine Village Christmas Market</h1>
+    <p class="sub">Kranjska Gora's own festive market: small wooden huts on the central square selling local artisan gifts and mulled wine, part of the town's "Čarobna Kranjska Gora" (Magical Kranjska Gora) holiday programme. Easy to combine with the Zelenci sunset walk earlier the same evening.</p>
+  </div>
+
+  <div class="note"><b>Reference site:</b> <a href="https://kranjska-gora.si/en" target="_blank" rel="noopener">kranjska-gora.si</a></div>
+
+  <div class="status">Unconfirmed daily hours &mdash; verify closer to travel dates</div>
+
+  <div class="facts">
+    <div class="fact"><div class="k">Location</div><div class="v">Central square of Kranjska Gora ("Alpska vasica"), in front of the Church of the Assumption &mdash; walkable from most town-centre stays</div></div>
+    <div class="fact"><div class="k">GPS</div><div class="v">46.4833, 13.7889 &mdash; <a href="https://www.google.com/maps?q=46.4833,13.7889" target="_blank" rel="noopener">map</a> (approximate, central square)</div></div>
+    <div class="fact"><div class="k">2026 opening</div><div class="v">Sat 28 Nov 2026, 19:00 &mdash; official lighting ceremony + concert by Tanja Žagar</div></div>
+    <div class="fact"><div class="k">Season</div><div class="v">Part of "Čarobna Kranjska Gora" programme &mdash; sources give either 28 Nov&ndash;31 Dec or 28 Nov&ndash;3 Jan 2026/27. Our visit (21&ndash;26 Dec) falls inside this window either way</div></div>
+    <div class="fact"><div class="k">Entry fee</div><div class="v">Free to walk through; stalls/food/drinks priced individually</div></div>
+    <div class="fact"><div class="k">On offer</div><div class="v">Small wooden houses with local artisan gifts, hot drinks (mulled wine etc.), festive lights; a mini Santa's workshop at Ljudski dom for kids on opening day</div></div>
+    <div class="fact"><div class="k">Don't confuse with</div><div class="v">The separate "Alpine Advent Market" at the Slovenian Alpine Museum in Mojstrana (not Kranjska Gora town) &mdash; different market, different venue</div></div>
+  </div>
+
+  <div>
+    <h2>Festive programme near our dates</h2>
+    <table class="stops">
+      <tr>
+        <th>Date</th><th>Event</th>
+      </tr>
+      <tr><td>28 Nov</td><td>Lighting of festive lights &amp; official opening, Alpska vasica central square, 19:00 &mdash; concert by Tanja Žagar, Santa's-letter workshop at Ljudski dom</td></tr>
+      <tr><td>29 Nov</td><td>Children's show at Ljudski dom (festive programme)</td></tr>
+      <tr><td>4&ndash;5 Dec</td><td>Concerts as part of "Čarobna Kranjska Gora"</td></tr>
+      <tr><td>21&ndash;26 Dec</td><td><b>Our stay</b> &mdash; market stalls expected to still be running on the square; no confirmed daily hours published for this window</td></tr>
+      <tr><td>31 Dec&ndash;3 Jan</td><td>Possible New Year closing of the programme (date conflicts in sources &mdash; verify)</td></tr>
+    </table>
+  </div>
+
+  <div>
+    <h2>What it looks like</h2>
+    <div class="gallery">
+      <figure>
+        <img src="images/kg_village_winter.jpg" alt="Kranjska Gora town in winter with snow-covered buildings">
+        <figcaption><span class="time">Evening</span><b>Kranjska Gora town centre</b><span class="desc">Snow-covered town centre where the market sets up on the central square &mdash; free to walk through</span></figcaption>
+      </figure>
+      <figure>
+        <img src="images/kg_mountains_winter.jpg" alt="Snow-covered mountains surrounding Kranjska Gora">
+        <figcaption><span class="time">Evening</span><b>Julian Alps backdrop</b><span class="desc">The mountain backdrop that frames the town's winter village &mdash; free, part of the setting</span></figcaption>
+      </figure>
+      <figure>
+        <img src="images/christmas_market_snow_illustrative.jpg" alt="Illustrative photo of a snowy wooden Christmas market at night with lights">
+        <figcaption><span class="time">Evening</span><b>Market stalls (illustrative)</b><span class="desc">A snowy wooden Christmas market at night &mdash; not an actual Alpska Vasica photo; official photos weren't available to embed. Stalls priced individually</span></figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <div class="note">
+    No official daily opening hours or a firm closing date for the market stalls themselves were published at time of writing &mdash; only the opening-night event (28 Nov) and a handful of concert dates are confirmed. GPS pin is an approximate central-square coordinate &mdash; confirm against the linked map. Check <a href="https://kranjska-gora.si/en" target="_blank" rel="noopener">kranjska-gora.si</a> or their Facebook page closer to 21 Dec 2026 to confirm stalls are still open and get exact hours.
+  </div>
+
+  <div class="foot">Slovenia / Austria Trip &middot; Kranjska Gora reference card &middot; event details via kranjska-gora.si (Nov 2026 listings); photos via Wikimedia Commons (general Kranjska Gora winter scenes + one illustrative generic Christmas-market photo, not an on-site photo of this market)</div>
+</div>
+</body>
+</html>

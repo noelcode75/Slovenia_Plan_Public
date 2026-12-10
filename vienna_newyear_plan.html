@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vienna City Day Trip Plan</title>
+<style>
+  :root{
+    --bg:#f3f1ea; --fg:#2b2822; --muted:#6b665c; --accent:#1f5c4e; --accent-soft:#e3ece7; --line:#dcd7c9;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#1b1d1b; --fg:#ece8df; --muted:#9a958a; --accent:#7fcfb6; --accent-soft:#23312c; --line:#3a3c38; }
+  }
+  *{box-sizing:border-box}
+  body{margin:0; background:var(--bg); color:var(--fg); font-family:'Segoe UI',system-ui,sans-serif; padding:32px 16px;}
+  .wrap{max-width:860px; margin:0 auto; display:flex; flex-direction:column; gap:28px;}
+  .eyebrow{font-family:'Consolas',monospace; font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:var(--muted);}
+  h1{font-size:clamp(28px,5vw,38px); margin:4px 0 6px; font-weight:700;}
+  h2{font-size:21px; margin:0 0 10px; font-weight:700;}
+  .sub{color:var(--muted); font-size:15px; max-width:70ch; margin:0;}
+  .status{display:inline-flex; align-items:center; gap:8px; font-family:'Consolas',monospace; font-size:12px; letter-spacing:.04em; background:var(--accent-soft); color:var(--accent); padding:6px 12px; border-radius:999px; width:fit-content;}
+  .status::before{content:"\25CF"; font-size:10px;}
+  .facts{display:grid; grid-template-columns:repeat(2,1fr); gap:1px; background:var(--line); border:1px solid var(--line); border-radius:10px; overflow:hidden;}
+  .fact{background:var(--bg); padding:14px 16px; min-width:0;}
+  .fact .k{font-family:'Consolas',monospace; font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); margin-bottom:4px;}
+  .fact .v{font-size:15px; line-height:1.4;}
+  @media (max-width:480px){ .facts{grid-template-columns:1fr;} }
+  table.stops{width:100%; border-collapse:collapse; font-size:14px;}
+  table.stops th{text-align:left; font-family:'Consolas',monospace; font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); padding:0 8px 8px 0; border-bottom:1px solid var(--line);}
+  table.stops td{padding:10px 8px 10px 0; border-bottom:1px solid var(--line); vertical-align:top; line-height:1.5;}
+  table.stops tr:last-child td{border-bottom:none;}
+  .note{border-left:3px solid var(--accent); padding:4px 0 4px 16px; font-size:14px; color:var(--muted); line-height:1.6;}
+  .foot{font-family:'Consolas',monospace; font-size:11.5px; color:var(--muted); border-top:1px solid var(--line); padding-top:14px;}
+  a{color:var(--accent); text-decoration-color:var(--line);}
+  .gallery{display:flex; flex-direction:column; gap:14px;}
+  figure{margin:0; display:flex; gap:16px; border:1px solid var(--line); border-radius:12px; overflow:hidden; background:var(--accent-soft); min-width:0;}
+  figure img{width:220px; height:160px; object-fit:cover; display:block; flex:0 0 auto;}
+  figcaption{padding:14px 16px 14px 0; font-size:13.5px; color:var(--fg); line-height:1.5; display:flex; flex-direction:column; justify-content:center; gap:4px;}
+  figcaption .time{font-family:'Consolas',monospace; font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted);}
+  figcaption .desc{color:var(--muted); font-size:13px;}
+  @media (max-width:560px){ figure{flex-direction:column;} figure img{width:100%; height:180px;} figcaption{padding:12px 14px;} }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div>
+    <div class="eyebrow">Day 15 &middot; Vienna base</div>
+    <h1>Vienna City Day Trip</h1>
+    <p class="sub">Thu 31 Dec &mdash; New Year's Eve walking loop through central Vienna: Prater &amp; the Riesenrad, Stephansdom, the Graben, Hofburg Palace, Heldenplatz, Volksgarten, the Staatsoper, and the Silvesterpfad (Vienna's open-air NYE trail) finishing at the Rathausplatz countdown.</p>
+  </div>
+
+  <div class="note"><b>Reference sites:</b> <a href="http://wienerriesenrad.com/" target="_blank" rel="noopener">wienerriesenrad.com</a> &middot; <a href="http://stephanskirche.at/" target="_blank" rel="noopener">stephanskirche.at</a> &middot; <a href="http://hofburg-wien.at/" target="_blank" rel="noopener">hofburg-wien.at</a> &middot; <a href="http://wiener-staatsoper.at/" target="_blank" rel="noopener">wiener-staatsoper.at</a> &middot; <a href="http://silvesterpfad.at/" target="_blank" rel="noopener">silvesterpfad.at</a></div>
+
+  <div class="status">Planned route &mdash; Riesenrad is the only ticketed stop; everything else is free to walk through</div>
+
+  <div class="facts">
+    <div class="fact"><div class="k">Base</div><div class="v">Walking + U-Bahn from apartment in Vienna &mdash; no parking needed for the loop itself</div></div>
+    <div class="fact"><div class="k">Route</div><div class="v">Prater &amp; Riesenrad &rarr; Stephansdom &rarr; Graben &amp; Pestsäule &rarr; Hofburg &rarr; Heldenplatz &rarr; Volksgarten &rarr; Staatsoper &rarr; Silvesterpfad (Stephansplatz &amp; Graben) &rarr; Rathausplatz Countdown</div></div>
+    <div class="fact"><div class="k">Walking time</div><div class="v">&approx;3&ndash;4h total between stops, excluding dwell time, plus U-Bahn from/to Prater</div></div>
+    <div class="fact"><div class="k">Total ticketed cost</div><div class="v">Wiener Riesenrad only &mdash; price TBC/confirm on arrival; rest free to walk through (Silvesterpfad is Vienna's free open-air NYE street festival)</div></div>
+  </div>
+
+  <div>
+    <h2>Schedule</h2>
+    <table class="stops">
+      <tr>
+        <th>Time</th><th>Stop</th>
+      </tr>
+      <tr><td>8:00am</td><td>Breakfast at apartment</td></tr>
+      <tr><td>9:30am</td><td>Prater park walk (free) &mdash; Riesenrad opens 10:00am, too early to ride at 9:30</td></tr>
+      <tr><td>10:00am</td><td>Wiener Riesenrad</td></tr>
+      <tr><td>11:40am</td><td>Stephansdom</td></tr>
+      <tr><td>12:10pm</td><td>Graben &amp; Pestsäule</td></tr>
+      <tr><td>12:25pm</td><td>Hofburg Palace</td></tr>
+      <tr><td>12:55pm</td><td>Heldenplatz</td></tr>
+      <tr><td>1:10pm</td><td>Volksgarten</td></tr>
+      <tr><td>1:30pm</td><td>Lunch near the Ring</td></tr>
+      <tr><td>2:15pm</td><td>Wiener Staatsoper</td></tr>
+      <tr><td>2:30pm</td><td>Silvesterpfad &ndash; Stephansplatz</td></tr>
+      <tr><td>3:30pm</td><td>Silvesterpfad &ndash; Graben</td></tr>
+      <tr><td>6:00pm</td><td>Dinner: Silvesterpfad food stalls</td></tr>
+      <tr><td>7:00pm</td><td>Rathausplatz Countdown</td></tr>
+    </table>
+  </div>
+
+  <div>
+    <h2>Stops &mdash; tickets &amp; GPS</h2>
+    <table class="stops">
+      <tr>
+        <th>Stop</th><th>Time</th><th>Ticket</th><th>GPS / Map</th>
+      </tr>
+      <tr>
+        <td><b>Prater &amp; Wiener Riesenrad</b> <a href="http://wienerriesenrad.com/" target="_blank" rel="noopener">🔗</a><br><span style="color:var(--muted)">Park walk from 9:30am; wheel opens 10:00am</span></td>
+        <td>9:30am&ndash;10:00am</td>
+        <td>Prater park free; Riesenrad ride ticket &mdash; price TBC, confirm on arrival</td>
+        <td><a href="https://www.google.com/maps?q=48.2165,16.3953" target="_blank" rel="noopener">48.2165, 16.3953</a></td>
+      </tr>
+      <tr>
+        <td><b>Stephansdom</b> &mdash; St. Stephen's Cathedral <a href="http://stephanskirche.at/" target="_blank" rel="noopener">🔗</a><br><span style="color:var(--muted)">Nave free; North Tower lift &amp; catacombs priced separately if visited. Interior/catacombs have a restricted window 3:30&ndash;4:30pm on 31 Dec &mdash; doesn't affect this morning visit</span></td>
+        <td>11:40am</td>
+        <td>Nave free; tower/catacombs optional (not booked)</td>
+        <td><a href="https://www.google.com/maps?q=48.2082,16.3738" target="_blank" rel="noopener">48.2082, 16.3738</a></td>
+      </tr>
+      <tr>
+        <td><b>Graben &amp; Pestsäule</b> (Plague Column)</td>
+        <td>12:10pm</td>
+        <td>Free</td>
+        <td><a href="https://www.google.com/maps?q=48.2094,16.3701" target="_blank" rel="noopener">48.2094, 16.3701</a></td>
+      </tr>
+      <tr>
+        <td><b>Hofburg Palace</b> &mdash; Michaelerkuppel &amp; courtyards <a href="http://hofburg-wien.at/" target="_blank" rel="noopener">🔗</a><br><span style="color:var(--muted)">Courtyards free to walk; Sisi Museum/Imperial Apartments entry priced separately if visited</span></td>
+        <td>12:25pm</td>
+        <td>Courtyards free; museum optional (not booked)</td>
+        <td><a href="https://www.google.com/maps?q=48.2066,16.3658" target="_blank" rel="noopener">48.2066, 16.3658</a></td>
+      </tr>
+      <tr>
+        <td><b>Heldenplatz</b></td>
+        <td>12:55pm</td>
+        <td>Free</td>
+        <td><a href="https://www.google.com/maps?q=48.2066,16.3637" target="_blank" rel="noopener">48.2066, 16.3637</a></td>
+      </tr>
+      <tr>
+        <td><b>Volksgarten</b></td>
+        <td>1:10pm</td>
+        <td>Free &mdash; public park</td>
+        <td><a href="https://www.google.com/maps?q=48.2083,16.3608" target="_blank" rel="noopener">48.2083, 16.3608</a></td>
+      </tr>
+      <tr>
+        <td><b>Wiener Staatsoper</b> &mdash; Vienna State Opera <a href="http://wiener-staatsoper.at/" target="_blank" rel="noopener">🔗</a></td>
+        <td>2:15pm</td>
+        <td>Free to view exterior; standing/seated tickets priced separately if attending a performance</td>
+        <td><a href="https://www.google.com/maps?q=48.2035,16.3691" target="_blank" rel="noopener">48.2035, 16.3691</a></td>
+      </tr>
+      <tr>
+        <td><b>Silvesterpfad</b> &mdash; Stephansplatz &amp; Graben <a href="http://silvesterpfad.at/" target="_blank" rel="noopener">🔗</a><br><span style="color:var(--muted)">Vienna's open-air New Year's Eve trail &mdash; stages, food stalls, fireworks zones along the Ring</span></td>
+        <td>2:30pm&ndash;3:30pm</td>
+        <td>Free entry; food &amp; drink stalls priced individually</td>
+        <td><a href="https://www.google.com/maps?q=48.2082,16.3738" target="_blank" rel="noopener">48.2082, 16.3738</a></td>
+      </tr>
+      <tr>
+        <td><b>Rathausplatz Countdown</b></td>
+        <td>7:00pm</td>
+        <td>Free &mdash; midnight countdown &amp; fireworks viewing</td>
+        <td><a href="https://www.google.com/maps?q=48.2103,16.3568" target="_blank" rel="noopener">48.2103, 16.3568</a></td>
+      </tr>
+    </table>
+  </div>
+
+  <div>
+    <h2>What each stop looks like</h2>
+    <div class="gallery">
+      <figure>
+        <img src="images/vienna_riesenrad.jpg" alt="Wiener Riesenrad giant ferris wheel in the Prater, Vienna">
+        <figcaption><span class="time">9:30&ndash;10:00am</span><b>Prater &amp; Wiener Riesenrad</b><span class="desc">Vienna's historic Ferris wheel at the entrance of the Prater park &mdash; park free from 9:30am, wheel opens 10:00am, ride ticket price TBC/confirm on arrival</span></figcaption>
+      </figure>
+      <figure>
+        <img src="images/vienna_stephansdom.jpg" alt="Stephansdom, St. Stephen's Cathedral facade in Vienna">
+        <figcaption><span class="time">11:40am</span><b>Stephansdom</b><span class="desc">Gothic cathedral with its iconic tiled roof &mdash; nave free; tower/catacombs optional, not booked</span></figcaption>
+      </figure>
+      <figure>
+        <img src="images/vienna_graben.jpg" alt="Graben street with the Pestsäule plague column in Vienna">
+        <figcaption><span class="time">12:10pm</span><b>Graben &amp; Pestsäule</b><span class="desc">Baroque plague column on the elegant Graben pedestrian street &mdash; free</span></figcaption>
+      </figure>
+      <figure>
+        <img src="images/vienna_hofburg.jpg" alt="Hofburg Palace courtyard and Michaelerkuppel dome in Vienna">
+        <figcaption><span class="time">12:25pm</span><b>Hofburg Palace</b><span class="desc">Former imperial palace, Michaelerkuppel dome &amp; courtyards &mdash; free to walk through; museums optional</span></figcaption>
+      </figure>
+      <figure>
+        <img src="images/vienna_heldenplatz.jpg" alt="Heldenplatz square with equestrian monument in Vienna">
+        <figcaption><span class="time">12:55pm</span><b>Heldenplatz</b><span class="desc">Imperial square with the Prince Eugene &amp; Archduke Charles equestrian monuments &mdash; free</span></figcaption>
+      </figure>
+      <figure>
+        <img src="images/vienna_volksgarten.jpg" alt="Volksgarten park pavilion in Vienna">
+        <figcaption><span class="time">1:10pm</span><b>Volksgarten</b><span class="desc">Public park with rose garden and the Theseus Temple pavilion &mdash; free</span></figcaption>
+      </figure>
+      <figure>
+        <img src="images/vienna_staatsoper.jpg" alt="Wiener Staatsoper, Vienna State Opera house at dusk">
+        <figcaption><span class="time">2:15pm</span><b>Wiener Staatsoper</b><span class="desc">Neo-Renaissance opera house on the Ring &mdash; free to view exterior; performance tickets priced separately</span></figcaption>
+      </figure>
+      <figure>
+        <img src="images/vienna_silvesterpfad.jpg" alt="Silvesterpfad New Year's Eve street festival in Vienna">
+        <figcaption><span class="time">2:30pm</span><b>Silvesterpfad</b><span class="desc">Vienna's open-air New Year's Eve trail &mdash; stages and stalls along Stephansplatz &amp; the Graben, free entry</span></figcaption>
+      </figure>
+      <figure>
+        <img src="images/vienna_rathausplatz.jpg" alt="Rathausplatz Christmas and New Year market in front of Vienna City Hall">
+        <figcaption><span class="time">7:00pm</span><b>Rathausplatz Countdown</b><span class="desc">New Year's Eve countdown &amp; fireworks viewing in front of the neo-Gothic City Hall &mdash; free</span></figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <div class="note">
+    GPS pins are approximate central Vienna coordinates for each landmark &mdash; confirm exact pins against the linked map before the day. Wiener Riesenrad ride is the only paid stop; everything else (Stephansdom nave, Hofburg courtyards, Silvesterpfad, Rathausplatz) is free to walk through or attend. Confirm current Riesenrad pricing on arrival. Riesenrad's regular opening is 10:00am (not 9:30) &mdash; the 9:30am slot is a free Prater park walk while waiting for it to open; dinner and the Rathausplatz Countdown stay fixed at 6:00pm/7:00pm regardless of the earlier shift. Stephansdom's interior/catacombs have a restricted window 3:30&ndash;4:30pm on 31 Dec, which doesn't affect this morning's visit.
+  </div>
+
+  <div class="foot">Slovenia / Austria Trip &middot; DASHBOARD_v3 reference card &middot; Day 15 (31 Dec) consolidated stop list &middot; photos via Wikimedia Commons (CC BY-SA 4.0 / CC0, individual photographers credited on each file's Commons page)</div>
+</div>
+</body>
+</html>

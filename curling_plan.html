@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Curling at Ledena Planica Plan</title>
+<style>
+  :root{
+    --bg:#f3f1ea; --fg:#2b2822; --muted:#6b665c; --accent:#1f5c4e; --accent-soft:#e3ece7; --line:#dcd7c9;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#1b1d1b; --fg:#ece8df; --muted:#9a958a; --accent:#7fcfb6; --accent-soft:#23312c; --line:#3a3c38; }
+  }
+  *{box-sizing:border-box}
+  body{margin:0; background:var(--bg); color:var(--fg); font-family:'Segoe UI',system-ui,sans-serif; padding:32px 16px;}
+  .wrap{max-width:860px; margin:0 auto; display:flex; flex-direction:column; gap:28px;}
+  .eyebrow{font-family:'Consolas',monospace; font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:var(--muted);}
+  h1{font-size:clamp(28px,5vw,38px); margin:4px 0 6px; font-weight:700;}
+  h2{font-size:21px; margin:0 0 10px; font-weight:700;}
+  .sub{color:var(--muted); font-size:15px; max-width:70ch; margin:0;}
+  .status{display:inline-flex; align-items:center; gap:8px; font-family:'Consolas',monospace; font-size:12px; letter-spacing:.04em; background:#3a2f0f; color:#f5c451; padding:6px 12px; border-radius:999px; width:fit-content;}
+  .status::before{content:"\25CF"; font-size:10px;}
+  .facts{display:grid; grid-template-columns:repeat(2,1fr); gap:1px; background:var(--line); border:1px solid var(--line); border-radius:10px; overflow:hidden;}
+  .fact{background:var(--bg); padding:14px 16px; min-width:0;}
+  .fact .k{font-family:'Consolas',monospace; font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); margin-bottom:4px;}
+  .fact .v{font-size:15px; line-height:1.4;}
+  @media (max-width:480px){ .facts{grid-template-columns:1fr;} }
+  .note{border-left:3px solid var(--accent); padding:4px 0 4px 16px; font-size:14px; color:var(--muted); line-height:1.6;}
+  .pricetable{width:100%; border-collapse:collapse; font-size:14px;}
+  .pricetable th, .pricetable td{text-align:left; padding:8px 10px; border-bottom:1px solid var(--line);}
+  .pricetable th{color:var(--muted); font-family:'Consolas',monospace; font-size:11.5px; text-transform:uppercase; letter-spacing:.04em;}
+  .pricetable td.amt{text-align:right; font-variant-numeric:tabular-nums; font-weight:600;}
+  .foot{font-family:'Consolas',monospace; font-size:11.5px; color:var(--muted); border-top:1px solid var(--line); padding-top:14px;}
+  a{color:var(--accent); text-decoration-color:var(--line);}
+  code{background:var(--accent-soft); padding:1px 6px; border-radius:4px; font-size:12.5px;}
+  .gallery{display:flex; flex-direction:column; gap:14px;}
+  figure{margin:0; display:flex; gap:16px; border:1px solid var(--line); border-radius:12px; overflow:hidden; background:var(--accent-soft); min-width:0;}
+  figure img{width:220px; height:160px; object-fit:cover; display:block; flex:0 0 auto;}
+  figcaption{padding:14px 16px 14px 0; font-size:13.5px; color:var(--fg); line-height:1.5; display:flex; flex-direction:column; justify-content:center; gap:4px;}
+  figcaption .time{font-family:'Consolas',monospace; font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted);}
+  figcaption .desc{color:var(--muted); font-size:13px;}
+  @media (max-width:560px){ figure{flex-direction:column;} figure img{width:100%; height:180px;} figcaption{padding:12px 14px;} }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div>
+    <div class="eyebrow">Winter activity &middot; Kranjska Gora / Rateče area</div>
+    <h1>Eisschiessen / Curling &mdash; Ledena Planica Ice Rink</h1>
+    <p class="sub">Guided curling session on a real ice rink lane at the Planica Nordic Centre's "Ledena Planica" rink in Rateče, a short drive from Kranjska Gora. In December the curling programme moves from the summer snow tunnel onto this outdoor ice rink.</p>
+  </div>
+
+  <div class="note"><b>Reference site:</b> <a href="https://www.nc-planica.si/en/activities/curling/" target="_blank" rel="noopener">nc-planica.si</a></div>
+
+  <div class="status">⚠ Not yet booked &mdash; reservation required by email/phone before the date</div>
+
+  <div class="facts">
+    <div class="fact"><div class="k">Venue</div><div class="v">Ledena Planica ice rink, Planica Nordic Centre &mdash; Rateče 167, 4283 Rateče-Planica, Slovenia (same site as the ski jumping hills)</div></div>
+    <div class="fact"><div class="k">GPS / Maps</div><div class="v"><a href="https://maps.google.com/?q=Nordijski+center+Planica,+Rate%C4%8De+167,+4283+Rate%C4%8De-Planica" target="_blank" rel="noopener">🔗 Open in Google Maps</a> (search pin on the venue address &mdash; the site does not publish exact lat/long)</div></div>
+    <div class="fact"><div class="k">Session length</div><div class="v">2 hours (December curling runs on the ice rink, not the 60-min snow tunnel used in summer)</div></div>
+    <div class="fact"><div class="k">Group / lane size</div><div class="v">3 lanes available, 5&ndash;8 people per lane. Our group is 4 &mdash; ask whether a 4-person booking is accepted at the 1-lane price</div></div>
+    <div class="fact"><div class="k">Instructor</div><div class="v">Included &mdash; sessions are guided by a professional instructor from the Slovenian Curling Association; no separate instructor fee on top of the lane price</div></div>
+    <div class="fact"><div class="k">What's included</div><div class="v">Ice rink/lane rental, curling stones &amp; brooms, guided instruction</div></div>
+    <div class="fact"><div class="k">Not included</div><div class="v">Skate rental (€5, up to 1.5h) and helmet rental (€1) &mdash; only needed if skating separately, not required just to curl</div></div>
+    <div class="fact"><div class="k">Booking method</div><div class="v">No online booking for curling &mdash; reserve by email or phone, in advance</div></div>
+  </div>
+
+  <div>
+    <h2>Cost for 4 pax</h2>
+    <table class="pricetable">
+      <thead><tr><th>Item</th><th style="text-align:right">EUR</th><th style="text-align:right">SGD</th></tr></thead>
+      <tbody>
+        <tr><td>1 lane, 2h, up to 8 pax, instructor included</td><td class="amt">€220</td><td class="amt">S$325.60</td></tr>
+        <tr><td><b>Total for our 4 pax</b> (flat lane price, not per-person)</td><td class="amt"><b>€220</b></td><td class="amt"><b>S$325.60</b></td></tr>
+      </tbody>
+    </table>
+    <p style="font-size:13px; color:var(--muted); margin-top:8px;">Price is "from €220 per lane" per the venue's published 2025/26 price list &mdash; confirm it still applies for Dec 2026 and that a 4-person group is accepted at this rate when you email to book.</p>
+  </div>
+
+  <div>
+    <h2>Booking details</h2>
+    <div class="facts">
+      <div class="fact"><div class="k">Email</div><div class="v"><a href="mailto:info@nc-planica.si">info@nc-planica.si</a></div></div>
+      <div class="fact"><div class="k">Phone</div><div class="v"><a href="tel:+38631689806">+386 31 689 806</a></div></div>
+      <div class="fact"><div class="k">Activity page</div><div class="v"><a href="https://www.nc-planica.si/en/activities/curling/" target="_blank" rel="noopener">nc-planica.si — Curling</a></div></div>
+      <div class="fact"><div class="k">Meeting point</div><div class="v">Main building reception (the round building opposite the ski flying hill), 15 min before start time</div></div>
+    </div>
+    <p style="font-size:14px; line-height:1.6; margin-top:10px;">
+      Suggested email: request a 2-hour curling session for 4 people on <b>Tue 22 Dec 2026</b> on the Ledena Planica ice rink, confirm the €220/lane rate applies to a 4-person group, confirm the instructor is included, and ask about available start times that day.
+    </p>
+  </div>
+
+  <div>
+    <h2>What it looks like</h2>
+    <div class="gallery">
+      <figure>
+        <img src="images/planica_curling_1.jpg" alt="Curling session with instructor on the ice rink at Planica Nordic Centre">
+        <figcaption><span class="time">2h session</span><b>Guided curling</b><span class="desc">Instructor-led session on the ice at Ledena Planica &mdash; &euro;220/lane, included instruction</span></figcaption>
+      </figure>
+      <figure>
+        <img src="images/planica_ice_rink_aerial.jpg" alt="Aerial drone view of the Planica Nordic Centre winter facilities including the ice rink">
+        <figcaption><span class="time">Venue</span><b>Planica Nordic Centre</b><span class="desc">Aerial view of the winter facilities in Rateče, including the ice rink &amp; ski jumping hills</span></figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <div class="note">
+    Curling is booking-only, no walk-ins &mdash; email or call ahead of 22 Dec. The venue's "from €220/lane" price and instructor inclusion are from the current published price list; reconfirm specifics (exact start time, 4-person acceptance, cancellation policy) when booking.
+  </div>
+
+  <div class="foot">Slovenia / Austria Trip &middot; Kranjska Gora reference card &middot; pricing &amp; details via nc-planica.si (Nov 2026); photos via nc-planica.si press/gallery images</div>
+</div>
+</body>
+</html>

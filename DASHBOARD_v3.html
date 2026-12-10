@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<title>Slovenia & Austria Trip Dashboard</title>
+<style>
+  :root { --bg:#0f1419; --card:#1a2129; --ink:#e2e8f0; --sub:#94a3b8; --line:#2d3748; --accent:#2dd4bf;
+           --row-hover:#212b36; --stay-bg:#3a2f0f; --stay-hover:#4a3c14; --transit-bg:#152233; --transit-hover:#1c2e45;
+           --thead-bg:#151b22; --code-bg:#232d38; }
+  * { box-sizing:border-box; }
+  body { margin:0; padding:32px; background:var(--bg); color:var(--ink);
+          font-family: -apple-system, Segoe UI, Roboto, Arial, sans-serif; }
+  .wrap { max-width:1100px; margin:0 auto; }
+  h1 { font-size:24px; margin:0 0 4px; }
+  .sub { color:var(--sub); margin:0 0 24px; font-size:14px; }
+  .sub b { color:var(--accent); }
+  .tablewrap { border-radius:10px; overflow:hidden; box-shadow:0 1px 3px rgba(0,0,0,.4); }
+  table { width:100%; border-collapse:collapse; background:var(--card); }
+  th { text-align:left; font-size:12px; text-transform:uppercase; letter-spacing:.04em;
+        color:var(--sub); background:var(--thead-bg); padding:10px 14px; border-bottom:1px solid var(--line); }
+  td { padding:12px 14px; border-bottom:1px solid var(--line); vertical-align:top; font-size:14px; line-height:1.5; }
+  a.link { vertical-align:middle; }
+  tr:last-child td { border-bottom:none; }
+  tr:hover td { background:var(--row-hover); }
+  .daycell { display:flex; flex-direction:column; gap:2px; white-space:nowrap; }
+  .daynum { font-weight:700; }
+  .date { font-size:12px; color:var(--sub); }
+  .basebadge { color:#fff; font-size:12px; font-weight:600; padding:3px 9px; border-radius:999px; white-space:nowrap; }
+  .cost { text-align:right; font-variant-numeric:tabular-nums; font-weight:600; white-space:nowrap; }
+  .muted { color:var(--sub); font-style:italic; }
+  .note { color:var(--sub); font-style:italic; font-size:12px; }
+  .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:20px; margin-top:24px; }
+  .cards-stack { display:flex; flex-direction:column; gap:20px; }
+  .card { background:var(--card); border-radius:10px; padding:18px 20px; box-shadow:0 1px 3px rgba(0,0,0,.4); }
+  .card h2 { font-size:14px; margin:0 0 10px; text-transform:uppercase; letter-spacing:.04em; color:var(--sub); }
+  .card ul { list-style:none; margin:0; padding:0; }
+  .card li { display:flex; align-items:center; gap:8px; padding:6px 0; font-size:14px; border-bottom:1px dashed var(--line); }
+  .card li:last-child { border-bottom:none; }
+  .dot { width:8px; height:8px; border-radius:50%; flex-shrink:0; }
+  .dot.ok { background:#16a34a; }
+  .dot.pending { background:#f59e0b; }
+  code { background:var(--code-bg); padding:1px 6px; border-radius:4px; font-size:12px; color:var(--sub); }
+  .amt { margin-left:auto; font-weight:600; font-variant-numeric:tabular-nums; }
+  .amt.est { color:var(--sub); font-weight:400; }
+  a.link { color:var(--accent); text-decoration:none; font-size:12px; opacity:.85; }
+  a.link:hover { opacity:1; }
+  h2.section { font-size:14px; margin:28px 0 10px; text-transform:uppercase; letter-spacing:.04em; color:var(--sub); }
+  .pricenote { font-size:11px; color:var(--sub); font-weight:400; margin-top:2px; }
+  .todo { font-size:11px; color:#f59e0b; font-weight:600; margin-top:2px; }
+  tr.stayrow td { background:var(--stay-bg); font-size:13px; }
+  tr.stayrow:hover td { background:var(--stay-hover); }
+  tr.transitrow td { background:var(--transit-bg); font-size:13px; color:var(--sub); }
+  tr.transitrow:hover td { background:var(--transit-hover); }
+  .staytag { font-size:16px; }
+  .nights { color:var(--sub); font-size:12px; }
+  .card li.total { border-top:2px solid var(--line); border-bottom:none; margin-top:4px; padding-top:10px; font-weight:700; font-size:15px; }
+  .incl { color:var(--accent); font-weight:700; margin-left:2px; cursor:help; }
+  .plan { color:#f59e0b; font-weight:700; margin-left:2px; cursor:help; }
+  @media (max-width:700px) { .cards { grid-template-columns:1fr; } table, thead, tbody, th, td, tr { display:block; }
+    thead { display:none; } tr { margin-bottom:12px; border:1px solid var(--line); border-radius:8px; } }
+</style></head>
+<body><div class="wrap">
+  <h1>🇸🇮 Slovenia & Austria Trip Dashboard</h1>
+  <p class="sub">17 Dec 2026 – 02 Jan 2027 ·
+     4 pax · booked so far <b>S$14,315.49</b> · with planned activities <b>S$16,731.51</b>
+     <span class="note">(<span class="incl">*</span> = confirmed flights/stays/car; <span class="plan">†</span> = planned activity, not yet booked but costed in the 2nd total — excludes the Ice Kingdom €260&ndash;348 range, no fixed figure yet. Flag any marker that should flip.)</span></p>
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th>Day</th><th>Base</th><th>Highlight / Transit / Stay</th><th style="text-align:right">Cost EUR</th><th style="text-align:right">Cost SGD</th></tr></thead>
+    <tbody>
+    <tr>
+      <td><div class="daycell"><span class='daynum'>D0</span><span class="date">14 Dec (Mon)</span></div></td>
+      <td><span class="basebadge" style="background:#374151">Pre-Departure</span></td>
+      <td>EES Pre-Registration (all 4 pax) — covers Germany + Slovenia + Austria, one Schengen registration <a class="link" href="https://travel-europe.europa.eu/ees/Travel-to-Europe-mobile-app" target="_blank" rel="noopener">🔗</a><div class='todo'>⚠️ TODO: Register via free official 'Travel to Europe' app within 72h before Frankfurt landing (i.e. from ~14 Dec) — needs biometric (chip) passport + NFC phone, iOS 16+/Android 10+. Skips/shortens the border kiosk step; fingerprints still done in person on 1st crossing.</div></td>
+      <td class="cost">—</td>
+      <td class="cost">—</td>
+    </tr>
+    <tr>
+      <td><div class="daycell"><span class="date">14 Dec (Mon)</span></div></td>
+      <td><span class="basebadge" style="background:#374151">Pre-Departure</span></td>
+      <td>International Driving Permit (IDP) for driver(s) — required for Germany + Slovenia + Austria (SG license alone is not accepted, must carry both together) <a class="link" href="https://aas.com.sg/idp-carnet/" target="_blank" rel="noopener">🔗</a><div class='todo'>⚠️ TODO: Apply in person at AAS (Automobile Association of Singapore) before departure — bring NRIC, passport photo, Singapore driving licence. S$20, same-day issue, valid 1 year (not renewable) — get it close to Dec departure so it doesn't lapse mid-trip.</div></td>
+      <td class="cost">€13.61<span class="plan" title="Planned, not yet booked">†</span></td>
+      <td class="cost">S$20.00<span class="plan" title="Planned, not yet booked">†</span></td>
+    </tr>
+    <tr>
+      <td><div class="daycell"><span class="date">14 Dec (Mon)</span></div></td>
+      <td><span class="basebadge" style="background:#374151">Pre-Departure</span></td>
+      <td>Food Guide — iconic local dishes to try in Slovenia &amp; Austria <a class="link" href="food_plan.html" target="_blank" rel="noopener">Plan card</a></td>
+      <td class="cost">—</td>
+      <td class="cost">—</td>
+    </tr>
+    <tr class="transitrow">
+      <td><div class="daycell"><span class='daynum'>D1</span><span class="staytag">✈️</span><span class="date">17 Dec (Thu)</span></div></td>
+      <td><span class="basebadge" style="background:#6b7280">&rarr; Frankfurt</span></td>
+      <td>SQ326, Singapore Airlines (Airbus A380-800), Economy (X) · SIN Changi T3 12:55 → FRA Frankfurt Intl T1 19:30, 17 Dec (Thu), 13h35m · Confirmed</td>
+      <td class="cost">€1,667.21<span class="incl" title="Included in booked total">*</span></td>
+      <td class="cost">S$2,450.80<span class="incl" title="Included in booked total">*</span></td>
+    </tr>
+    <tr class="stayrow">
+      <td><div class="daycell"><span class="staytag">🏨</span><span class="date">17 Dec&rarr;18 Dec <span class='nights'>(1 night)</span></span></div></td>
+      <td><span class="basebadge" style="background:#6b7280">Frankfurt</span></td>
+      <td>Hey Lou Hotel, Frankfurt Airport &mdash; Hey Lou Hotel, Frankfurt Airport (no breakfast, free airport transfer). Shuttle pickup: Terminal 1, Arrival Level, Exit 5, Area B, Level 1 @ 20:20 <a class="link" href="https://fra.heylouhotels.com/de/flughafen-shuttleservice/" target="_blank" rel="noopener">🔗</a></td>
+      <td class="cost">€95.64<span class="incl" title="Included in booked total">*</span></td>
+      <td class="cost">S$140.59<span class="incl" title="Included in booked total">*</span></td>
+    </tr>
+    <tr class="transitrow">
+      <td><div class="daycell"><span class='daynum'>D2</span><span class="staytag">✈️</span><span class="date">18 Dec (Fri)</span></div></td>
+      <td><span class="basebadge" style="background:#16a34a">&rarr; Ljubljana</span></td>
+      <td>LH1458, Lufthansa (Airbus A319), Economy · FRA Frankfurt Intl T1 08:55 → LJU Ljubljana 10:05, 18 Dec (Fri) · Confirmed</td>
+      <td class="cost">€707.34<span class="incl" title="Included in booked total">*</span></td>
+      <td class="cost">S$1,039.79<span class="incl" title="Included in booked total">*</span></td>
+    </tr>
+    <tr class="transitrow">
+      <td><div class="daycell"><span class="staytag">🚗</span><span class="date">18 Dec→31 Dec (14 Days)</span></div></td>
+      <td><span class="basebadge" style="background:#16a34a">&rarr; Ljubljana</span></td>
+      <td>Rental car pickup: Mercedes-Benz B Class or similar, Hertz (via Qeeq) Ljubljana Airport. Pick-up Fri 18 Dec 10:00am; drop-off Thu 31 Dec 10:00am Vienna Airport (Hertz). <a class="link" href="https://maps.google.com/?q=Airport+Ljubljana+Zgornji+Brnik+130A,+4210+Brnik,+Slovenia" target="_blank" rel="noopener">🔗</a></td>
+      <td class="cost">€1,099.07<span class="incl" title="Included in booked total">*</span></td>
+      <td class="cost">S$1,582.88<span class="incl" title="Included in booked total">*</span></td>
+    </tr>
+    <tr>
+      <td><div class="daycell"><span class="date">18 Dec (Fri)</span></div></td>
+      <td><span class="basebadge" style="background:#16a34a">Ljubljana</span></td>
+      <td><strong style="color:#dc2626">Lake Bled &amp; Bled Castle Day Trip</strong> (from airport, ~30min drive; return to Ljubljana Airbnb ~35min) &mdash; park at Bled Castle (&euro;2.50/hr), castle ticket covers Museum, Chapel, Printing exhibit, Wine cellar, viewpoints; lunch at the castle (no restaurants lakeside unless walking ~1km to town); free time by the lake, leave by 4pm (sunset ~5pm). All stops, schedule, ticket prices &amp; photos <a class="link" href="bled_plan.html" target="_blank" rel="noopener">Plan card</a></td>
+      <td class="cost">€76<span class="plan" title="Planned, not yet booked">†</span></td>
+      <td class="cost">S$111.72<span class="plan" title="Planned, not yet booked">†</span></td>
+    </tr>
+    <tr class="stayrow">
+      <td><div class="daycell"><span class="staytag">🏨</span><span class="date">18 Dec&rarr;21 Dec <span class='nights'>(3 nights)</span></span></div></td>
+      <td><span class="basebadge" style="background:#16a34a">Ljubljana</span></td>
+      <td> <a class="link" href="https://www.airbnb.com.sg/rooms/841786988358528692" target="_blank" rel="noopener">Home in Radovljica (Airbnb, hosted by Andrej)</a> &mdash; Radovljica, Slovenia</td>
+      <td class="cost">€509.94<span class="incl" title="Included in booked total">*</span></td>
+      <td class="cost">S$749.45<span class="incl" title="Included in booked total">*</span></td>
+    </tr>
+    <tr>
+      <td><div class="daycell"><span class='daynum'>D3</span><span class="date">19 Dec (Sat)</span></div></td>
+      <td><span class="basebadge" style="background:#16a34a">Ljubljana</span></td>
+      <td><strong style="color:#dc2626">Ljubljana Old Town Walking Tour</strong> &mdash; park at Ljubljana Castle car park (rate/app TBC), castle ticket, then Dragon Bridge, Ple&#269;nik's Arcades, St. Nicholas Cathedral, Triple Bridge, Pre&#353;ernov trg, Kongresni trg, Xmas market, Tivoli Park &amp; Jakopič Promenade, National Museum of Contemporary History; dinner at Kongresni trg, evening Xmas market. All stops, schedule, ticket prices &amp; photos <a class="link" href="ljubljana_old_town_plan.html" target="_blank" rel="noopener">Plan card</a></td>
+      <td class="cost">€100.00<span class="plan" title="Planned, not yet booked">†</span></td>
+      <td class="cost">S$147.00<span class="plan" title="Planned, not yet booked">†</span></td>
+    </tr>
+    <tr>
+      <td><div class="daycell"><span class='daynum'>D4</span><span class="date">20 Dec (Sun)</span></div></td>
+      <td><span class="basebadge" style="background:#16a34a">Ljubljana</span></td>
+      <td><strong style="color:#dc2626">Postojna Cave + Predjama Castle Day Trip</strong> : <a class="link" href="postojna_predjama_plan.html" target="_blank" rel="noopener">plan card</a>. BUY "Two Adventures" combo ticket &mdash; Postojna Cave + Predjama Castle, 4pax&times;&euro;49.90pp = &euro;199.60 total.</td>
+      <td class="cost">€199.60<span class="plan" title="Planned, not yet booked">†</span></td>
+      <td class="cost">S$293.41<span class="plan" title="Planned, not yet booked">†</span></td>
+    </tr>
+    <tr>
+      <td><div class="daycell"><span class="date">20 Dec (Sun)</span></div></td>
+      <td><span class="basebadge" style="background:#16a34a">Ljubljana</span></td>
+      <td>(5:00pm) Xmas market</td>
+      <td class="cost">—</td>
+      <td class="cost">—</td>
+    </tr>
+    <tr class="transitrow">
+      <td><div class="daycell"><span class='daynum'>D5</span><span class="staytag">🚗</span><span class="date">21 Dec (Mon)</span></div></td>
+      <td><span class="basebadge" style="background:#ea580c">Ljubljana &rarr; 52m Vogel<br>Vogel &rarr; 1h15m Kranjska Gora</span></td>
+      <td><strong style="color:#dc2626">Vogel Cable Car &amp; Lake Bohinj Day Trip</strong> (en route Ljubljana &rarr; Kranjska Gora) &mdash; Ljubljana to Vogel &approx;44min drive, Vogel to Kranjska Gora &approx;1h10min; fits before the Airbnb's 3pm check-in. All stops, schedule, ticket prices &amp; photos <a class="link" href="vogel_plan.html" target="_blank" rel="noopener">Plan card</a></td>
+      <td class="cost">—</td>
+      <td class="cost">—</td>
+    </tr>
+    <tr class="stayrow">
+      <td><div class="daycell"><span class="staytag">🏨</span><span class="date">21 Dec&rarr;26 Dec <span class='nights'>(5 nights)</span></span></div></td>
+      <td><span class="basebadge" style="background:#ea580c">Kranjska Gora</span></td>
+      <td> <a class="link" href="https://www.booking.com/Share-r31pxHx" target="_blank" rel="noopener">Apartma Gorna</a> &mdash; Kranjska Gora, Slovenia. Two-Bedroom Apartment, 4 adults. Check-in Mon 21 Dec 15:00-18:00, check-out Sat 26 Dec 10:00-11:00.</td>
+      <td class="cost">€1,167.84<span class="incl" title="Included in booked total">*</span></td>
+      <td class="cost">S$1,716.73<span class="incl" title="Included in booked total">*</span></td>
+    </tr>
+    <tr>
+      <td><div class="daycell"><span class="date">21 Dec (Mon)</span></div></td>
+      <td><span class="basebadge" style="background:#ea580c">Kranjska Gora</span></td>
+      <td><strong style="color:#dc2626">"Alpska vasica" (Alpine Village) &mdash; the town's Christmas market</strong> <a class="link" href="alpska_vasica_plan.html" target="_blank" rel="noopener">Plan card</a></td>
+      <td class="cost">—</td>
+      <td class="cost">—</td>
+    </tr>
+    <tr>
+      <td><div class="daycell"><span class='daynum'>D6</span><span class="date">22 Dec (Tue)</span></div></td>
+      <td><span class="basebadge" style="background:#ea580c">Kranjska Gora</span></td>
+      <td><strong style="color:#16a34a">Not yet confirm</strong> Eisschiessen / curling at Ledena Planica ice rink (2h) <span class="muted">— not yet booked, email pending</span> <a class="link" href="https://maps.google.com/?q=Nordijski+center+Planica,+Rate%C4%8De+167,+4283+Rate%C4%8De-Planica" target="_blank" rel="noopener">🔗</a> <a class="link" href="curling_plan.html" target="_blank" rel="noopener">Plan card</a></td>
+      <td class="cost">€220<span class="plan" title="Planned, not yet booked">†</span></td>
+      <td class="cost">S$325.60<span class="plan" title="Planned, not yet booked">†</span></td>
+    </tr>
+    <tr>
+      <td><div class="daycell"><span class="date">22 Dec (Tue)</span></div></td>
+      <td><span class="basebadge" style="background:#ea580c">Kranjska Gora</span></td>
+      <td>Ice skating at Ledena Planica ice rink <span class="muted">— walk-in, no booking needed</span> <a class="link" href="https://maps.google.com/?q=Nordijski+center+Planica,+Rate%C4%8De+167,+4283+Rate%C4%8De-Planica" target="_blank" rel="noopener">🔗</a> <a class="link" href="ledena_planica_skating_plan.html" target="_blank" rel="noopener">Plan card</a></td>
+      <td class="cost">€35<span class="plan" title="Planned, not yet booked">†</span></td>
+      <td class="cost">S$51.80<span class="plan" title="Planned, not yet booked">†</span></td>
+    </tr>
+    <tr>
+      <td><div class="daycell"><span class='daynum'>D7</span><span class="date">23 Dec (Wed)</span></div></td>
+      <td><span class="basebadge" style="background:#ea580c">Kranjska Gora</span></td>
+      <td><strong style="color:#dc2626">Ski lesson</strong>, Vitranc slope (10:00-11:50am, 2 pax, confirmed) — arrive Rent Shop 9:00am</td>
+      <td class="cost">€130<span class="plan" title="Planned, not yet booked">†</span></td>
+      <td class="cost">S$192.40<span class="plan" title="Planned, not yet booked">†</span></td>
+    </tr>
+    <tr>
+      <td><div class="daycell"><span class="date">23 Dec (Wed)</span></div></td>
+      <td><span class="basebadge" style="background:#ea580c">Kranjska Gora</span></td>
+      <td>Ski gear rental: Helmet (€6.00pp), Basic Ski (€12.00pp), Boots (€9.00pp); Daily skipass (€50.00pp)</td>
+      <td class="cost">€154<span class="plan" title="Planned, not yet booked">†</span></td>
+      <td class="cost">S$227.92<span class="plan" title="Planned, not yet booked">†</span></td>
+    </tr>
+    <tr>
+      <td><div class="daycell"><span class="date">23 Dec (Wed)</span></div></td>
+      <td><span class="basebadge" style="background:#ea580c">Kranjska Gora</span></td>
+      <td>(<strong style="color:#16a34a">Optional</strong>) Evening wellness session at Wellness Larix, Ramada Resort (indoor pools & sauna, 2h) <a class="link" href="https://www.hit-alpinea.si/en/wellness/wellness-larix" target="_blank" rel="noopener">🔗</a></td>
+      <td class="cost">€100.68<span class="plan" title="Planned, not yet booked">†</span></td>
+      <td class="cost">S$148.00<span class="plan" title="Planned, not yet booked">†</span></td>
+    </tr>
+    <tr>
+      <td><div class="daycell"><span class='daynum'>D8</span><span class="date">24 Dec (Thu)</span></div></td>
+      <td><span class="basebadge" style="background:#ea580c">Kranjska Gora</span></td>
+      <td><strong style="color:#ca8a04">Zelenci Nature Reserve</strong> - short sunset walk to the frozen turquoise spring (1.5km loop, 30-45min) (FREE)<span style="white-space:nowrap"> <a class="link" href="https://kranjska-gora.si/en/attractions/zelenci-natural-reserve" target="_blank" rel="noopener">🔗</a> <a class="link" href="zelenci_plan.html" target="_blank" rel="noopener">plan card</a></span></td>
+      <td class="cost">—</td>
+      <td class="cost">—</td>
+    </tr>
+    <tr>
+      <td><div class="daycell"><span class="date">24 Dec (Thu)</span></div></td>
+      <td><span class="basebadge" style="background:#ea580c">Kranjska Gora</span></td>
+      <td><strong style="color:#ca8a04">Lake Jasna frozen lake</strong> photo stop + self-guided snowshoe walk along Pisnica Valley (1.5-2h) (FREE) <a class="link" href="https://kranjska-gora.si/en/attractions/jasna-lake" target="_blank" rel="noopener">🔗</a></td>
+      <td class="cost">—</td>
+      <td class="cost">—</td>
+    </tr>
+    <tr>
+      <td><div class="daycell"><span class="date">24 Dec (Thu)</span></div></td>
+      <td><span class="basebadge" style="background:#ea580c">Kranjska Gora</span></td>
+      <td><s>Soča Valley Gorge, Waterfalls &amp; Kobarid Heritage Day Trip &mdash; Great Soča Gorge, Boka Waterfall, Kozjak Waterfall, Kobarid Museum (via Bohinjsko sedlo/Soriška Planina, Slovenia-only, no seasonal gate &mdash; Vršič closed &amp; Predel not guaranteed in winter) <a class="link" href="soca_kobarid_daytrip_plan.html" target="_blank" rel="noopener">Plan card</a></s></td>
+      <td class="cost">€32<span class="plan" title="Planned, not yet booked">†</span></td>
+      <td class="cost">S$47.36<span class="plan" title="Planned, not yet booked">†</span></td>
+    </tr>
+    <tr>
+      <td><div class="daycell"><span class="date">24 Dec (Thu)</span></div></td>
+      <td><span class="basebadge" style="background:#ea580c">Kranjska Gora</span></td>
+      <td>(18:00) <strong style="color:#dc2626">Christmas Eve dinner — Magic Story Show</strong> Restaurant (Harry Potter), Kranjska Gora. Table for 4 (booked) <a class="link" href="https://maps.app.goo.gl/b5tKKhdFrRUmyRrG8" target="_blank" rel="noopener">🔗</a> <a class="link" href="https://magicstory.si/en/#meni" target="_blank" rel="noopener">📖</a></td>
+      <td class="cost">—</td>
+      <td class="cost">—</td>
+    </tr>
+    <tr>
+      <td><div class="daycell"><span class='daynum'>D9</span><span class="date">25 Dec (Fri)</span></div></td>
+      <td><span class="basebadge" style="background:#ea580c">Kranjska Gora</span></td>
+      <td><strong style="color:#16a34a">Not yet confirm</strong> Ice Kingdom walk &amp; <strong style="color:#ca8a04">Ice Climbing</strong>, Mlačca gorge, Mojstrana — climbing slot reserved, payment due on site <a class="link" href="https://maps.google.com/?q=Triglavska+cesta+59,+4281+Mojstrana,+Slovenia" target="_blank" rel="noopener">🔗</a> <a class="link" href="ice_kingdom_climbing_plan.html" target="_blank" rel="noopener">Plan card</a></td>
+      <td class="cost">€260.00<span class="plan" title="Planned, not yet booked">†</span></td>
+      <td class="cost">S$384.57<span class="plan" title="Planned, not yet booked">†</span></td>
+    </tr>
+    <tr>
+      <td><div class="daycell"><span class="date">25 Dec (Fri)</span></div></td>
+      <td><span class="basebadge" style="background:#ea580c">Kranjska Gora</span></td>
+      <td>(18:00) <strong style="color:#dc2626">Christmas Day dinner — Restaurant Kotnik</strong>, Kranjska Gora. Table for 4 (booked) <a class="link" href="https://maps.app.goo.gl/3q5dagAHcVVCRndU9" target="_blank" rel="noopener">🔗</a> <a class="link" href="https://www.scanmenu.si/hotel-kotnik/en/menu/food/" target="_blank" rel="noopener">📖</a></td>
+      <td class="cost">—</td>
+      <td class="cost">—</td>
+    </tr>
+    <tr class="transitrow">
+      <td><div class="daycell"><span class='daynum'>D10</span><span class="staytag">🚗</span><span class="date">26 Dec (Sat)</span></div></td>
+      <td><span class="basebadge" style="background:#2563eb">Kranjska Gora &rarr; Sled<br>Sled &rarr; St. Wolfgang</span></td>
+      <td><strong style="color:#16a34a">Pit-Stop - Sledge Day trip</strong> <strong style="color:#ca8a04">Hochwurzen tobogganing</strong> (Gipfelbahn Hochwurzen, Rohrmoos-Untertal near Schladming) &mdash; 7km natural toboggan run, rent sled + single-ride lift ticket at the valley station, carry sled up in the gondola <a class="link" href="https://maps.google.com/?q=Rohrmoosstra%C3%9Fe+218,+8971+Schladming,+Austria" target="_blank" rel="noopener">🔗</a> <a class="link" href="hochwurzen_sledding_plan.html" target="_blank" rel="noopener">Plan card</a></td>
+      <td class="cost">€140.00<span class="plan" title="Planned, not yet booked">†</span></td>
+      <td class="cost">S$207.07<span class="plan" title="Planned, not yet booked">†</span></td>
+    </tr>
+    <tr class="stayrow">
+      <td><div class="daycell"><span class="staytag">🏨</span><span class="date">26 Dec&rarr;30 Dec <span class='nights'>(4 nights)</span></span></div></td>
+      <td><span class="basebadge" style="background:#2563eb">St. Wolfgang</span></td>
+      <td><a class="link" href="https://www.booking.com/Share-MaVpJY" target="_blank" rel="noopener">Auerhiasbauer (Booking.com)</a> &mdash; St. Wolfgang, Austria. Two-Bedroom Apartment, lake view &amp; mountain view; upper floors accessible by stairs only; free private parking on site, free WiFi. Check-in Sat 26 Dec 14:00&ndash;19:00, check-out Wed 30 Dec until 09:30. 4 adults. Free cancellation until 27 Nov 2026 23:59, then €873.12 non-refundable (dates cannot be changed).</td>
+      <td class="cost">€1,054.72<span class="incl" title="Included in booked total">*</span></td>
+      <td class="cost">S$1,493.00<span class="incl" title="Included in booked total">*</span></td>
+    </tr>
+    <tr>
+      <td><div class="daycell"><span class='daynum'>D11</span><span class="date">27 Dec (Sun)</span></div></td>
+      <td><span class="basebadge" style="background:#2563eb">St. Wolfgang</span></td>
+      <td><strong style="color:#dc2626">Salzburg Old Town walking tour</strong> &mdash; all stops, schedule, ticket prices &amp; photos <a class="link" href="salzburg_walk_plan.html" target="_blank" rel="noopener">Plan card</a> (Cathedral €28 total, 4 pax; rest free) <a class="link" href="https://www.google.com/maps/dir/Mirabell+Palace,+Mirabellplatz+4,+5020+Salzburg,+Austria/Makartsteg,+5020+Salzburg,+Austria/Mozartplatz,+5020+Salzburg,+Austria/Getreidegasse,+5020+Salzburg,+Austria/Festungsbahn,+Festungsgasse+4,+5020+Salzburg,+Austria/Hohensalzburg+Fortress,+M%C3%B6nchsberg+34,+5020+Salzburg,+Austria/Salzburg+Cathedral,+Domplatz+1a,+5020+Salzburg,+Austria/Residenzplatz,+5020+Salzburg,+Austria/@47.7996,13.0451,15z" target="_blank" rel="noopener">Salzburg Walking route (Google Maps)</a></td>
+      <td class="cost">€28.00<span class="plan" title="Planned, not yet booked">†</span></td>
+      <td class="cost">S$41.16<span class="plan" title="Planned, not yet booked">†</span></td>
+    </tr>
+    <tr>
+      <td><div class="daycell"><span class='daynum'>D12</span><span class="date">28 Dec (Mon)</span></div></td>
+      <td><span class="basebadge" style="background:#2563eb">St. Wolfgang</span></td>
+      <td><strong style="color:#dc2626">Jenner Alps Day Trip</strong> <a class="link" href="koenigssee_plan.html" target="_blank" rel="noopener">Königssee &amp; Jenner plan card</a> (Berchtesgaden) &mdash; Up Jennerbahn panorama platform, but boat ride to St. Bartholomä is <strong style="color:#16a34a">Optional</strong>.</td>
+      <td class="cost">—</td>
+      <td class="cost">—</td>
+    </tr>
+    <tr>
+      <td><div class="daycell"><span class='daynum'>D13</span><span class="date">29 Dec (Tue)</span></div></td>
+      <td><span class="basebadge" style="background:#2563eb">St. Wolfgang</span></td>
+      <td><strong style="color:#dc2626">Hallstatt day trip</strong> (drive, ~70&ndash;75 min each way) &mdash; salt mine, Skywalk, Old Town walk, Krippenstein cable car &amp; 5 Fingers. All stops, schedule, ticket prices &amp; photos <a class="link" href="hallstatt_plan.html" target="_blank" rel="noopener">Plan card</a> (salt mine combo + Krippenstein ticket, 4 pax)</td>
+      <td class="cost">€386.40<span class="plan" title="Planned, not yet booked">†</span></td>
+      <td class="cost">S$568.01<span class="plan" title="Planned, not yet booked">†</span></td>
+    </tr>
+    <tr>
+      <td><div class="daycell"><span class="date">29 Dec (Tue)</span></div></td>
+      <td><span class="basebadge" style="background:#2563eb">St. Wolfgang</span></td>
+      <td>(evening) <strong style="color:#dc2626">Birthday Dinner Plans</strong> &mdash; shortlist of 2: Seerestaurant Im Weissen Rössl vs PAUL der Wirt, both in St. Wolfgang. Full comparison, menus &amp; photos <a class="link" href="stwolfgang_dinner_plan.html" target="_blank" rel="noopener">Plan card</a></td>
+      <td class="cost">—</td>
+      <td class="cost">—</td>
+    </tr>
+    <tr class="transitrow">
+      <td><div class="daycell"><span class='daynum'>D14</span><span class="staytag">🚗</span><span class="date">30 Dec (Wed)</span></div></td>
+      <td><span class="basebadge" style="background:#c026d3">St. Wolfgang &rarr; Pit-Stop<br>Pit-Stop &rarr; Vienna</span></td>
+      <td><strong style="color:#dc2626">Pit-stop: Museum of Military History</strong> (Heeresgeschichtliches Museum) &mdash; WW1/WW2 collection, open Wed 9:00am&ndash;5:00pm <a class="link" href="https://maps.app.goo.gl/ZKYJtaTmhjvQh6wv5" target="_blank" rel="noopener">🔗</a><br><span class="muted">Park at Parkplatz Tenniszentrum (nearest found) <a class="link" href="https://maps.app.goo.gl/BcBYvKKT2szskoQT6" target="_blank" rel="noopener">🔗</a> &mdash; museum's own on-site parking is very limited, official advice is to use public transport</span></td>
+      <td class="cost">€7&ndash;8/adult<span class="plan" title="Planned, not yet booked">†</span></td>
+      <td class="cost">S$10.30&ndash;11.77<span class="plan" title="Planned, not yet booked">†</span></td>
+    </tr>
+    <tr class="stayrow">
+      <td><div class="daycell"><span class="staytag">🏨</span><span class="date">30 Dec&rarr;01 Jan <span class='nights'>(2 nights)</span></span></div></td>
+      <td><span class="basebadge" style="background:#dc2626">Vienna</span></td>
+      <td> <a class="link" href="https://www.trip.com/w/tdj28ecuSW2" target="_blank" rel="noopener">Leonardo Smart Hotel Vienna Airport (Trip.com)</a> &mdash; Vienna Airport, Austria. Comfort Twin Room x2. Check-in Wed 30 Dec after 15:00, check-out Fri 1 Jan before 12:00. Includes VAT SGD 74.52; city tax SGD 30.32 due at hotel.</td>
+      <td class="cost">€578.35<span class="incl" title="Included in booked total">*</span></td>
+      <td class="cost">S$850.18<span class="incl" title="Included in booked total">*</span></td>
+    </tr>
+    <tr class="transitrow">
+      <td><div class="daycell"><span class="staytag">🚗</span><span class="date">30 Dec (Wed)</span></div></td>
+      <td><span class="basebadge" style="background:#dc2626">Vienna</span></td>
+      <td>Return car rental after drop off at Hotel</td>
+      <td class="cost">—</td>
+      <td class="cost">—</td>
+    </tr>
+    <tr>
+      <td><div class="daycell"><span class='daynum'>D15</span><span class="date">31 Dec (Thu)</span></div></td>
+      <td><span class="basebadge" style="background:#dc2626">Vienna</span></td>
+      <td class="muted"><strong style="color:#dc2626">Vienna City Day Trip</strong>: <a class="link" href="vienna_newyear_plan.html" target="_blank" rel="noopener">Plan Card</a> · <a class="link" href="https://www.google.com/maps/dir/Wiener+Riesenrad,+Riesenradplatz+1,+1020+Wien,+Austria/Stephansdom,+Stephansplatz+3,+1010+Wien,+Austria/Graben,+1010+Wien,+Austria/Hofburg+Vienna,+Michaelerkuppel,+1010+Wien,+Austria/Heldenplatz,+1010+Wien,+Austria/Volksgarten,+1010+Wien,+Austria/Wiener+Staatsoper,+Opernring+2,+1010+Wien,+Austria/Stephansplatz,+1010+Wien,+Austria/Kohlmarkt,+1010+Wien,+Austria/Rathausplatz,+1010+Wien,+Austria/@48.2107,16.3679,14z" target="_blank" rel="noopener">Walking route (Google Maps)</a></td>
+      <td class="cost">—</td>
+      <td class="cost">—</td>
+    </tr>
+    <tr class="transitrow">
+      <td><div class="daycell"><span class='daynum'>D16</span><span class="staytag">🧳</span><span class="date">01 Jan (Fri)</span></div></td>
+      <td><span class="basebadge" style="background:#dc2626">&rarr; Vienna</span></td>
+      <td>01.01.2027 - 09:55 Vienna Schwechat Airport (VIE) TK1884 Economy -> 14:20 Istanbul Airport (IST); Layover 2h55m; 17:15 IST TK208 Economy -> Sat 08:45 SIN Changi</td>
+      <td class="cost">€2,658.16<span class="incl" title="Included in booked total">*</span></td>
+      <td class="cost">S$3,907.50<span class="incl" title="Included in booked total">*</span></td>
+    </tr>
+    <tr class="transitrow">
+      <td><div class="daycell"><span class='daynum'>D17</span><span class="staytag">🧳</span><span class="date">02 Jan (Sat)</span></div></td>
+      <td><span class="basebadge" style="background:#9ca3af">&rarr; In transit</span></td>
+      <td>Arrival Changi Airport (SIN) Sat 2 Jan 08:45 (TK208 from Istanbul)</td>
+      <td class="cost">—</td>
+      <td class="cost">—</td>
+    </tr></tbody>
+  </table>
+  </div>
+  <div class="cards">
+    <div class="card"><h2>✅ Booked So Far</h2><ul>
+      <li><span class='dot ok'></span>Flight SIN→FRA (SQ) <code>confirmed</code> <span class='amt'>S$2,450.80</span></li>
+      <li><span class='dot ok'></span>Flight FRA→LJU (Lufthansa) <code>confirmed</code> <a class="link" href="http://lufthansa.com/" target="_blank" rel="noopener">🔗</a> <span class='amt'>S$1,039.79</span></li>
+      <li><span class='dot ok'></span>Flights VIE→IST→SIN (Turkish) <code>confirmed</code> <span class='amt'>S$3,907.50</span></li>
+      <li><span class='dot ok'></span>Hey Lou Hotel, Frankfurt (1 night) <span class='amt'>S$140.59</span></li>
+      <li><span class='dot ok'></span>Ljubljana stay, Radovljica Airbnb (3 nights) <span class='amt'>S$749.45</span></li>
+      <li><span class='dot ok'></span>Kranjska Gora stay, Apartma Gorna (5 nights) <span class='amt'>S$1,716.73</span></li>
+      <li><span class='dot ok'></span>St. Wolfgang stay, Auerhiasbauer (4 nights) <span class='amt'>S$1,493.00</span></li>
+      <li><span class='dot ok'></span>Vienna stay, Leonardo Smart Hotel (2 nights) <span class='amt'>S$850.18</span></li>
+      <li><span class='dot ok'></span>Rental car, Hertz (14 days) <span class='amt'>S$1,582.88</span></li>
+      <li class="total">Total <span class='amt'>S$13,930.92</span></li>
+    </ul></div>
+    <div class="cards-stack">
+    <div class="card"><h2>📌 Must Do</h2><ul>
+      <li><span class='dot pending'></span>IDP application (AAS) <span class='amt est'>S$20.00</span></li>
+      <li><span class='dot pending'></span>Bled Castle ticket <span class='amt est'>S$111.72</span></li>
+      <li><span class='dot pending'></span>Postojna Cave + Predjama combo <span class='amt est'>S$293.41</span></li>
+      <li><span class='dot pending'></span>Ski lesson, Vitranc slope <span class='amt est'>S$192.40</span></li>
+      <li><span class='dot pending'></span>Ski gear rental <span class='amt est'>S$227.92</span></li>
+      <li><span class='dot pending'></span>Hallstatt salt mine + Krippenstein combo <span class='amt est'>S$568.01</span></li>
+      <li><span class='dot pending'></span>National Museum of Contemporary History <span class='amt est'>S$35.28</span></li>
+      <li><span class='dot pending'></span>Curling, Ledena Planica — email info@nc-planica.si to book <span class='amt est'>S$325.60</span></li>
+      <li><span class='dot pending'></span>Ice Kingdom walk + ice climbing, Mlačca gorge (slot reserved, pay on site) <span class='amt est'>S$384.57</span></li>
+      <li class="total">Total <span class='amt'>S$2,158.91</span></li>
+    </ul></div>
+    <div class="card"><h2>🤷 Maybe</h2><ul>
+      <li><span class='dot pending'></span>Ljubljana Castle ticket <span class='amt est'>S$111.72</span></li>
+      <li><span class='dot pending'></span>Ice skating, Ledena Planica (walk-in) <span class='amt est'>S$51.80</span></li>
+      <li><span class='dot pending'></span>Wellness Larix session <span class='amt est'>S$148.00</span></li>
+      <li><span class='dot pending'></span>Salzburg Cathedral ticket <span class='amt est'>S$41.16</span></li>
+      <li><span class='dot pending'></span>Salzburg Card 48h, ~S$40pp <span class='amt est'>S$160.00</span></li>
+      <li class="total">Total <span class='amt'>S$512.68</span></li>
+    </ul></div>
+    </div>
+  </div>
+</div></body></html>

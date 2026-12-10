@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hallstatt Day Trip Plan</title>
+<style>
+  :root{
+    --bg:#f3f1ea; --fg:#2b2822; --muted:#6b665c; --accent:#1f5c4e; --accent-soft:#e3ece7; --line:#dcd7c9;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#1b1d1b; --fg:#ece8df; --muted:#9a958a; --accent:#7fcfb6; --accent-soft:#23312c; --line:#3a3c38; }
+  }
+  *{box-sizing:border-box}
+  body{margin:0; background:var(--bg); color:var(--fg); font-family:'Segoe UI',system-ui,sans-serif; padding:32px 16px;}
+  .wrap{max-width:860px; margin:0 auto; display:flex; flex-direction:column; gap:28px;}
+  .eyebrow{font-family:'Consolas',monospace; font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:var(--muted);}
+  h1{font-size:clamp(28px,5vw,38px); margin:4px 0 6px; font-weight:700;}
+  h2{font-size:21px; margin:0 0 10px; font-weight:700;}
+  .sub{color:var(--muted); font-size:15px; max-width:70ch; margin:0;}
+  .status{display:inline-flex; align-items:center; gap:8px; font-family:'Consolas',monospace; font-size:12px; letter-spacing:.04em; background:var(--accent-soft); color:var(--accent); padding:6px 12px; border-radius:999px; width:fit-content;}
+  .status::before{content:"\25CF"; font-size:10px;}
+  .facts{display:grid; grid-template-columns:repeat(2,1fr); gap:1px; background:var(--line); border:1px solid var(--line); border-radius:10px; overflow:hidden;}
+  .fact{background:var(--bg); padding:14px 16px; min-width:0;}
+  .fact .k{font-family:'Consolas',monospace; font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); margin-bottom:4px;}
+  .fact .v{font-size:15px; line-height:1.4;}
+  @media (max-width:480px){ .facts{grid-template-columns:1fr;} }
+  table.stops{width:100%; border-collapse:collapse; font-size:14px;}
+  table.stops th{text-align:left; font-family:'Consolas',monospace; font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); padding:0 8px 8px 0; border-bottom:1px solid var(--line);}
+  table.stops td{padding:10px 8px 10px 0; border-bottom:1px solid var(--line); vertical-align:top; line-height:1.5;}
+  table.stops tr:last-child td{border-bottom:none;}
+  .note{border-left:3px solid var(--accent); padding:4px 0 4px 16px; font-size:14px; color:var(--muted); line-height:1.6;}
+  .foot{font-family:'Consolas',monospace; font-size:11.5px; color:var(--muted); border-top:1px solid var(--line); padding-top:14px;}
+  a{color:var(--accent); text-decoration-color:var(--line);}
+  .gallery{display:flex; flex-direction:column; gap:14px;}
+  figure{margin:0; display:flex; gap:16px; border:1px solid var(--line); border-radius:12px; overflow:hidden; background:var(--accent-soft); min-width:0;}
+  figure img{width:220px; height:160px; object-fit:cover; display:block; flex:0 0 auto;}
+  figcaption{padding:14px 16px 14px 0; font-size:13.5px; color:var(--fg); line-height:1.5; display:flex; flex-direction:column; justify-content:center; gap:4px;}
+  figcaption .time{font-family:'Consolas',monospace; font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted);}
+  figcaption .desc{color:var(--muted); font-size:13px;}
+  @media (max-width:560px){ figure{flex-direction:column;} figure img{width:100%; height:180px;} figcaption{padding:12px 14px;} }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div>
+    <div class="eyebrow">Day 13 &middot; Hallstatt day trip (driving from Salzburg base)</div>
+    <h1>Hallstatt Day Trip</h1>
+    <p class="sub">Tue 29 Dec &mdash; drive from Villa Stadlmann (Bad Ischl/Salzburg base) to Hallstatt, ~70&ndash;75 min each way. Morning: Salzwelten salt mine combo (funicular + mine tour + Skywalk). Midday/afternoon: Old Town walking loop (church, Charnel House, postcard viewpoint) and shopping in the Markt. Weekday visit, avoiding the Sun/Mon holiday-week crowd peak.</p>
+  </div>
+
+  <div class="note"><b>Reference sites:</b> <a href="https://www.salzwelten.at/en/hallstatt" target="_blank" rel="noopener">salzwelten.at</a> (salt mine)</div>
+
+  <div class="status">Planned route &mdash; one combo ticket (salt mine); everything else free to walk through</div>
+
+  <div class="facts">
+    <div class="fact"><div class="k">Base</div><div class="v">Drive from Salzburg/Bad Ischl base; park at the Lahn public car park, Hallstatt Markt is pedestrian-only (~5&ndash;10 min walk in)</div></div>
+    <div class="fact"><div class="k">Route</div><div class="v">Salzwelten Salt Mine (funicular + tour + Skywalk) &rarr; Evangelische Pfarrkirche &rarr; Charnel House &rarr; Panoramic Viewpoint &rarr; shopping in Hallstatt Markt</div></div>
+    <div class="fact"><div class="k">Driving time</div><div class="v">&approx;70&ndash;75 min each way from Salzburg</div></div>
+    <div class="fact"><div class="k">Total ticketed cost</div><div class="v">&euro;196.00 (4 pax) &mdash; Salt mine combo; rest free to walk through</div></div>
+  </div>
+
+  <div>
+    <h2>Schedule</h2>
+    <table class="stops">
+      <tr>
+        <th>Time</th><th>Stop</th>
+      </tr>
+      <tr><td>8:00am</td><td>Drive Salzburg base &rarr; Hallstatt (~70&ndash;75 min), park at <a href="https://maps.app.goo.gl/GNTGZvRmhRpFrWuo8" target="_blank" rel="noopener">Hallstatt Parking P2</a></td></tr>
+      <tr><td>9:30am</td><td>Salzbergbahn Funicular (up)</td></tr>
+      <tr><td>9:45am</td><td>Salzwelten Salt Mine tour</td></tr>
+      <tr><td>11:15am</td><td>Skywalk &mdash; World Heritage View</td></tr>
+      <tr><td>11:30am</td><td>Salzbergbahn Funicular (down)</td></tr>
+      <tr><td>12:00pm</td><td>Lunch in Hallstatt Markt</td></tr>
+      <tr><td>1:00pm</td><td>Evangelische Pfarrkirche Hallstatt</td></tr>
+      <tr><td>1:20pm</td><td>Hallstatt Charnel House (Beinhaus)</td></tr>
+      <tr><td>1:45pm</td><td>Panoramic Viewpoint (postcard spot)</td></tr>
+      <tr><td>2:15pm</td><td>Shopping in Hallstatt Markt</td></tr>
+      <tr><td>3:00pm</td><td>Drive back to Salzburg base (~70&ndash;75 min)</td></tr>
+    </table>
+  </div>
+
+  <div>
+    <h2>Stops &mdash; tickets &amp; GPS</h2>
+    <table class="stops">
+      <tr>
+        <th>Stop</th><th>Time</th><th>Ticket</th><th>GPS / Map</th>
+      </tr>
+      <tr>
+        <td><b>Salzbergbahn Funicular</b></td>
+        <td>9:30am</td>
+        <td>Bundled into Salt Mine combo ticket below &mdash; no separate fare</td>
+        <td><a href="https://www.google.com/maps?q=47.5558,13.6433" target="_blank" rel="noopener">47.5558, 13.6433</a></td>
+      </tr>
+      <tr>
+        <td><b>Salzwelten Salt Mine Tour</b> <a href="https://www.salzwelten.at/en/hallstatt" target="_blank" rel="noopener">🔗</a></td>
+        <td>9:45am</td>
+        <td>&euro;49.00pp combo (incl. funicular; Skywalk inclusion unconfirmed &mdash; verify at ticket desk) &mdash; 4 pax &euro;196.00. Winter hours to 6 Jan 2027, last tour starts 2:50pm. Closed 24 &amp; 31 Dec.</td>
+        <td><a href="https://www.google.com/maps?q=47.5558,13.6433" target="_blank" rel="noopener">47.5558, 13.6433</a></td>
+      </tr>
+      <tr>
+        <td><b>Skywalk &mdash; World Heritage View</b></td>
+        <td>11:15am</td>
+        <td>Included in Salt Mine combo ticket above</td>
+        <td><a href="https://www.google.com/maps?q=47.5551,13.6408" target="_blank" rel="noopener">47.5551, 13.6408</a></td>
+      </tr>
+      <tr>
+        <td><b>Evangelische Pfarrkirche Hallstatt</b></td>
+        <td>1:00pm</td>
+        <td>Free &mdash; lakeside church, exterior/waterfront visit</td>
+        <td><a href="https://www.google.com/maps?q=47.5614,13.6494" target="_blank" rel="noopener">47.5614, 13.6494</a></td>
+      </tr>
+      <tr>
+        <td><b>Hallstatt Charnel House</b> (Beinhaus)</td>
+        <td>1:20pm</td>
+        <td>Small entry fee on site (a few euros pp, pay at the chapel) &mdash; over 600 hand-painted skulls</td>
+        <td><a href="https://www.google.com/maps?q=47.5600,13.6479" target="_blank" rel="noopener">47.5600, 13.6479</a></td>
+      </tr>
+      <tr>
+        <td><b>Panoramic Viewpoint</b> (postcard spot)</td>
+        <td>1:45pm</td>
+        <td>Free &mdash; the famous church-spire/lake/mountain photo spot</td>
+        <td><a href="https://www.google.com/maps?q=47.5625,13.6483" target="_blank" rel="noopener">47.5625, 13.6483</a></td>
+      </tr>
+    </table>
+  </div>
+
+  <div>
+    <h2>What each stop looks like</h2>
+    <div class="gallery">
+      <figure>
+        <img src="images/hs_saltmine.jpg" alt="Entrance to the Salzwelten salt mine adit in Hallstatt">
+        <figcaption><span class="time">9:45am</span><b>Salzwelten Salt Mine Tour</b><span class="desc">Underground tour through the world's oldest salt mine &mdash; &euro;49pp combo (incl. funicular + Skywalk), 4 pax &euro;196.00</span></figcaption>
+      </figure>
+      <figure>
+        <img src="images/hs_skywalk.jpg" alt="View over the Hallstatt lake and town from the Skywalk platform">
+        <figcaption><span class="time">11:15am</span><b>Skywalk &mdash; World Heritage View</b><span class="desc">Cantilevered viewing platform over Hallstatt and the lake &mdash; included in the salt mine combo ticket</span></figcaption>
+      </figure>
+      <figure>
+        <img src="images/hs_church.jpg" alt="Evangelische Pfarrkirche Hallstatt, the lakeside Evangelical church">
+        <figcaption><span class="time">1:00pm</span><b>Evangelische Pfarrkirche Hallstatt</b><span class="desc">Neo-gothic lakeside church, its spire defines the Hallstatt skyline &mdash; free</span></figcaption>
+      </figure>
+      <figure>
+        <img src="images/hs_charnel.jpg" alt="Painted skulls inside the Hallstatt Charnel House (Beinhaus)">
+        <figcaption><span class="time">1:20pm</span><b>Hallstatt Charnel House (Beinhaus)</b><span class="desc">Over 600 hand-painted skulls preserved from past centuries &mdash; small entry fee on site</span></figcaption>
+      </figure>
+      <figure>
+        <img src="images/hs_viewpoint.jpg" alt="Classic postcard view of Hallstatt, church spire against the lake and mountains">
+        <figcaption><span class="time">1:45pm</span><b>Panoramic Viewpoint</b><span class="desc">World-famous postcard photo spot &mdash; free</span></figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <div class="note">
+    GPS pins are approximate coordinates for each landmark &mdash; confirm exact pins against the linked map before the day. Salt mine closed 24 &amp; 31 Dec. Drive, don't take the train/ferry &mdash; park at the Lahn public car park, the Markt old town itself is pedestrian-only.
+  </div>
+
+  <div class="foot">Slovenia / Austria Trip &middot; DASHBOARD_v3 reference card &middot; Day 13 (29 Dec) Hallstatt day trip &middot; photos via hallstatt.net (&copy; Kraft / Krau&szlig;), salzwelten.at (&copy; Bergauer) &mdash; press/media imagery, credited to original photographers</div>
+</div>
+</body>
+</html>

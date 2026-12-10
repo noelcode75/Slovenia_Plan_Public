@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Königssee &amp; Jenner Plan</title>
+<style>
+  :root{
+    --bg:#f3f1ea; --fg:#2b2822; --muted:#6b665c; --accent:#1f5c4e; --accent-soft:#e3ece7; --line:#dcd7c9;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#1b1d1b; --fg:#ece8df; --muted:#9a958a; --accent:#7fcfb6; --accent-soft:#23312c; --line:#3a3c38; }
+  }
+  *{box-sizing:border-box}
+  body{margin:0; background:var(--bg); color:var(--fg); font-family:'Segoe UI',system-ui,sans-serif; padding:32px 16px;}
+  .wrap{max-width:860px; margin:0 auto; display:flex; flex-direction:column; gap:28px;}
+  .eyebrow{font-family:'Consolas',monospace; font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:var(--muted);}
+  h1{font-size:clamp(28px,5vw,38px); margin:4px 0 6px; font-weight:700;}
+  h2{font-size:21px; margin:0 0 10px; font-weight:700;}
+  .sub{color:var(--muted); font-size:15px; max-width:70ch; margin:0;}
+  .status{display:inline-flex; align-items:center; gap:8px; font-family:'Consolas',monospace; font-size:12px; letter-spacing:.04em; background:var(--accent-soft); color:var(--accent); padding:6px 12px; border-radius:999px; width:fit-content;}
+  .status::before{content:"\25CF"; font-size:10px;}
+  .facts{display:grid; grid-template-columns:repeat(2,1fr); gap:1px; background:var(--line); border:1px solid var(--line); border-radius:10px; overflow:hidden;}
+  .fact{background:var(--bg); padding:14px 16px; min-width:0;}
+  .fact .k{font-family:'Consolas',monospace; font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); margin-bottom:4px;}
+  .fact .v{font-size:15px; line-height:1.4;}
+  @media (max-width:480px){ .facts{grid-template-columns:1fr;} }
+  table.stops{width:100%; border-collapse:collapse; font-size:14px;}
+  table.stops th{text-align:left; font-family:'Consolas',monospace; font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); padding:0 8px 8px 0; border-bottom:1px solid var(--line);}
+  table.stops td{padding:10px 8px 10px 0; border-bottom:1px solid var(--line); vertical-align:top; line-height:1.5;}
+  table.stops tr:last-child td{border-bottom:none;}
+  .options{display:flex; flex-direction:column; gap:14px;}
+  .option{border:1px solid var(--line); border-radius:12px; padding:18px 20px; background:var(--bg); min-width:0;}
+  .option h3{font-size:18px; margin:0 0 6px; font-weight:700;}
+  .option p{margin:0; font-size:14.5px; line-height:1.55;}
+  .option .tag{font-family:'Consolas',monospace; font-size:11px; color:var(--muted); letter-spacing:.04em; margin-top:8px; display:block;}
+  .combo{border-left:3px solid var(--accent); padding:4px 0 4px 16px; font-size:14.5px; line-height:1.65;}
+  .combo b{color:var(--fg);}
+  .note{border-left:3px solid var(--accent); padding:4px 0 4px 16px; font-size:14px; color:var(--muted); line-height:1.6;}
+  .gallery{display:flex; flex-direction:column; gap:14px;}
+  figure{margin:0; display:flex; gap:16px; border:1px solid var(--line); border-radius:12px; overflow:hidden; background:var(--accent-soft); min-width:0;}
+  figure img{width:220px; height:160px; object-fit:cover; display:block; flex:0 0 auto;}
+  figcaption{padding:14px 16px 14px 0; font-size:13.5px; color:var(--fg); line-height:1.5; display:flex; flex-direction:column; justify-content:center; gap:4px;}
+  figcaption .time{font-family:'Consolas',monospace; font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted);}
+  figcaption .desc{color:var(--muted); font-size:13px;}
+  @media (max-width:560px){ figure{flex-direction:column;} figure img{width:100%; height:180px;} figcaption{padding:12px 14px;} }
+  .foot{font-family:'Consolas',monospace; font-size:11.5px; color:var(--muted); border-top:1px solid var(--line); padding-top:14px;}
+  a{color:var(--accent); text-decoration-color:var(--line);}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div>
+    <div class="eyebrow">Day trip &middot; alternative to Vogel &mdash; undecided</div>
+    <h1>Königssee &amp; Jenner</h1>
+    <p class="sub">Jennerbahn cable car up for the postcard aerial view of Königssee and the Watzmann, a short summit hike, lunch at the top &mdash; the core, fixed part of the day. <b>The boat to St. Bartholomä is now optional</b>, done afterward only if time/energy permit, with its own separate ticket cost. Considered as an alternative to Vogel for the trip's one Alps-viewpoint day &mdash; pick whichever card wins; this one is based from St. Wolfgang/Salzburg rather than Ljubljana/Kranjska Gora, so it would slot into a different day (e.g. 28 Dec, currently an optional sledging placeholder) rather than 21 Dec.</p>
+  </div>
+
+  <div class="note"><b>Reference sites:</b> <a href="https://www.jennerbahn.de/" target="_blank" rel="noopener">jennerbahn.de</a> (cable car) &middot; <a href="https://www.seenschifffahrt.de/koenigssee" target="_blank" rel="noopener">seenschifffahrt.de</a> (boat to St. Bartholomä)</div>
+
+  <div>
+    <h2>Schedule (Jennerbahn first, boat optional afterward)</h2>
+    <p style="font-size:14.5px; line-height:1.6; margin:0 0 10px;">Order: <b>Jennerbahn in the morning</b> &mdash; cable car up, short summit hike for the unobstructed view, restaurant, cable car down. That's the fixed core of the day. <b>Only if time/energy permit</b>, continue on to the Seelände boat dock afterward for the optional St. Bartholomä crossing &mdash; it's a separate ticket, separate cost, and easy to drop entirely without losing the main payoff (the aerial lake view already happened at Jenner). Don't try to add Eagle's Nest/Obersalzberg the same day &mdash; that road is bus-only and closed Nov&ndash;Apr, not an option in winter regardless.</p>
+    <p style="font-size:14px; line-height:1.6; margin:0 0 14px; color:var(--muted);"><b>Route logic:</b> Jennerbahn valley station and the boat dock are both right by the K&ouml;nigssee Pkw-Parkplatz in Sch&ouml;nau am K&ouml;nigssee &mdash; a short walk between them, no backtracking either way.</p>
+    <table class="stops">
+      <tr>
+        <th>Time</th><th>Stop</th>
+      </tr>
+      <tr><td>8:15am</td><td>Depart St. Wolfgang, drive &approx;50&ndash;60 min to K&ouml;nigssee Pkw-Parkplatz car park <a href="https://maps.app.goo.gl/iNze42CSnqEqBarL7" target="_blank" rel="noopener">🔗</a></td></tr>
+      <tr><td>9:15am</td><td>Walk to Jennerbahn ticketing cable car <a href="https://maps.app.goo.gl/vjhcjUe27BStYaeC8" target="_blank" rel="noopener">🔗</a> Wintererlebnisticket &euro;47pp &sim; &euro;188</td></tr>
+      <tr><td>9:20am</td><td><i>(If doing toboggan)</i> Rent sledges at Sport Renoth / Jenner Outlet, right at the valley station (Jennerbahnstra&szlig;e 18) &mdash; Mo&ndash;Sa 10:00&ndash;16:00, closed Sun, bring photo ID. Wooden sledge (fits 2) &euro;14/day, Zipfelbob &euro;9/day, braked sledge &euro;19/day, premium &euro;24/day &mdash; carry the rented sledge up on the Jennerbahn gondola to the Bergstation</td></tr>
+      <tr><td>9:30am</td><td>Jennerbahn cable car up (&approx;15 min, modern 10-person gondola) to Jennerbahn Mittelstation then to Jennerbahn Bergstation. Restaurant is in Jennerbahn Bergstation.</td></tr>
+      <tr><td>9:45&ndash;10:00am</td><td>Arrive Bergstation; 360&deg; Panoramaway loop (&approx;400m, &approx;15 min, always cleared) &mdash; summit trail itself is closed in winter (fall risk)</td></tr>
+      <tr><td>10:00&ndash;11:30am</td><td>Jennerhex toboggan run: Bergstation &rarr; 1.4km groomed run, 220m drop &rarr; Mitterkaserbahn chairlift back up to Bergstation, repeat as wanted</td></tr>
+      <tr><td>11:30am&ndash;12:45pm</td><td>Lunch at the Jennerbahn Bergstation restaurant (Jenneralm)</td></tr>
+      <tr><td>12:45pm</td><td>Cable car down to valley station</td></tr>
+      <tr><td>1:00pm</td><td><i>Decision point:</i> if energy/time allow, drive &approx;5&ndash;10 min to the Seelände boat dock for the optional St. Bartholomä crossing below &mdash; otherwise depart straight back to St. Wolfgang</td></tr>
+      <tr><td>1:15pm</td><td><i>(Optional)</i> Buy boat tickets at Seelände, short walk to Malerwinkel viewpoint (&approx;5 min, free) while waiting</td></tr>
+      <tr><td>1:30pm</td><td><i>(Optional)</i> Boat departs toward St. Bartholomä (&approx;35 min, silent electric motor, captain stops mid-lake for the echo/flugelhorn demonstration)</td></tr>
+      <tr><td>2:05&ndash;3:00pm</td><td><i>(Optional)</i> St. Bartholomä: alight, walk around the pilgrimage church, Nepomuk chapel, lakeshore &amp; Watzmann east-face view (&approx;45min&ndash;1h); boats back run every 30&ndash;45 min, no fixed return time</td></tr>
+      <tr><td>3:00pm</td><td><i>(Optional)</i> Boat back to Seelände (&approx;35 min)</td></tr>
+      <tr><td>3:45pm</td><td>Depart back to St. Wolfgang, arrive &approx;16:45&ndash;16:55 (optional-boat day) or &approx;14:00 (Jenner-only day)</td></tr>
+    </table>
+  </div>
+
+  <div>
+    <h2>Stops &mdash; tickets &amp; GPS</h2>
+    <table class="stops">
+      <tr>
+        <th>Stop</th><th>Time</th><th>Ticket</th><th>GPS / Map</th>
+      </tr>
+      <tr>
+        <td><b>Jennerbahn</b> &mdash; valley station <a href="https://www.jennerbahn.de/preise/" target="_blank" rel="noopener">🔗</a></td>
+        <td>9:30am</td>
+        <td><b>Wintererlebnisticket</b> &euro;47/adult, &euro;28/youth (6&ndash;17) &mdash; confirmed winter 2026/27 fare; round trip + unlimited Mitterkaserbahn chairlift (covers Jennerhex toboggan laps)</td>
+        <td><a href="https://www.google.com/maps?q=47.5790,12.9631" target="_blank" rel="noopener">47.5790, 12.9631</a></td>
+      </tr>
+      <tr>
+        <td><b>Top-station restaurant</b>, &approx;1,800m <br><span style="color:var(--muted)">Name to confirm on arrival &mdash; sits right at the Jennerbahn top station</span></td>
+        <td>9:50am / 12:00pm</td>
+        <td>Pay on site, mains priced individually</td>
+        <td><a href="https://www.google.com/maps?q=47.5651,12.9583" target="_blank" rel="noopener">47.5651, 12.9583</a></td>
+      </tr>
+      <tr>
+        <td><b>Jenner summit</b>, &approx;1,874m &mdash; short hike from top station <br><span style="color:var(--muted)">&approx;20&ndash;30 min each way from the top station; clean unobstructed panorama over the lake, Watzmann, and the Seelände harbour below &mdash; the actual best view, better than the platform right at the station</span></td>
+        <td>10:30&ndash;11:15am</td>
+        <td>Free (included in cable car ticket already paid to get up)</td>
+        <td><a href="https://www.google.com/maps?q=47.5600,12.9555" target="_blank" rel="noopener">47.5600, 12.9555</a></td>
+      </tr>
+      <tr>
+        <td><b>Königssee boat</b> &mdash; Seelände dock, <i>optional add-on</i> <a href="https://www.seenschifffahrt.de/koenigssee/preise" target="_blank" rel="noopener">🔗</a></td>
+        <td>1:30pm (optional)</td>
+        <td>&approx;&euro;24&ndash;26 return/adult to St. Bartholomä &mdash; <b>separate ticket</b>, confirm winter 2026/27 fare</td>
+        <td><a href="https://www.google.com/maps?q=47.5906,12.9886" target="_blank" rel="noopener">47.5906, 12.9886</a></td>
+      </tr>
+      <tr>
+        <td><b>St. Bartholomä</b> &mdash; pilgrimage church, Nepomuk chapel &amp; lakeshore, <i>optional add-on</i> <br><span style="color:var(--muted)">You alight and walk around &mdash; not a pass-by cruise. Onion-domed church directly under the Watzmann east face; lakeside restaurant/beer garden seasonal, confirm winter opening</span></td>
+        <td>2:05pm (optional)</td>
+        <td>Included in boat ticket (church free to enter)</td>
+        <td><a href="https://www.google.com/maps?q=47.5558,12.9686" target="_blank" rel="noopener">47.5558, 12.9686</a></td>
+      </tr>
+      <tr>
+        <td><b>Obersee</b> (via Salet) &mdash; optional further extension <br><span style="color:var(--muted)">Smaller, quieter lake behind St. Bartholomä, &approx;15&ndash;20 min walk from the Salet boat stop; only worth it if already doing the boat and have spare time</span></td>
+        <td>(optional)</td>
+        <td>Covered if boat ticket extended to Salet, small fare difference &mdash; confirm at dock</td>
+        <td><a href="https://www.google.com/maps?q=47.5649,12.9430" target="_blank" rel="noopener">47.5649, 12.9430</a></td>
+      </tr>
+      <tr>
+        <td><b>Malerwinkel viewpoint</b>, optional, only if doing the boat <br><span style="color:var(--muted)">Classic shoreline photo point, a few minutes' walk from the boat dock</span></td>
+        <td>1:15pm (optional)</td>
+        <td>Free</td>
+        <td><a href="https://www.google.com/maps?q=47.5897,12.9873" target="_blank" rel="noopener">47.5897, 12.9873</a></td>
+      </tr>
+    </table>
+  </div>
+
+  <div class="options">
+    <div class="option">
+      <h3>Option A &mdash; from St. Wolfgang</h3>
+      <p>Drive St. Wolfgang &rarr; Schönau am Königssee &approx;50&ndash;60 min each way. Fits cleanly into the 28 Dec slot currently marked "optional sledging day trip" &mdash; would replace that placeholder rather than compete with the 29 Dec Hallstatt day or 27 Dec Salzburg walk.</p>
+      <span class="tag">28 Dec (Mon) &middot; St. Wolfgang base, currently unassigned</span>
+    </div>
+    <div class="option">
+      <h3>Option B &mdash; from Salzburg itself</h3>
+      <p>If a night were ever added in Salzburg instead of St. Wolfgang, the drive drops to &approx;30&ndash;35 min each way &mdash; not the current plan, noted only as a future lever if the St. Wolfgang stay ever gets reshuffled.</p>
+      <span class="tag">Hypothetical &middot; not in current booking</span>
+    </div>
+  </div>
+
+  <div>
+    <h2>What most people pair it with</h2>
+    <p class="combo">
+      Plenty of visitors do <b>Jenner only</b> &mdash; cable car up, short hike to the true summit for the clean view, restaurant, cable car down &mdash; and skip the boat entirely; that's a half-day, not a full day, and still delivers the main "best Alps view" payoff since the summit hike gives an unobstructed look at the lake and Watzmann. The boat to <b>St. Bartholomä</b> is the other common half, for those who want the lake itself up close (you alight and walk around, it's not a cruise-past) rather than just the aerial view &mdash; worth adding only if time/energy allow after Jenner. Some who do the boat extend it past St. Bartholomä to <b>Salet</b> and walk in to the quieter <b>Obersee</b> &mdash; only worth it if already committed to the boat half. The nearby <b>Eagle's Nest (Kehlsteinhaus)</b> and <b>Obersalzberg Documentation Centre</b> are the other half of most Berchtesgaden itineraries, but the Eagle's Nest shuttle road is closed roughly Nov&ndash;Apr, so it's not available for this trip's Dec/Jan dates &mdash; drop it rather than plan around it.
+    </p>
+    <p style="font-size:14.5px; line-height:1.6; margin:10px 0 0;">
+      <b>Where to buy:</b> boat tickets at the Seelände ticket counter/kiosk (Bayerische Seenschifffahrt), no pre-booking required outside peak summer; Jennerbahn tickets at the valley station counter or online in advance. Official sites: <a href="https://www.seenschifffahrt.de/koenigssee" target="_blank" rel="noopener">seenschifffahrt.de/koenigssee</a> and <a href="https://www.jennerbahn.de/" target="_blank" rel="noopener">jennerbahn.de</a>. Both list current timetables and prices &mdash; confirm the winter 2026/27 schedule before locking a date, since boat frequency drops sharply off-season and can be suspended on short notice for ice/weather.
+    </p>
+  </div>
+
+  <div>
+    <h2>What each stop looks like in winter</h2>
+    <div class="gallery">
+      <figure>
+        <img src="images/kg_winter_lake.jpg" alt="Frozen Königssee in winter with people walking on the ice, snow-covered Alps either side">
+        <figcaption><span class="time">8:15am</span><b>Königssee, winter</b><span class="desc">The valley floor and lake under snow &mdash; shown here fully frozen (a rare, especially cold year); most winters it's open water, just snow-rimmed</span></figcaption>
+      </figure>
+      <figure>
+        <img src="images/kg_jennerbahn.jpg" alt="Jennerbahn valley/top station complex seen from above, mid-rebuild with cable car visible">
+        <figcaption><span class="time">9:30am</span><b>Jennerbahn station</b><span class="desc">Only a non-winter (2018 rebuild, cranes visible) photo sourced so far &mdash; no winter shot of the station found yet; shows the gondola line layout</span></figcaption>
+      </figure>
+      <figure>
+        <img src="images/kg_winter_salet_view.jpg" alt="Snow-dusted Berchtesgaden Alps along Königssee, view toward Salet, in winter sunlight">
+        <figcaption><span class="time">9:45am</span><b>Jenner valley, winter</b><span class="desc">Snow-dusted peaks along the route the cable car climbs, looking up-lake toward Salet/Obersee &mdash; the view the Jenner ride and summit hike look out over</span></figcaption>
+      </figure>
+      <figure>
+        <img src="images/kg_boat.jpg" alt="Electric tour boat crossing Königssee with forested mountainside behind">
+        <figcaption><span class="time">1:30pm (optional)</span><b>Königssee boat</b><span class="desc">Only a non-winter photo sourced so far &mdash; boats still run in winter (reduced frequency, confirm schedule), no winter boat shot found yet</span></figcaption>
+      </figure>
+      <figure>
+        <img src="images/kg_winter_dock.jpg" alt="St. Bartholomä boat dock sign and navigation light in winter, snow on the surrounding slopes">
+        <figcaption><span class="time">2:05pm (optional)</span><b>St. Bartholomä dock</b><span class="desc">Where the boat lands &mdash; the "St. Bartholomä" sign on the jetty, snow on the slopes behind</span></figcaption>
+      </figure>
+      <figure>
+        <img src="images/kg_bartholoma.jpg" alt="St. Bartholomä pilgrimage church deep in snow, people walking on the frozen lake in front, in winter">
+        <figcaption><span class="time">2:05&ndash;3:00pm (optional)</span><b>St. Bartholomä, winter</b><span class="desc">The onion-domed church under snow, with people walking the lakeshore/ice in front &mdash; this is what you alight and walk around</span></figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <div class="note">
+    GPS pins are approximate Königssee/Jenner coordinates &mdash; confirm exact pins against the linked map before the day. Gallery now shows winter conditions where a winter photo could be sourced (Wikimedia Commons, free-licensed): lake, Jenner valley, St. Bartholomä dock &amp; church are all genuine winter/snow shots. Jennerbahn station and the boat are still shown in non-winter photos (flagged in their captions) &mdash; no winter shot of either sourced yet, and no photo at all yet for Malerwinkel. The frozen-lake photo is a rare cold-year extreme (ice forms over Königssee roughly once every 7 years); most winters expect open water framed by snow, not a walkable ice sheet. Confirm exact winter operating days/times for both the boat and the Jennerbahn before locking a date.
+  </div>
+
+  <div class="foot">Slovenia / Austria Trip &middot; alternative to vogel_plan.html, compare and pick one &middot; gallery: winter photos where available (4/6), non-winter flagged otherwise</div>
+</div>
+</body>
+</html>

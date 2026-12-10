@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hochwurzen Tobogganing Day Plan</title>
+<style>
+  :root{
+    --bg:#f3f1ea; --fg:#2b2822; --muted:#6b665c; --accent:#1f5c4e; --accent-soft:#e3ece7; --line:#dcd7c9;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#1b1d1b; --fg:#ece8df; --muted:#9a958a; --accent:#7fcfb6; --accent-soft:#23312c; --line:#3a3c38; }
+  }
+  *{box-sizing:border-box}
+  body{margin:0; background:var(--bg); color:var(--fg); font-family:'Segoe UI',system-ui,sans-serif; padding:32px 16px;}
+  .wrap{max-width:860px; margin:0 auto; display:flex; flex-direction:column; gap:28px;}
+  .eyebrow{font-family:'Consolas',monospace; font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:var(--muted);}
+  h1{font-size:clamp(28px,5vw,38px); margin:4px 0 6px; font-weight:700;}
+  h2{font-size:21px; margin:0 0 10px; font-weight:700;}
+  h3{font-size:17px; margin:0; font-weight:700;}
+  .sub{color:var(--muted); font-size:15px; max-width:70ch; margin:0;}
+  .facts{display:grid; grid-template-columns:repeat(2,1fr); gap:1px; background:var(--line); border:1px solid var(--line); border-radius:10px; overflow:hidden;}
+  .fact{background:var(--bg); padding:14px 16px; min-width:0;}
+  .fact .k{font-family:'Consolas',monospace; font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); margin-bottom:4px;}
+  .fact .v{font-size:15px; line-height:1.4;}
+  @media (max-width:480px){ .facts{grid-template-columns:1fr;} }
+  .note{border-left:3px solid var(--accent); padding:4px 0 4px 16px; font-size:14px; color:var(--muted); line-height:1.6;}
+  .note.warn{border-left-color:#c0392b;}
+  .pricetable{width:100%; border-collapse:collapse; font-size:14px;}
+  .pricetable th, .pricetable td{text-align:left; padding:8px 10px; border-bottom:1px solid var(--line);}
+  .pricetable th{color:var(--muted); font-family:'Consolas',monospace; font-size:11.5px; text-transform:uppercase; letter-spacing:.04em;}
+  .pricetable td.amt{text-align:right; font-variant-numeric:tabular-nums; font-weight:600;}
+  .foot{font-family:'Consolas',monospace; font-size:11.5px; color:var(--muted); border-top:1px solid var(--line); padding-top:14px;}
+  a{color:var(--accent); text-decoration-color:var(--line);}
+  code{background:var(--accent-soft); padding:1px 6px; border-radius:4px; font-size:12.5px;}
+
+  .schedule{display:flex; flex-direction:column; gap:0;}
+  .step{position:relative; padding-left:52px; padding-bottom:28px;}
+  .step:last-child{padding-bottom:0;}
+  .step::before{content:""; position:absolute; left:17px; top:40px; bottom:0; width:2px; background:var(--line);}
+  .step:last-child::before{display:none;}
+  .stepnum{position:absolute; left:0; top:0; width:36px; height:36px; border-radius:50%; background:var(--accent); color:var(--bg); display:flex; align-items:center; justify-content:center; font-family:'Consolas',monospace; font-weight:700; font-size:14px;}
+  .steptime{font-family:'Consolas',monospace; font-size:12px; color:var(--muted); letter-spacing:.04em; margin-bottom:2px;}
+  .stepcard{border:1px solid var(--line); border-radius:12px; padding:18px 20px; background:var(--bg); display:flex; flex-direction:column; gap:14px;}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div>
+    <div class="eyebrow">Winter activity &middot; Hochwurzen, Rohrmoos-Untertal (near Schladming, Styria)</div>
+    <h1>Hochwurzen Tobogganing &mdash; Day-Trip Plan</h1>
+    <p class="sub">Kranjska Gora &rarr; Hochwurzen (sled) &rarr; St. Wolfgang, all in one driving day. 7&nbsp;km natural toboggan run, one ride up the Gipfelbahn Hochwurzen gondola carrying your rented sled, one long run back down to the valley.</p>
+  </div>
+
+  <div class="note"><b>Reference sites:</b> <a href="http://www.skilenz.at/" target="_blank" rel="noopener">skilenz.at</a> (sled rental) &middot; <a href="https://www.planai.at/de" target="_blank" rel="noopener">planai.at</a> (Gipfelbahn Hochwurzen gondola)</div>
+
+  <figure style="margin:0; border-radius:12px; overflow:hidden; border:1px solid var(--line); max-width:260px;">
+    <img src="images/hochwurzen_sledding_hero.jpg" alt="Three sledders riding wooden toboggans down the Hochwurzen run, with the gondola cable visible overhead" style="width:100%; display:block;">
+    <figcaption style="padding:10px 14px; font-size:12.5px; color:var(--muted); background:var(--accent-soft);">The 7km Hochwurzen Naturrodelbahn &mdash; gondola line visible top-left (&copy; Ren&eacute; Eduard Perhab / planai.at)</figcaption>
+  </figure>
+
+  <div class="facts">
+    <div class="fact"><div class="k">Venue</div><div class="v">Gipfelbahn Hochwurzen valley station &mdash; Rohrmoosstra&szlig;e 218, 8971 Rohrmoos/Schladming, Austria.</div></div>
+    <div class="fact"><div class="k">GPS / Maps</div><div class="v"><a href="https://maps.google.com/?q=Rohrmoosstra%C3%9Fe+218,+8971+Schladming,+Austria" target="_blank" rel="noopener">🔗 Open in Google Maps</a></div></div>
+    <div class="fact"><div class="k">Rental shop phone</div><div class="v"><a href="tel:+43368761478">+43 3687 61478</a> (Ski-Lenz) &mdash; call ahead, see warning below.</div></div>
+    <div class="fact"><div class="k">Lift / general info</div><div class="v"><a href="tel:+43368722042">+43 3687 22042</a> (Planai/Hochwurzen)</div></div>
+  </div>
+
+  <div class="schedule">
+
+    <div class="step">
+      <div class="stepnum">A</div>
+      <div class="stepcard">
+        <div>
+          <div class="steptime">Drive &middot; ~210&ndash;240 km, ~3&ndash;3.5 h (estimate)</div>
+          <h3>Kranjska Gora &rarr; Hochwurzen &amp; park</h3>
+        </div>
+        <p class="sub" style="margin:0;">Jesenice &rarr; Karawanken tunnel (A2) &rarr; Villach (~65&ndash;75 km, ~1 h) &rarr; A10 Tauern Autobahn over the Katschberg &rarr; Enns valley to Schladming/Rohrmoos (~140&ndash;170 km, ~2&ndash;2.5 h). Confirm exact route/exit and tolls (Austrian + Slovenian motorway vignettes) in a live navigation app before departure.</p>
+        <div class="facts">
+          <div class="fact"><div class="k">Parking</div><div class="v">Free car park at the Talstation Gipfelbahn Hochwurzen (same address as the rental shop), incl. 6 EV charging bays. Fills up fast &mdash; backups: Parkplatz Winterer (Talstation Hochwurzen II) or Parkplatz Pichl (Talstation Hochwurzen I), both free. No roadside parking allowed on the Landesstra&szlig;e.</div></div>
+          <div class="fact"><div class="k">Suggested departure</div><div class="v">Leave Kranjska Gora early morning (~07:00) to arrive by mid-morning, well ahead of the 08:30&ndash;16:15 daytime operating window &mdash; exact last-ascent time is not published, so don't cut it close (see warning below).</div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="stepnum">B</div>
+      <div class="stepcard">
+        <div>
+          <div class="steptime">On arrival &middot; walk-in, no booking needed</div>
+          <h3>Rent sleds &amp; buy lift tickets</h3>
+        </div>
+        <p class="sub" style="margin:0;">Ski-Lenz rental counter is directly at the valley station (same building as the gondola, skipass counter ~10 m away). Rent one toboggan per person, then buy the gondola ticket at the Skipass-Kassa right next to it. Bring ID.</p>
+        <div class="facts">
+          <div class="fact"><div class="k">Sled rental (4&times;)</div><div class="v">&euro;10.00 per sled/day &times; 4 = <b>&euro;40.00</b></div></div>
+          <div class="fact"><div class="k">Lift ticket (4&times;)</div><div class="v">Single ride up ("Einzelfahrt Bergfahrt") &euro;25.00 adult &times; 4 = <b>&euro;100.00</b>.</div></div>
+          <div class="fact"><div class="k">No reservation &mdash; confirmed by Ski-Lenz</div><div class="v">Emailed the shop (Norbert Knauss) on 7 Dec 2026: <i>"We always have plenty of sleds available, so no advance reservation is necessary."</i> Walk-in confirmed fine for 4 adults.</div></div>
+        </div>
+        <figure style="margin:0; display:flex; gap:16px; border:1px solid var(--line); border-radius:12px; overflow:hidden; background:var(--accent-soft);">
+          <img src="images/skilenz_rental_counter.jpg" alt="Ski-Lenz Rodelverleih rental counter with wooden toboggans racked on the wall" style="width:220px; height:160px; object-fit:cover; display:block; flex:0 0 auto;">
+          <figcaption style="padding:14px 16px 14px 0; font-size:13px; color:var(--fg); line-height:1.5; display:flex; flex-direction:column; justify-content:center;">Ski-Lenz "Rodelverleih" counter at the valley station &mdash; this is where you rent and later return the sleds.</figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="stepnum">C</div>
+      <div class="stepcard">
+        <div>
+          <div class="steptime">Daytime operation window: 08:30&ndash;16:15 &middot; last toboggan descent 17:00</div>
+          <h3>Ride the Gipfelbahn Hochwurzen up &mdash; sled travels with you</h3>
+        </div>
+        <p class="sub" style="margin:0;">Carry your rented toboggan onto the lift with you &mdash; the sled rides up with you, it is not left at the bottom or waiting at the top. Ride to the Bergstation, 1,852 m.</p>
+        <figure style="margin:0; display:flex; gap:16px; border:1px solid var(--line); border-radius:12px; overflow:hidden; background:var(--accent-soft);">
+          <img src="images/hochwurzen_gondola.jpg" alt="Two riders inside an enclosed gondola cabin holding wooden toboggans propped beside them" style="width:220px; height:160px; object-fit:cover; display:block; flex:0 0 auto;">
+          <figcaption style="padding:14px 16px 14px 0; font-size:13px; color:var(--fg); line-height:1.5; display:flex; flex-direction:column; justify-content:center;">Confirmed by photo and by Ski-Lenz directly (email, 7 Dec 2026): <i>"The sleds are transported up the mountain via gondola."</i> Enclosed cabin, sleds ride propped up inside with you &mdash; not an open chairlift.</figcaption>
+        </figure>
+        <div class="facts">
+          <div class="fact"><div class="k">Last ascent time &mdash; not published</div><div class="v">No page states a daytime "last ascent" time, only the 08:30&ndash;16:15 window and "last descent: 17:00" for sledding. Don't assume 16:15 is the cutoff to go up &mdash; arrive well before mid-afternoon and ask on arrival what the last uphill ride of the day is.</div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="stepnum">D</div>
+      <div class="stepcard">
+        <div>
+          <div class="steptime">At the top</div>
+          <h3>Find the run &amp; start sledding</h3>
+        </div>
+        <p class="sub" style="margin:0;">Exit the Bergstation and look for the <b>Hochwurzenh&uuml;tte</b>, right at the start of the Rodelbahn &mdash; that's the trailhead for the 7&nbsp;km run.</p>
+        <div class="facts">
+          <div class="fact"><div class="k">Route down</div><div class="v">Bergstation (1,852 m) &rarr; first bend passes <b>Hochwurzenalm</b> &rarr; mid-route past <b>Seiterh&uuml;tte &amp; Celtic-Bar</b> &rarr; finishes at <b>Tauernalm</b>, next to the valley station/car park.</div></div>
+          <div class="fact"><div class="k">Stats</div><div class="v">7 km long, 730 m vertical drop.</div></div>
+          <div class="fact"><div class="k">Shared vs. separate from ski piste &mdash; confirmed by Planai</div><div class="v">Planai (Infopoint, email 8 Dec 2026): <i>"At the start and end, the toboggan run follows the same route as the ski run. Further along, it follows a separate route down into the valley."</i> So stay alert near the Bergstation and near the valley finish, where skiers share the same ground.</div></div>
+          <div class="fact"><div class="k">Safety / rules</div><div class="v">Stay on the marked Rodelbahn only. Helmet, sturdy non-slip winter boots recommended. Alcohol is banned on the track.</div></div>
+        </div>
+        <figure style="margin:0; border-radius:12px; overflow:hidden; border:1px solid var(--line);">
+          <img src="images/hochwurzenhuette.jpg" alt="Hochwurzenhütte and Hochwurzenalm mountain huts lit up at dusk in the snow" style="width:100%; display:block;">
+          <figcaption style="padding:10px 14px; font-size:12.5px; color:var(--muted); background:var(--accent-soft);">Hochwurzenh&uuml;tte (left) marks the trailhead at the top; Hochwurzenalm (right) is the first hut you pass on the way down.</figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="stepnum">E</div>
+      <div class="stepcard">
+        <div>
+          <div class="steptime">End of run &middot; return by ~17:00</div>
+          <h3>Return sleds &amp; walk back to the car</h3>
+        </div>
+        <p class="sub" style="margin:0;">The run finishes right back at the valley station, so no shuttle is needed. Drop the sleds back at the Ski-Lenz shop (same spot you rented from) &mdash; a sign there reads "Rodelr&uuml;ckgabe bis 17.00," so return by 17:00. Your car is in the same car park, a short walk away.</p>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="stepnum">F</div>
+      <div class="stepcard">
+        <div>
+          <div class="steptime">Drive &middot; ~100&ndash;115 km, ~2&ndash;2.25 h (estimate)</div>
+          <h3>Hochwurzen &rarr; St. Wolfgang</h3>
+        </div>
+        <p class="sub" style="margin:0;">Likely route: Enns valley &rarr; Bad Aussee &rarr; P&ouml;tschen pass (B145) &rarr; Bad Ischl &rarr; B158 to St. Wolfgang. Check-in at Auerhiasbauer is 14:00&ndash;19:00 &mdash; if you finish sledding by early-mid afternoon, this leaves comfortable margin.</p>
+      </div>
+    </div>
+
+  </div>
+
+  <div>
+    <h2>Cost for 4 pax (all adults, single descent)</h2>
+    <table class="pricetable">
+      <thead><tr><th>Item</th><th style="text-align:right">EUR</th><th style="text-align:right">SGD</th></tr></thead>
+      <tbody>
+        <tr><td>Sled rental x4 (&euro;10/sled/day)</td><td class="amt">&euro;40.00</td><td class="amt">S$59.16</td></tr>
+        <tr><td>Lift single ride up x4 (&euro;25pp)</td><td class="amt">&euro;100.00</td><td class="amt">S$147.91</td></tr>
+        <tr><td><b>Total</b></td><td class="amt"><b>&euro;140.00</b></td><td class="amt"><b>S$207.07</b></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="note">
+    Email reply from Ski-Lenz (Norbert Knauss, 7 Dec 2026) confirms: plenty of sleds always available, no advance reservation needed, and sleds go up the mountain via gondola. Still open: the exact daytime last-ascent time isn't published anywhere &mdash; only the 08:30&ndash;16:15 window and 17:00 last toboggan descent &mdash; so don't cut it close in the afternoon; ask on arrival if unsure.
+  </div>
+
+  <div class="note">
+    Driving distances/times above are estimates from general geography, not a routed source &mdash; re-check in a navigation app before departure, and confirm Austrian (A10) and Slovenian motorway vignettes are valid.
+  </div>
+
+  <div class="foot">Slovenia / Austria Trip &middot; Hochwurzen (Planai) reference card &middot; details via planai.at &amp; skilenz.at (Dec 2026)</div>
+</div>
+</body>
+</html>

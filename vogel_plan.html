@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vogel Cable Car Plan</title>
+<style>
+  :root{
+    --bg:#f3f1ea; --fg:#2b2822; --muted:#6b665c; --accent:#1f5c4e; --accent-soft:#e3ece7; --line:#dcd7c9;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#1b1d1b; --fg:#ece8df; --muted:#9a958a; --accent:#7fcfb6; --accent-soft:#23312c; --line:#3a3c38; }
+  }
+  *{box-sizing:border-box}
+  body{margin:0; background:var(--bg); color:var(--fg); font-family:'Segoe UI',system-ui,sans-serif; padding:32px 16px;}
+  .wrap{max-width:860px; margin:0 auto; display:flex; flex-direction:column; gap:28px;}
+  .eyebrow{font-family:'Consolas',monospace; font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:var(--muted);}
+  h1{font-size:clamp(28px,5vw,38px); margin:4px 0 6px; font-weight:700;}
+  h2{font-size:21px; margin:0 0 10px; font-weight:700;}
+  .sub{color:var(--muted); font-size:15px; max-width:70ch; margin:0;}
+  .status{display:inline-flex; align-items:center; gap:8px; font-family:'Consolas',monospace; font-size:12px; letter-spacing:.04em; background:var(--accent-soft); color:var(--accent); padding:6px 12px; border-radius:999px; width:fit-content;}
+  .status::before{content:"\25CF"; font-size:10px;}
+  .facts{display:grid; grid-template-columns:repeat(2,1fr); gap:1px; background:var(--line); border:1px solid var(--line); border-radius:10px; overflow:hidden;}
+  .fact{background:var(--bg); padding:14px 16px; min-width:0;}
+  .fact .k{font-family:'Consolas',monospace; font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); margin-bottom:4px;}
+  .fact .v{font-size:15px; line-height:1.4;}
+  @media (max-width:480px){ .facts{grid-template-columns:1fr;} }
+  table.stops{width:100%; border-collapse:collapse; font-size:14px;}
+  table.stops th{text-align:left; font-family:'Consolas',monospace; font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); padding:0 8px 8px 0; border-bottom:1px solid var(--line);}
+  table.stops td{padding:10px 8px 10px 0; border-bottom:1px solid var(--line); vertical-align:top; line-height:1.5;}
+  table.stops tr:last-child td{border-bottom:none;}
+  .options{display:flex; flex-direction:column; gap:14px;}
+  .option{border:1px solid var(--line); border-radius:12px; padding:18px 20px; background:var(--bg); min-width:0;}
+  .option h3{font-size:18px; margin:0 0 6px; font-weight:700;}
+  .option p{margin:0; font-size:14.5px; line-height:1.55;}
+  .option .tag{font-family:'Consolas',monospace; font-size:11px; color:var(--muted); letter-spacing:.04em; margin-top:8px; display:block;}
+  .combo{border-left:3px solid var(--accent); padding:4px 0 4px 16px; font-size:14.5px; line-height:1.65;}
+  .combo b{color:var(--fg);}
+  .note{border-left:3px solid var(--accent); padding:4px 0 4px 16px; font-size:14px; color:var(--muted); line-height:1.6;}
+  .foot{font-family:'Consolas',monospace; font-size:11.5px; color:var(--muted); border-top:1px solid var(--line); padding-top:14px;}
+  a{color:var(--accent); text-decoration-color:var(--line);}
+  .gallery{display:flex; flex-direction:column; gap:14px;}
+  figure{margin:0; display:flex; gap:16px; border:1px solid var(--line); border-radius:12px; overflow:hidden; background:var(--accent-soft); min-width:0;}
+  figure img{width:220px; height:160px; object-fit:cover; display:block; flex:0 0 auto;}
+  figcaption{padding:14px 16px 14px 0; font-size:13.5px; color:var(--fg); line-height:1.5; display:flex; flex-direction:column; justify-content:center; gap:4px;}
+  figcaption .time{font-family:'Consolas',monospace; font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted);}
+  figcaption .desc{color:var(--muted); font-size:13px;}
+  @media (max-width:560px){ figure{flex-direction:column;} figure img{width:100%; height:180px;} figcaption{padding:12px 14px;} }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div>
+    <div class="eyebrow">Day trip &middot; undecided</div>
+    <h1>Vogel Cable Car &amp; Lake Bohinj</h1>
+    <p class="sub">Panorama of Triglav (2,864m) and the turquoise Lake Bohinj below. Picked as the one Alps viewpoint for the whole trip &mdash; Austria's candidates (Untersberg / Eagle's Nest / Wolfgangsee) are dropped to avoid repeating the view. One continuous sweep: cable car up for the view, down to Savica Waterfall (dead-end spur), back past Ukanc to the church and lakeshore at Ribčev Laz.</p>
+  </div>
+
+  <div class="note"><b>Reference sites:</b> <a href="https://www.stara.vogel.si/winter/prices-and-info/timetable-and-opening-times" target="_blank" rel="noopener">vogel.si</a> (cable car) &middot; <a href="https://www.bohinj.si/en/" target="_blank" rel="noopener">bohinj.si</a> &middot; <a href="https://www.tnp.si/en/" target="_blank" rel="noopener">tnp.si</a> (Triglav National Park)</div>
+
+  <div class="status">Pending &mdash; pick the day once weather/driving plan firms up</div>
+
+  <div class="facts">
+    <div class="fact"><div class="k">View</div><div class="v">Triglav + Lake Bohinj, Julian Alps</div></div>
+    <div class="fact"><div class="k">Winter hours</div><div class="v">~8:00&ndash;18:00, every 30 min</div></div>
+    <div class="fact"><div class="k">Parking</div><div class="v">Free at Ukanc base in winter</div></div>
+    <div class="fact"><div class="k">Risk</div><div class="v">Cable car pauses in storms/high wind</div></div>
+    <div class="fact"><div class="k">Cable car price (return, adult)</div><div class="v">&approx;&euro;30&ndash;33 &mdash; <a href="https://www.stara.vogel.si/winter/prices-and-info/winter-season-prices" target="_blank" rel="noopener">confirm current fare</a>, kids/family rates available; call +386 4 572 97 21 for winter 2026/27 prices</div></div>
+    <div class="fact"><div class="k">Base station GPS</div><div class="v">46.2636, 13.8401 &mdash; <a href="https://www.google.com/maps?q=46.2636,13.8401" target="_blank" rel="noopener">map</a> (Ukanc, 569m)</div></div>
+  </div>
+
+  <div>
+    <h2>Schedule (full day, cable car first)</h2>
+    <p style="font-size:14.5px; line-height:1.6; margin:0 0 10px;">Order matters: do the cable car in the <b>morning</b> (clearest light, before afternoon cloud builds over Triglav), then come back down and do Savica + the lake in the early afternoon while it's still light &mdash; don't save the cable car for last, winter sunset is &approx;16:00&ndash;16:20.</p>
+    <p style="font-size:14px; line-height:1.6; margin:0 0 14px; color:var(--muted);"><b>Route logic:</b> it's one continuous sweep, not backtracking. Savica is &approx;2.7km <i>past</i> Ukanc, further west up a dead-end spur &mdash; the only true there-and-back detour. Ribčev Laz / the church is &approx;5km <i>east</i> of Ukanc, the opposite direction, and that's also the way out of the valley back to base. So: cable car (Ukanc, middle) &rarr; drive further west to Savica (dead end, must return) &rarr; drive back past Ukanc, continuing east to the church &rarr; keep going east, already on the road home.</p>
+    <table class="stops">
+      <tr>
+        <th>Time</th><th>Stop</th>
+      </tr>
+      <tr><td>8:00am</td><td>Depart base (Ljubljana or Kranjska Gora), drive &approx;1h20 to Ukanc</td></tr>
+      <tr><td>9:20am</td><td>Arrive Vogel base station, park free, buy tickets</td></tr>
+      <tr><td>9:30am</td><td>Cable car up (&approx;5 min ride) to top station, 1,535m</td></tr>
+      <tr><td>9:35&ndash;11:30am</td><td>Summit time: viewpoint photos, short snow walk (&approx;2h buffer for weather/queues)</td></tr>
+      <tr><td>11:30am&ndash;12:30pm</td><td><i>(Optional)</i> Lunch at Merjasec Hut, 100m from top station &mdash; skip this and cable car down &approx;11:35am instead, gaining &approx;1h at Savica/the lake</td></tr>
+      <tr><td>12:30pm</td><td>Cable car down to Ukanc base (&approx;11:35am if lunch skipped)</td></tr>
+      <tr><td>12:45pm</td><td>Drive &approx;10 min to Savica Waterfall car park (Ukanc end, same valley &mdash; not back toward Ljubljana)</td></tr>
+      <tr><td>1:00&ndash;2:30pm</td><td>Savica Waterfall round-trip hike (&approx;20&ndash;30 min each way; check trail isn't icy/closed first)</td></tr>
+      <tr><td>2:30pm</td><td>Drive &approx;10 min to Ribčev Laz (east end of Lake Bohinj)</td></tr>
+      <tr><td>2:45&ndash;3:30pm</td><td>Church of St. John the Baptist + lakeshore stroll</td></tr>
+      <tr><td>3:30pm</td><td>Depart back to base, arrive &approx;16:50 (before/around sunset)</td></tr>
+    </table>
+  </div>
+
+  <div>
+    <h2>Stops &mdash; tickets &amp; GPS</h2>
+    <table class="stops">
+      <tr>
+        <th>Stop</th><th>Time</th><th>Ticket</th><th>GPS / Map</th>
+      </tr>
+      <tr>
+        <td><b>Vogel Cable Car</b> &mdash; base station, Ukanc <a href="https://www.stara.vogel.si/winter/prices-and-info/winter-season-prices" target="_blank" rel="noopener">🔗</a></td>
+        <td>9:30am</td>
+        <td>&approx;&euro;30&ndash;33 return/adult &mdash; confirm winter 2026/27 fare</td>
+        <td><a href="https://www.google.com/maps?q=46.2636,13.8401" target="_blank" rel="noopener">46.2636, 13.8401</a></td>
+      </tr>
+      <tr>
+        <td><b>Vogel top station &amp; viewpoint</b>, 1,535m</td>
+        <td>9:35am</td>
+        <td>Included in cable car ticket</td>
+        <td><a href="https://www.google.com/maps?q=46.2611,13.8249" target="_blank" rel="noopener">46.2611, 13.8249</a></td>
+      </tr>
+      <tr>
+        <td><b>Merjasec Hut</b> (Planinska koča Merjasec) <br><span style="color:var(--muted)">&approx;100m walk from top station &mdash; wild boar goulash, garlic soup, žganci, cold cuts; mains &approx;&euro;8&ndash;15</span></td>
+        <td>11:30am (optional)</td>
+        <td>Mains priced individually &mdash; no official list online, confirm on arrival</td>
+        <td><a href="https://www.google.com/maps?q=46.2605,13.8244" target="_blank" rel="noopener">46.2605, 13.8244</a></td>
+      </tr>
+      <tr>
+        <td><b>Savica Waterfall</b> <a href="https://www.bohinj.si/en/savica-waterfall/" target="_blank" rel="noopener">🔗</a><br><span style="color:var(--muted)">78m falls, the source feeding Lake Bohinj &mdash; trail/gate can be snowy or icy in winter, hut at the base closed off-season</span></td>
+        <td>1:00pm</td>
+        <td>&euro;3&ndash;4/adult, &euro;1.50&ndash;2/child, paid at the booth &mdash; parking &euro;4&ndash;5/3h separate</td>
+        <td><a href="https://www.google.com/maps?q=46.2989,13.8075" target="_blank" rel="noopener">46.2989, 13.8075</a></td>
+      </tr>
+      <tr>
+        <td><b>Church of St. John the Baptist</b>, Ribčev Laz</td>
+        <td>2:45pm</td>
+        <td>Free to view exterior; one of Slovenia's most-photographed spots</td>
+        <td><a href="https://www.google.com/maps?q=46.2769,13.8822" target="_blank" rel="noopener">46.2769, 13.8822</a></td>
+      </tr>
+      <tr>
+        <td><b>Lake Bohinj shoreline</b>, Ribčev Laz</td>
+        <td>3:00pm</td>
+        <td>Free</td>
+        <td><a href="https://www.google.com/maps?q=46.2765,13.8830" target="_blank" rel="noopener">46.2765, 13.8830</a></td>
+      </tr>
+    </table>
+  </div>
+
+  <div class="options">
+    <div class="option">
+      <h3>Option A &mdash; from Ljubljana</h3>
+      <p>Drive Ljubljana &rarr; Ukanc (Vogel base) &approx;1h20 each way. Same-day round trip is tight against the 20 Dec museum + Xmas market &mdash; would need an early 7:30&ndash;8am start, cable car first, museum shifted to the afternoon.</p>
+      <span class="tag">20 Dec (Sun) &middot; Ljubljana free afternoon</span>
+    </div>
+    <div class="option">
+      <h3>Option B &mdash; from Kranjska Gora</h3>
+      <p>Drive Kranjska Gora &rarr; Ukanc is about the same &approx;1h20 each way &mdash; no real time saving over Option A, but spread across 5 nights there gives more flexibility to pick a clear-weather day without disrupting a single tightly scheduled day.</p>
+      <span class="tag">21&ndash;26 Dec &middot; Kranjska Gora base (5 nights)</span>
+    </div>
+  </div>
+
+  <div>
+    <h2>What each stop looks like</h2>
+    <div class="gallery">
+      <figure>
+        <img src="images/vogel_station.jpg" alt="Vogel ski slopes in winter with chairlift and Julian Alps panorama">
+        <figcaption><span class="time">9:30am</span><b>Vogel base &amp; slopes</b><span class="desc">Chairlift and the Julian Alps panorama behind &mdash; &approx;&euro;30&ndash;33 return/adult</span></figcaption>
+      </figure>
+      <figure>
+        <img src="images/triglav_from_vogel.jpg" alt="Triglav covered in snow in winter">
+        <figcaption><span class="time">9:35am</span><b>Triglav (2,864m)</b><span class="desc">Slovenia's highest peak under winter snow, seen from the top station &mdash; included in cable car ticket</span></figcaption>
+      </figure>
+      <figure>
+        <img src="images/bohinj_from_vogel.jpg" alt="Lake Bohinj shoreline in winter with snow and a bare tree">
+        <figcaption><span class="time">9:35am</span><b>Lake Bohinj, from above</b><span class="desc">The lake Vogel overlooks, viewed from the summit &mdash; free, part of the view</span></figcaption>
+      </figure>
+      <figure>
+        <img src="images/vogel_restaurant.jpg" alt="Snowy summit ridge near the Vogel top station at sunset">
+        <figcaption><span class="time">11:30am</span><b>Merjasec Hut area</b><span class="desc">Near the top station ridge &mdash; the hut sits just off this view (no verified photo of the hut itself found); mains &approx;&euro;8&ndash;15</span></figcaption>
+      </figure>
+      <figure>
+        <img src="images/savica_waterfall.jpg" alt="Savica Waterfall near Ukanc">
+        <figcaption><span class="time">1:00pm</span><b>Savica Waterfall</b><span class="desc">Summer view shown, 78m falls &mdash; &euro;3&ndash;4/adult; trail often icy/closed in winter, confirm first</span></figcaption>
+      </figure>
+      <figure>
+        <img src="images/bohinj_church.jpg" alt="Church of St. John the Baptist on the shore of Lake Bohinj in winter">
+        <figcaption><span class="time">2:45pm</span><b>Church of St. John the Baptist</b><span class="desc">700-year-old church at Ribčev Laz &mdash; free to view, one of Slovenia's most-photographed spots</span></figcaption>
+      </figure>
+      <figure>
+        <img src="images/lake_bohinj_winter.jpg" alt="Lake Bohinj shoreline in winter, viewed from Ribčev Laz">
+        <figcaption><span class="time">3:00pm</span><b>Lake Bohinj shoreline</b><span class="desc">End-of-day lakeshore stroll from Ribčev Laz, near the church &mdash; free</span></figcaption>
+      </figure>
+      <figure>
+        <img src="images/bohinj_aerial.jpg" alt="Aerial view of a snow-covered alpine spring and forest">
+        <figcaption><span class="time">&mdash;</span><b>Julian Alps near Bohinj</b><span class="desc">Winter snow down to the valley floor &mdash; context shot, not a scheduled stop</span></figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <div>
+    <h2>What most people pair it with</h2>
+    <p class="combo">
+      Vogel sits directly above <b>Ukanc</b>, the village at the far end of Lake Bohinj &mdash; so almost nobody treats Vogel as a standalone stop, and the lake is visited <b>after coming down</b> from the cable car, not on top of it. The standard local day is: cable car up for the view (and lunch at Merjasec), cable car down, then a &approx;10 min drive/walk to the Savica Waterfall car park ("Slap Savica parking" on maps, parking &euro;4&ndash;5 for 3h, separate from entry) &mdash; a &approx;20&ndash;30 min walk each way, entry &euro;3&ndash;4/adult (&euro;1.50&ndash;2 child) paid at the booth near the trailhead, cash or card, 78m falls, the source feeding Lake Bohinj. The trail/gate can be snowy or icy in winter and the hut at the base (Koča pri Savici) is closed off-season &mdash; <b>check current conditions before the day</b> via <a href="https://www.bohinj.si/en/savica-waterfall/" target="_blank" rel="noopener">bohinj.si/savica-waterfall</a> or <a href="https://www.tnp.si/en/" target="_blank" rel="noopener">tnp.si</a> (Triglav National Park), or call Tourism Bohinj +386 4 574 60 10. Many then finish with a stop at the <b>Church of St. John the Baptist</b> on the lake's edge in Ribčev Laz, a small 700-year-old church that's one of the most-photographed spots in Slovenia, or just a stroll along the lakeshore itself. Vogel's own ticket office even sells a bundled pass covering the cable car, a lake boat ride, Savica entry, and the church &mdash; that bundle is the closest thing to "the official combo," and can work out <b>cheaper than buying each piece separately</b> once lunch is included.
+    </p>
+    <p style="font-size:14.5px; line-height:1.6; margin:10px 0 0;">
+      <b>Combo packages (buy at the ticket office, prices vary by source &mdash; confirm before buying):</b>
+    </p>
+    <ul style="font-size:14px; line-height:1.6; margin:6px 0 0; padding-left:20px;">
+      <li><b>Standard</b> &mdash; boat ride + return cable car + church &mdash; &approx;&euro;39&ndash;41/adult, &euro;20&ndash;22/child</li>
+      <li><b>Mega</b> &mdash; adds Savica entry + lunch on Vogel &mdash; &approx;&euro;46/adult</li>
+      <li><b>Mini+ &mdash; matches this plan</b> &mdash; return cable car + Savica + Mostnica gorge + church, no boat, no lunch &mdash; &approx;&euro;20.50/adult, &euro;10/child. For 4 adults: &euro;82 (fixed, 4&times;&euro;20.50) + Savica parking &euro;5/3h (not covered) = <b>&euro;87 total</b>.</li>
+    </ul>
+    <p style="font-size:14px; line-height:1.6; margin:8px 0 0;">
+      <b>Where to buy:</b> Vogel Cable Car ticket office at Ukanc (phone 04 572 97 21, bookings 051 644 316 / booking@vogel.si), or the Bohinj tourist info centres (TIC) in Ribčev Laz / Stara Fužina. Official price lists: <a href="https://vogel.si/en/?p=6609" target="_blank" rel="noopener">vogel.si price list</a> and <a href="https://www.bohinj.si/en/paketi/bohinj-package/" target="_blank" rel="noopener">bohinj.si/bohinj-package</a>. Note: winter package availability/contents can differ from these summer-listed ones &mdash; confirm the winter 2026/27 package at the ticket office.
+    </p>
+  </div>
+
+  <div class="note">
+    GPS pins are approximate Vogel/Bohinj coordinates &mdash; confirm exact pins against the linked map before the day. Both drive-time options cost about the same; the deciding factor is weather and which day has the most schedule slack. Confirm exact winter operating days and whether Savica's trail is open before locking a date: <a href="https://www.stara.vogel.si/winter/prices-and-info/timetable-and-opening-times" target="_blank" rel="noopener">stara.vogel.si</a>.
+  </div>
+
+  <div class="foot">Slovenia / Austria Trip &middot; itinerary_v2 reference card &middot; winter photos via Wikimedia Commons, Savica (summer) via Pixabay; church/lake photos (summer) via Wikimedia Commons</div>
+</div>
+</body>
+</html>

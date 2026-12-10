@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>St. Wolfgang Birthday Dinner Plan</title>
+<style>
+  :root{
+    --bg:#f3f1ea; --fg:#2b2822; --muted:#6b665c; --accent:#1f5c4e; --accent-soft:#e3ece7; --line:#dcd7c9;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#1b1d1b; --fg:#ece8df; --muted:#9a958a; --accent:#7fcfb6; --accent-soft:#23312c; --line:#3a3c38; }
+  }
+  *{box-sizing:border-box}
+  body{margin:0; background:var(--bg); color:var(--fg); font-family:'Segoe UI',system-ui,sans-serif; padding:32px 16px;}
+  .wrap{max-width:960px; margin:0 auto; display:flex; flex-direction:column; gap:28px;}
+  .eyebrow{font-family:'Consolas',monospace; font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:var(--muted);}
+  h1{font-size:clamp(28px,5vw,38px); margin:4px 0 6px; font-weight:700;}
+  h2{font-size:21px; margin:0 0 10px; font-weight:700;}
+  h3{font-size:16px; margin:0 0 8px; font-weight:700;}
+  .sub{color:var(--muted); font-size:15px; max-width:76ch; margin:0;}
+  .status{display:inline-flex; align-items:center; gap:8px; font-family:'Consolas',monospace; font-size:12px; letter-spacing:.04em; background:var(--accent-soft); color:var(--accent); padding:6px 12px; border-radius:999px; width:fit-content;}
+  .status::before{content:"\25CF"; font-size:10px;}
+  .facts{display:grid; grid-template-columns:repeat(2,1fr); gap:1px; background:var(--line); border:1px solid var(--line); border-radius:10px; overflow:hidden;}
+  .fact{background:var(--bg); padding:14px 16px; min-width:0;}
+  .fact .k{font-family:'Consolas',monospace; font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); margin-bottom:4px;}
+  .fact .v{font-size:15px; line-height:1.4;}
+  @media (max-width:480px){ .facts{grid-template-columns:1fr;} }
+  table.cmp{width:100%; border-collapse:collapse; font-size:14px;}
+  table.cmp th{text-align:left; font-family:'Consolas',monospace; font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); padding:0 10px 8px 0; border-bottom:1px solid var(--line);}
+  table.cmp td{padding:10px 10px 10px 0; border-bottom:1px solid var(--line); vertical-align:top; line-height:1.5;}
+  table.cmp tr:last-child td{border-bottom:none;}
+  table.cmp td:first-child, table.cmp th:first-child{width:160px; color:var(--muted); font-size:12.5px;}
+  table.menu{width:100%; border-collapse:collapse; font-size:13.5px;}
+  table.menu th{text-align:left; font-family:'Consolas',monospace; font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); padding:0 8px 6px 0; border-bottom:1px solid var(--line);}
+  table.menu td{padding:7px 8px 7px 0; border-bottom:1px solid var(--line); vertical-align:top; line-height:1.4;}
+  table.menu tr:last-child td{border-bottom:none;}
+  table.menu td:last-child{text-align:right; white-space:nowrap; font-variant-numeric:tabular-nums;}
+  .cols{display:grid; grid-template-columns:1fr 1fr; gap:24px;}
+  @media (max-width:720px){ .cols{grid-template-columns:1fr;} }
+  .card{border:1px solid var(--line); border-radius:12px; padding:16px; background:var(--accent-soft);}
+  .pick{font-family:'Consolas',monospace; font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--accent); background:var(--bg); display:inline-block; padding:3px 10px; border-radius:999px; margin-bottom:8px;}
+  .note{border-left:3px solid var(--accent); padding:4px 0 4px 16px; font-size:14px; color:var(--muted); line-height:1.6;}
+  .foot{font-family:'Consolas',monospace; font-size:11.5px; color:var(--muted); border-top:1px solid var(--line); padding-top:14px;}
+  a{color:var(--accent); text-decoration-color:var(--line);}
+  .gallery{display:flex; flex-direction:column; gap:14px;}
+  figure{margin:0; display:flex; gap:16px; border:1px solid var(--line); border-radius:12px; overflow:hidden; background:var(--bg); min-width:0;}
+  figure img{width:220px; height:160px; object-fit:cover; display:block; flex:0 0 auto;}
+  figcaption{padding:14px 16px 14px 0; font-size:13.5px; color:var(--fg); line-height:1.5; display:flex; flex-direction:column; justify-content:center; gap:4px;}
+  figcaption .time{font-family:'Consolas',monospace; font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted);}
+  figcaption .desc{color:var(--muted); font-size:13px;}
+  @media (max-width:560px){ figure{flex-direction:column;} figure img{width:100%; height:180px;} figcaption{padding:12px 14px;} }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div>
+    <div class="eyebrow">Day 13 &middot; Tue 29 Dec &mdash; Birthday dinner, St. Wolfgang</div>
+    <h1>Birthday Dinner Plan &mdash; St. Wolfgang</h1>
+    <p class="sub">Two shortlisted restaurants, both in St. Wolfgang, both open on Tue 29 Dec. No view filter applied (daylight's gone by dinner anyway) &mdash; picked for ambience, reviews and not breaking the bank.</p>
+  </div>
+
+  <div class="status">Not yet booked &mdash; call ahead for 29 Dec, birthday dinners get busy over the holiday week</div>
+
+  <div class="facts">
+    <div class="fact"><div class="k">Option 1</div><div class="v">Seerestaurant im Weissen R&ouml;ssl &mdash; historic lakeside hotel restaurant</div></div>
+    <div class="fact"><div class="k">Option 2</div><div class="v">PAUL der Wirt &mdash; modern lakeside Wirtshaus, Falstaff 1-fork / 82pt</div></div>
+    <div class="fact"><div class="k">29 Dec hours</div><div class="v">R&ouml;ssl: Tue&ndash;Sat 11:00&ndash;22:00 &middot; Paul: open daily 26 Dec&ndash;4 Jan 2027</div></div>
+    <div class="fact"><div class="k">Price tier</div><div class="v">R&ouml;ssl: mains &euro;22&ndash;36 (upper-mid) &middot; Paul: mains &euro;22&ndash;31 (mid)</div></div>
+  </div>
+
+  <div>
+    <h2>Side-by-side</h2>
+    <table class="cmp">
+      <tr><th></th><th>Seerestaurant im Weissen R&ouml;ssl</th><th>PAUL der Wirt</th></tr>
+      <tr><td>Setting</td><td>Inside the Romantik Hotel Im Weissen R&ouml;ssl &mdash; floor-to-ceiling lake windows, feels like being on a ship on the Wolfgangsee. Three rooms: Seest&uuml;berl, Benatzkyst&uuml;berl, R&ouml;ssl-Terrasse. The hotel is the real-life namesake of the famous Austrian operetta "Im wei&szlig;en R&ouml;&szlig;l".</td><td>Lakeside terrace with a view over St. Wolfgang's rooftops to the pilgrimage church tower. Winter Lounge with live music; Wed Advent nights have Stubenmusi (folk music). Family-run (Hotel Peter), more casual-warm Wirtshaus feel.</td></tr>
+      <tr><td>Signature dish</td><td><b>Ger&auml;uchertes "R&ouml;sslingfilet"</b> &mdash; smoked char fillet from the hotel's own fishery, dill-mustard sauce &amp; cucumber &mdash; &euro;20 starter</td><td><b>Beef Tatar "Peter &amp; Paul Style"</b> &mdash; organic beef, tomato, cured egg yolk, house bread &mdash; &euro;24/32</td></tr>
+      <tr><td>Recommended main</td><td>Saiblingsfilet (char, honey carrot, saffron) &euro;28, or the classic Wiener Schnitzel vom Kalb &euro;30</td><td>Wolfgangsee Saibling (char, grains, Brussels sprouts, rainbow beets) &euro;28, or Wolfgangsee Forelle (whole trout) &euro;29</td></tr>
+      <tr><td>Birthday dessert pick</td><td><b>Salzburger Nockerl</b> for 2 with cranberries &mdash; &euro;22 &mdash; the classic celebratory souffl&eacute;, 20 min prep, theatrical tableside presentation</td><td>Lebkuchen Topfenknödel (gingerbread curd dumplings, baked apple) &euro;13 &mdash; festive, seasonal; or Topfenschmarrn &euro;15</td></tr>
+      <tr><td>Wiener Schnitzel</td><td>&euro;30 (veal only)</td><td>&euro;29 veal / &euro;23 pork &mdash; both gluten-free option available</td></tr>
+      <tr><td>Starters range</td><td>&euro;7 &ndash; &euro;22</td><td>&euro;17 &ndash; &euro;32 (tatar driving the top end)</td></tr>
+      <tr><td>Mains range</td><td>&euro;22 &ndash; &euro;36 (steak tops it out)</td><td>&euro;22 &ndash; &euro;31</td></tr>
+      <tr><td>Desserts range</td><td>&euro;4.50 &ndash; &euro;22 (Nockerl is for 2)</td><td>&euro;10 &ndash; &euro;17</td></tr>
+      <tr><td>Extra charges</td><td>Cover charge &euro;3pp from 18:00 (bread/butter/spread)</td><td>None noted</td></tr>
+      <tr><td>Reservation</td><td>+43 6138 2306 66 &middot; restaurant@weissesroessl.at &mdash; terrace tables bookable only midday or from 18:00</td><td>+43 6138 2304 120 &middot; paulderwirt@hotelpeter.at &middot; <a href="https://paulderwirt.at/reservierung/" target="_blank" rel="noopener">online booking</a></td></tr>
+      <tr><td>GPS</td><td><a href="https://maps.app.goo.gl/PjNb3Z2nnoio6p6dA" target="_blank" rel="noopener">🔗 Map</a></td><td><a href="https://maps.app.goo.gl/MubbuZaUxiQTcJi28" target="_blank" rel="noopener">🔗 Map</a></td></tr>
+      <tr><td>Site / Menu</td><td><a href="https://www.weissesroessl.at" target="_blank" rel="noopener">weissesroessl.at</a> &middot; <a href="https://www.weissesroessl.at/files/pdf/weissesroessl/speisekarten/polls-kaiserterrasse_1/seerestaurant/sr-karte-ab-04-05.pdf" target="_blank" rel="noopener">menu PDF</a></td><td><a href="http://www.paulderwirt.at/" target="_blank" rel="noopener">paulderwirt.at</a> &middot; <a href="https://paulderwirt.at/download/4630/?tmstv=1744638712" target="_blank" rel="noopener">menu PDF</a></td></tr>
+    </table>
+  </div>
+
+  <div class="cols">
+    <div class="card">
+      <div class="pick">For the occasion</div>
+      <p style="margin:0; font-size:14px; line-height:1.6;">If it's about making 29 Dec feel special, <b>Seerestaurant im Weissen R&ouml;ssl</b> is the pick &mdash; it's the actual hotel the "Im wei&szlig;en R&ouml;ssl" operetta is named after, a genuine St. Wolfgang institution, and the Salzburger Nockerl for 2 is a proper birthday-table moment. Pricier, and the terrace needs booking separately from the dining rooms.</p>
+    </div>
+    <div class="card">
+      <div class="pick">For value + atmosphere</div>
+      <p style="margin:0; font-size:14px; line-height:1.6;"><b>PAUL der Wirt</b> is the better value call &mdash; Falstaff-rated, confirmed open every day from 26 Dec to 4 Jan, live music in the Winter Lounge, and a slightly lower bill overall. Less "occasion," more good food done well in a warm room.</p>
+    </div>
+  </div>
+
+  <div>
+    <h2>Menu &mdash; Seerestaurant im Weissen R&ouml;ssl <span style="font-weight:400; color:var(--muted); font-size:13px;">(current card, dated 04.05.2026)</span></h2>
+    <table class="menu">
+      <tr><th>Starters</th><th></th></tr>
+      <tr><td>Hausgemachte Kalbss&uuml;lze &mdash; homemade veal brawn, horseradish, chive, pumpkin seed oil</td><td>&euro;18</td></tr>
+      <tr><td><b>Ger&auml;uchertes "R&ouml;sslingfilet"</b> &mdash; smoked char from their own fishery, dill-mustard, cucumber</td><td>&euro;20</td></tr>
+      <tr><td>Bunte Blattsalate &mdash; mixed leaf salad, cro&ucirc;tons, house dressing</td><td>&euro;7</td></tr>
+      <tr><td>Gartensalat mit Aberseer-Schafsk&auml;se &mdash; garden salad, sheep's cheese</td><td>&euro;22</td></tr>
+      <tr><th>Soups</th><th></th></tr>
+      <tr><td>Kr&auml;ftige Rindsuppe &mdash; clear beef broth, liver dumpling or pancake strips</td><td>&euro;7.50</td></tr>
+      <tr><td>Krenschaumsuppe &mdash; horseradish cream soup, smoked meat, chive</td><td>&euro;8.50</td></tr>
+      <tr><td>B&auml;rlauchschaumsuppe &mdash; wild garlic cream soup, croutons</td><td>&euro;8.50</td></tr>
+      <tr><th>Fish &amp; Steaks</th><th></th></tr>
+      <tr><td>Forelle "M&uuml;llerin" im Ganzen &mdash; whole trout, meuni&egrave;re style, parsley potatoes</td><td>&euro;27</td></tr>
+      <tr><td>Saiblingsfilet &mdash; char fillet, honey carrot, saffron, potatoes</td><td>&euro;28</td></tr>
+      <tr><td>Filetsteak vom Almochsen 150g &mdash; alpine ox fillet, balsamic, shallots, parmesan</td><td>&euro;36</td></tr>
+      <tr><td>Filetspitzen Stroganoff &mdash; leek spaetzle, carrots</td><td>&euro;32</td></tr>
+      <tr><th>Regional mains</th><th></th></tr>
+      <tr><td>Wiener Schnitzel vom Kalb &mdash; parsley potatoes, cranberries</td><td>&euro;30</td></tr>
+      <tr><td>Tafelspitz &mdash; boiled beef, horseradish-roll sauce, apple horseradish</td><td>&euro;29</td></tr>
+      <tr><td>&Ouml;sterreichischer Kalbsbraten &mdash; veal roast, dumplings, root vegetables</td><td>&euro;27</td></tr>
+      <tr><td>Eierschwammerlravioli &mdash; chanterelle ravioli, tomato sauce, rocket, pecorino</td><td>&euro;22</td></tr>
+      <tr><td>Rehragout &mdash; venison ragout, port wine pear, dumpling</td><td>&euro;29</td></tr>
+      <tr><th>Desserts</th><th></th></tr>
+      <tr><td>Kaiserschmarr'n &mdash; stewed plums</td><td>&euro;13</td></tr>
+      <tr><td>Apfelstrudel</td><td>&euro;5.50</td></tr>
+      <tr><td><b>Salzburger Nockerl</b> with cranberries &mdash; for 2 persons, 20 min prep</td><td>&euro;22</td></tr>
+      <tr><td>Creme "Weisses R&ouml;ssl" &mdash; lemon ice cream, blueberry, chocolate cookie</td><td>&euro;8</td></tr>
+      <tr><td>&Ouml;sterreichischer K&auml;seteller &mdash; Austrian cheese plate</td><td>&euro;14</td></tr>
+    </table>
+  </div>
+
+  <div class="gallery">
+    <figure>
+      <img src="images/stwolfgang_dinner/rossl_terrace.jpg" alt="Rössl-Terrasse of Seerestaurant im Weissen Rössl on the Wolfgangsee">
+      <figcaption><b>R&ouml;ssl-Terrasse</b><span class="desc">Lakeside terrace setting, table laid for dinner on the Wolfgangsee</span></figcaption>
+    </figure>
+    <figure>
+      <img src="images/stwolfgang_dinner/rossl_interior.jpg" alt="Interior dining room of Seerestaurant im Weissen Rössl with lake-facing windows">
+      <figcaption><b>Seerestaurant interior</b><span class="desc">Floor-to-ceiling lake-facing windows &mdash; "like being on a ship on the lake"</span></figcaption>
+    </figure>
+    <figure>
+      <img src="images/stwolfgang_dinner/rossl_dish.jpg" alt="A plated dish from Seerestaurant im Weissen Rössl's kitchen">
+      <figcaption><b>Kulinarik</b><span class="desc">A plated dish from the kitchen &mdash; regional ingredients, own fishery fish</span></figcaption>
+    </figure>
+    <figure>
+      <img src="images/food/wiener_schnitzel.jpg" alt="Wiener Schnitzel, illustrative">
+      <figcaption><span class="desc">Wiener Schnitzel vom Kalb &mdash; &euro;30 (illustrative photo, not the actual plate)</span></figcaption>
+    </figure>
+  </div>
+
+  <div>
+    <h2>Menu &mdash; PAUL der Wirt <span style="font-weight:400; color:var(--muted); font-size:13px;">(current card)</span></h2>
+    <table class="menu">
+      <tr><th>Starters (das vorspiel)</th><th></th></tr>
+      <tr><td><b>Beef Tatar "Peter &amp; Paul Style"</b> &mdash; organic beef, tomato, cured egg yolk, house bread</td><td>&euro;24 / 32</td></tr>
+      <tr><td>Brat'l Carpaccio &mdash; organic straw-pig, rocket, mustard, radish</td><td>&euro;18</td></tr>
+      <tr><td>Wirtshaus Tapas &mdash; house sausages, mountain cheese, pickled veg</td><td>&euro;17</td></tr>
+      <tr><td>Bio-Kalbsleber &mdash; roasted calf's liver, potato foam, forest mushrooms</td><td>&euro;21 / 26</td></tr>
+      <tr><td>Mocca Lachs'l &mdash; smoked salmon, swede, kumquat</td><td>&euro;18</td></tr>
+      <tr><td>Aberseer Schafk&auml;se &mdash; sheep's cheese, clementine, cracker, almond</td><td>&euro;17</td></tr>
+      <tr><th>Soups &amp; winter salad</th><th></th></tr>
+      <tr><td>Consomm&eacute; vom Bio-Tafelspitz &mdash; with frittaten, kaspressknödel or bacon dumpling</td><td>&euro;7</td></tr>
+      <tr><td>Petersilienwurzel Cremesuppe &mdash; parsley-root cream soup, pesto, brot chips</td><td>&euro;8</td></tr>
+      <tr><td>Wintersalat (radicchio, salsify, cranberry) &mdash; plain / with Aberseer sheep's cheese</td><td>&euro;10&ndash;14 / 14&ndash;18</td></tr>
+      <tr><th>Mains (der hauptakt)</th><th></th></tr>
+      <tr><td>Wiener Schnitzel &mdash; organic veal</td><td>&euro;29</td></tr>
+      <tr><td>Wiener Schnitzel &mdash; organic straw-pig (pork)</td><td>&euro;23</td></tr>
+      <tr><td>Backhendl &mdash; organic corn-fed chicken breast, pumpkin-seed crust</td><td>&euro;24</td></tr>
+      <tr><td>Bio-Kalbsrahmgulasch &mdash; veal cream goulash, butter noodles</td><td>&euro;25</td></tr>
+      <tr><td>Bio-Stier (cut of the day) &mdash; boiled, roast potatoes, creamed spinach</td><td>&euro;31</td></tr>
+      <tr><td>Gef&uuml;llte Bio-Kalbsbrust &mdash; stuffed veal breast, bread filling</td><td>&euro;26</td></tr>
+      <tr><td>Zwiebelrostbraten &mdash; braised beef, onions, polenta, shallots</td><td>&euro;28</td></tr>
+      <tr><td>Wolfgangsee Forelle &mdash; whole trout, potatoes, lemon butter</td><td>&euro;29</td></tr>
+      <tr><td>Wolfgangsee Saibling &mdash; char fillet, grains, Brussels sprouts, rainbow beets</td><td>&euro;28</td></tr>
+      <tr><td>Vegane gef&uuml;llte Paprika / Rote R&uuml;ben Kn&ouml;del (veg/vegan)</td><td>&euro;22</td></tr>
+      <tr><th>Desserts (die s&uuml;nde)</th><th></th></tr>
+      <tr><td>Lebkuchen Topfenkn&ouml;del &mdash; gingerbread curd dumplings, baked apple</td><td>&euro;13</td></tr>
+      <tr><td>Topfenschmarrn &mdash; raisins, stewed plums</td><td>&euro;15</td></tr>
+      <tr><td>Somlauer Nockerl Parfait &mdash; bourbon vanilla, cocoa, sponge</td><td>&euro;12</td></tr>
+      <tr><td>K&auml;se Variation &mdash; regional organic cheese, nuts, fig mustard</td><td>&euro;17</td></tr>
+    </table>
+  </div>
+
+  <div class="gallery">
+    <figure>
+      <img src="images/stwolfgang_dinner/paul_terrace.webp" alt="Family toasting on the Paul der Wirt lakeside terrace with the pilgrimage church tower behind">
+      <figcaption><b>Lakeside terrace</b><span class="desc">Evening on the terrace, pilgrimage church tower in the background</span></figcaption>
+    </figure>
+    <figure>
+      <img src="images/stwolfgang_dinner/paul_main.webp" alt="Paul der Wirt restaurant on the Wolfgangsee">
+      <figcaption><b>Paul der Wirt am Wolfgangsee</b><span class="desc">The restaurant's lakeside setting</span></figcaption>
+    </figure>
+    <figure>
+      <img src="images/stwolfgang_dinner/paul_salad.avif" alt="Spring salad with tinned fish, a seasonal Paul der Wirt dish">
+      <figcaption><b>Seasonal plate example</b><span class="desc">One of the kitchen's seasonal small plates</span></figcaption>
+    </figure>
+    <figure>
+      <img src="images/food/tafelspitz.jpg" alt="Tafelspitz / boiled beef consommé, illustrative">
+      <figcaption><span class="desc">Consomm&eacute; vom Bio-Tafelspitz &mdash; &euro;7 (illustrative photo, not the actual plate)</span></figcaption>
+    </figure>
+  </div>
+
+  <div class="note">
+    Neither menu PDF is dated for Dec 2026 exactly (R&ouml;ssl's live card is dated 04.05.2026, Paul's is undated) &mdash; prices and seasonal dishes may shift slightly by then. Both restaurants sit inside hotels (Weisses R&ouml;ssl / Hotel Peter), so call ahead for a birthday reservation over the holiday week rather than walking in.
+  </div>
+
+  <div class="foot">Slovenia / Austria Trip &middot; DASHBOARD_v3 reference card &middot; Day 13 (29 Dec) St. Wolfgang birthday dinner &middot; photos via weissesroessl.at and paulderwirt.at (restaurants' own site imagery, credited to original owners) &middot; illustrative dish photos from the trip's local food gallery</div>
+</div>
+</body>
+</html>

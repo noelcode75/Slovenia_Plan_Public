@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lake Bled & Bled Castle Day Trip Plan</title>
+<style>
+  :root{
+    --bg:#f3f1ea; --fg:#2b2822; --muted:#6b665c; --accent:#1f5c4e; --accent-soft:#e3ece7; --line:#dcd7c9;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#1b1d1b; --fg:#ece8df; --muted:#9a958a; --accent:#7fcfb6; --accent-soft:#23312c; --line:#3a3c38; }
+  }
+  *{box-sizing:border-box}
+  body{margin:0; background:var(--bg); color:var(--fg); font-family:'Segoe UI',system-ui,sans-serif; padding:32px 16px;}
+  .wrap{max-width:860px; margin:0 auto; display:flex; flex-direction:column; gap:28px;}
+  .eyebrow{font-family:'Consolas',monospace; font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:var(--muted);}
+  h1{font-size:clamp(28px,5vw,38px); margin:4px 0 6px; font-weight:700;}
+  h2{font-size:21px; margin:0 0 10px; font-weight:700;}
+  .sub{color:var(--muted); font-size:15px; max-width:70ch; margin:0;}
+  .status{display:inline-flex; align-items:center; gap:8px; font-family:'Consolas',monospace; font-size:12px; letter-spacing:.04em; background:var(--accent-soft); color:var(--accent); padding:6px 12px; border-radius:999px; width:fit-content;}
+  .status::before{content:"\25CF"; font-size:10px;}
+  .facts{display:grid; grid-template-columns:repeat(2,1fr); gap:1px; background:var(--line); border:1px solid var(--line); border-radius:10px; overflow:hidden;}
+  .fact{background:var(--bg); padding:14px 16px; min-width:0;}
+  .fact .k{font-family:'Consolas',monospace; font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); margin-bottom:4px;}
+  .fact .v{font-size:15px; line-height:1.4;}
+  @media (max-width:480px){ .facts{grid-template-columns:1fr;} }
+  table.stops{width:100%; border-collapse:collapse; font-size:14px;}
+  table.stops th{text-align:left; font-family:'Consolas',monospace; font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); padding:0 8px 8px 0; border-bottom:1px solid var(--line);}
+  table.stops td{padding:10px 8px 10px 0; border-bottom:1px solid var(--line); vertical-align:top; line-height:1.5;}
+  table.stops tr:last-child td{border-bottom:none;}
+  .note{border-left:3px solid var(--accent); padding:4px 0 4px 16px; font-size:14px; color:var(--muted); line-height:1.6;}
+  .foot{font-family:'Consolas',monospace; font-size:11.5px; color:var(--muted); border-top:1px solid var(--line); padding-top:14px;}
+  a{color:var(--accent); text-decoration-color:var(--line);}
+  .gallery{display:flex; flex-direction:column; gap:14px;}
+  figure{margin:0; display:flex; gap:16px; border:1px solid var(--line); border-radius:12px; overflow:hidden; background:var(--accent-soft); min-width:0;}
+  figure img{width:220px; height:160px; object-fit:cover; display:block; flex:0 0 auto;}
+  figcaption{padding:14px 16px 14px 0; font-size:13.5px; color:var(--fg); line-height:1.5; display:flex; flex-direction:column; justify-content:center; gap:4px;}
+  figcaption .time{font-family:'Consolas',monospace; font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted);}
+  figcaption .desc{color:var(--muted); font-size:13px;}
+  @media (max-width:560px){ figure{flex-direction:column;} figure img{width:100%; height:180px;} figcaption{padding:12px 14px;} }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div>
+    <div class="eyebrow">Day 2 &middot; Ljubljana base</div>
+    <h1>Lake Bled &amp; Bled Castle Day Trip</h1>
+    <p class="sub">Fri 18 Dec &mdash; straight from Ljubljana Airport after rental car pickup: drive to Bled Castle, visit the castle, lunch on-site, then walk down to the lake for photos and free time before heading back to the Ljubljana Airbnb.</p>
+  </div>
+
+  <div class="note"><b>Reference site:</b> <a href="https://www.blejski-grad.si/en" target="_blank" rel="noopener">blejski-grad.si</a> (Bled Castle)</div>
+
+  <div class="status">Planned &mdash; Bled Castle ticket not yet booked</div>
+
+  <div class="facts">
+    <div class="fact"><div class="k">Drive</div><div class="v">Ljubljana Airport &rarr; Bled Castle parking &approx;30min; Bled &rarr; Ljubljana Airbnb &approx;35min</div></div>
+    <div class="fact"><div class="k">Parking</div><div class="v">Park directly at Bled Castle &mdash; cheaper option at &euro;2.50/hr</div></div>
+    <div class="fact"><div class="k">Walking</div><div class="v">Castle grounds + short walk down to the lake shore; town across the lake is &approx;1km further (limited, similarly priced food)</div></div>
+    <div class="fact"><div class="k">Total ticketed cost</div><div class="v">&euro;76 (Bled Castle, 4 pax) &mdash; lake &amp; shore are free</div></div>
+  </div>
+
+  <div>
+    <h2>Schedule</h2>
+    <table class="stops">
+      <tr>
+        <th>Time</th><th>Stop</th>
+      </tr>
+      <tr><td>10:00am</td><td>Rental car pickup, Ljubljana Airport</td></tr>
+      <tr><td>10:30am</td><td>Drive to Bled Castle</td></tr>
+      <tr><td>11:00am</td><td>Park at Bled Castle car park (&euro;2.50/hr)</td></tr>
+      <tr><td>11:15am</td><td>Bled Castle &mdash; Museum, Chapel, Printing exhibit, Wine cellar, viewpoints</td></tr>
+      <tr><td>1:00pm</td><td>Lunch at the castle</td></tr>
+      <tr><td>2:00pm</td><td>Walk down to the Lake Bled shore, photos</td></tr>
+      <tr><td>3:00pm</td><td>Free time by the lake</td></tr>
+      <tr><td>4:00pm</td><td>Back to car park &mdash; sunset is &approx;5pm, leave by 4pm</td></tr>
+      <tr><td>4:35pm</td><td>Arrive back at Ljubljana Airbnb</td></tr>
+    </table>
+  </div>
+
+  <div>
+    <h2>Stops &mdash; tickets &amp; GPS</h2>
+    <table class="stops">
+      <tr>
+        <th>Stop</th><th>Time</th><th>Ticket</th><th>GPS / Map</th>
+      </tr>
+      <tr>
+        <td><b>Bled Castle</b> (Blejski grad) <a href="https://www.blejski-grad.si/en" target="_blank" rel="noopener">🔗</a><br><span style="color:var(--muted)">Museum, Chapel of St. George, Printing exhibit, Wine cellar, upper &amp; lower viewpoint decks</span></td>
+        <td>11:15am</td>
+        <td>&euro;76 total (4 pax) &mdash; not yet booked</td>
+        <td><a href="https://www.google.com/maps?q=46.3684,14.1046" target="_blank" rel="noopener">46.3684, 14.1046</a></td>
+      </tr>
+      <tr>
+        <td><b>Bled Castle parking</b></td>
+        <td>11:00am</td>
+        <td>&euro;2.50/hr</td>
+        <td><a href="https://maps.app.goo.gl/BA79eYfqnpNhbcWH7" target="_blank" rel="noopener">Map</a></td>
+      </tr>
+      <tr>
+        <td><b>Lunch</b> &mdash; "Grajska Preža Restaurant and Pizzeria" or "Gostilnica In Pizzeria Lovski Dom, Bled"</td>
+        <td>1:00pm</td>
+        <td>Priced individually</td>
+        <td><a href="https://maps.app.goo.gl/Lvy4pDgSJw3yNJF58" target="_blank" rel="noopener">Map</a></td>
+      </tr>
+      <tr>
+        <td><b>Bled shore photo viewpoint</b> (Blejsko jezero)</td>
+        <td>2:00pm</td>
+        <td>Free</td>
+        <td><a href="https://maps.app.goo.gl/E2jitFLky8mRv5iw7" target="_blank" rel="noopener">Map</a></td>
+      </tr>
+      <tr>
+        <td><b>Bled town</b> (opposite shore, &approx;1km walk) &mdash; limited food options, similar prices to the castle</td>
+        <td>&mdash;</td>
+        <td>Free to walk; food priced individually</td>
+        <td><a href="https://www.google.com/maps?q=46.3625,14.1139" target="_blank" rel="noopener">46.3625, 14.1139</a></td>
+      </tr>
+    </table>
+  </div>
+
+  <div>
+    <h2>What each stop looks like</h2>
+    <div class="gallery">
+      <figure>
+        <img src="images/bled_castle.jpg" alt="Bled Castle on its cliff above the lake">
+        <figcaption><span class="time">11:15am</span><b>Bled Castle</b><span class="desc">Cliffside fortress overlooking the lake &mdash; &euro;76 total (4 pax), not yet booked</span></figcaption>
+      </figure>
+      <figure>
+        <img src="images/bled_castle_museum.jpg" alt="Museum exhibit inside Bled Castle, an antique bathtub from the old health institute">
+        <figcaption><span class="time">11:15am</span><b>Castle Museum</b><span class="desc">One of the exhibits inside &mdash; included in the castle ticket</span></figcaption>
+      </figure>
+      <figure>
+        <img src="images/bled_castle_printing_press.jpg" alt="Antique printing press on display at Bled Castle's printing museum">
+        <figcaption><span class="time">11:15am</span><b>Printing Exhibit</b><span class="desc">Antique printing press, Tiskarski muzej &mdash; included in the castle ticket</span></figcaption>
+      </figure>
+      <figure>
+        <img src="images/bled_castle_chapel.jpg" alt="Painted ceiling frescoes inside the Chapel of St. George at Bled Castle">
+        <figcaption><span class="time">11:15am</span><b>Chapel of St. George</b><span class="desc">Baroque ceiling frescoes &mdash; included in the castle ticket</span></figcaption>
+      </figure>
+      <figure>
+        <img src="images/bled_lake_view.jpg" alt="Lake Bled seen from the castle, with Bled Island in the distance">
+        <figcaption><span class="time">11:15am</span><b>View from the Castle</b><span class="desc">Lake Bled and the island as seen from the castle grounds</span></figcaption>
+      </figure>
+      <figure>
+        <img src="images/bled_grajska_preza_interior.jpg" alt="Dining room interior of Gostilna in Pizzeria Grajska Preža">
+        <figcaption><span class="time">1:00pm</span><b>Lunch: Grajska Preža</b><span class="desc">Dining room at "Grajska Preža Restaurant and Pizzeria" &mdash; alternative: "Gostilnica In Pizzeria Lovski Dom, Bled"</span></figcaption>
+      </figure>
+      <figure>
+        <img src="images/bled_island_winter.jpg" alt="Bled Island and its pilgrimage church under snow">
+        <figcaption><span class="time">2:00pm</span><b>Bled Shore Photo Viewpoint</b><span class="desc">Blejsko jezero &mdash; island and pilgrimage church from the shore, free</span></figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <div class="note">
+    Castle ticket not yet booked &mdash; buy on arrival or online in advance. GPS pins are approximate; confirm exact pins against the linked map before the day. Leave the lake by 4pm since sunset is &approx;5pm in December.
+  </div>
+
+  <div class="foot">Slovenia / Austria Trip &middot; DASHBOARD_v3 reference card &middot; Day 2 (18 Dec) consolidated stop list &middot; photos via Wikimedia Commons (CC BY-SA, individual photographers credited on each file's Commons page)</div>
+</div>
+</body>
+</html>
