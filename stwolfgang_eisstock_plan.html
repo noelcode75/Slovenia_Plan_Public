@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eisstockschießen + Dinner at Dorf-Alm, St. Wolfgang</title>
+<style>
+  :root{
+    --bg:#f3f1ea; --fg:#2b2822; --muted:#6b665c; --accent:#1f5c4e; --accent-soft:#e3ece7; --line:#dcd7c9;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#1b1d1b; --fg:#ece8df; --muted:#9a958a; --accent:#7fcfb6; --accent-soft:#23312c; --line:#3a3c38; }
+  }
+  *{box-sizing:border-box}
+  body{margin:0; background:var(--bg); color:var(--fg); font-family:'Segoe UI',system-ui,sans-serif; padding:32px 16px;}
+  .wrap{max-width:960px; margin:0 auto; display:flex; flex-direction:column; gap:28px;}
+  .eyebrow{font-family:'Consolas',monospace; font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:var(--muted);}
+  h1{font-size:clamp(28px,5vw,38px); margin:4px 0 6px; font-weight:700;}
+  h2{font-size:21px; margin:0 0 10px; font-weight:700;}
+  .sub{color:var(--muted); font-size:15px; max-width:76ch; margin:0;}
+  .status{display:inline-flex; align-items:center; gap:8px; font-family:'Consolas',monospace; font-size:12px; letter-spacing:.04em; background:#dcfce7; color:#166534; padding:6px 12px; border-radius:999px; width:fit-content;}
+  .status.warn{background:#fef3c7; color:#92400e;}
+  .status::before{content:"\25CF"; font-size:10px;}
+  .facts{display:grid; grid-template-columns:repeat(2,1fr); gap:1px; background:var(--line); border:1px solid var(--line); border-radius:10px; overflow:hidden;}
+  .fact{background:var(--bg); padding:14px 16px; min-width:0;}
+  .fact .k{font-family:'Consolas',monospace; font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); margin-bottom:4px;}
+  .fact .v{font-size:15px; line-height:1.4;}
+  @media (max-width:480px){ .facts{grid-template-columns:1fr;} }
+  table.cmp{width:100%; border-collapse:collapse; font-size:14px;}
+  table.cmp th{text-align:left; font-family:'Consolas',monospace; font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); padding:0 10px 8px 0; border-bottom:1px solid var(--line);}
+  table.cmp td{padding:10px 10px 10px 0; border-bottom:1px solid var(--line); vertical-align:top; line-height:1.5;}
+  table.cmp tr:last-child td{border-bottom:none;}
+  table.cmp td:first-child, table.cmp th:first-child{width:150px; color:var(--muted); font-size:12.5px;}
+  table.menu{width:100%; border-collapse:collapse; font-size:13.5px;}
+  table.menu th{text-align:left; font-family:'Consolas',monospace; font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); padding:10px 8px 6px 0; border-bottom:1px solid var(--line);}
+  table.menu td{padding:7px 8px 7px 0; border-bottom:1px solid var(--line); vertical-align:top; line-height:1.4;}
+  table.menu tr:last-child td{border-bottom:none;}
+  table.menu td:last-child{text-align:right; white-space:nowrap; font-variant-numeric:tabular-nums;}
+  table.menu tr.rec td{background:var(--accent-soft);}
+  .cols{display:grid; grid-template-columns:1fr 1fr; gap:24px;}
+  @media (max-width:720px){ .cols{grid-template-columns:1fr;} }
+  .card{border:1px solid var(--line); border-radius:12px; padding:16px; background:var(--accent-soft); font-size:14px; line-height:1.6;}
+  .card ol, .card ul{margin:6px 0 0; padding-left:20px;}
+  .pick{font-family:'Consolas',monospace; font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--accent); background:var(--bg); display:inline-block; padding:3px 10px; border-radius:999px; margin-bottom:8px;}
+  .note{border-left:3px solid var(--accent); padding:4px 0 4px 16px; font-size:14px; color:var(--muted); line-height:1.6;}
+  .foot{font-family:'Consolas',monospace; font-size:11.5px; color:var(--muted); border-top:1px solid var(--line); padding-top:14px;}
+  a{color:var(--accent); text-decoration-color:var(--line);}
+  .timeline{display:flex; flex-direction:column; gap:0; border-left:2px solid var(--line); margin-left:6px;}
+  .step{padding:0 0 14px 18px; position:relative; font-size:14px; line-height:1.5;}
+  .step::before{content:""; position:absolute; left:-7px; top:5px; width:12px; height:12px; border-radius:50%; background:var(--accent);}
+  .step .t{font-family:'Consolas',monospace; font-size:12px; color:var(--muted);}
+  .gallery{display:flex; flex-direction:column; gap:14px;}
+  figure{margin:0; display:flex; gap:16px; border:1px solid var(--line); border-radius:12px; overflow:hidden; background:var(--bg); min-width:0;}
+  figure img{width:220px; height:160px; object-fit:cover; display:block; flex:0 0 auto;}
+  figcaption{padding:14px 16px 14px 0; font-size:13.5px; line-height:1.5; display:flex; flex-direction:column; justify-content:center; gap:4px;}
+  figcaption .desc{color:var(--muted); font-size:13px;}
+  .tag{display:inline-block; width:fit-content; font-family:'Consolas',monospace; font-size:11px; letter-spacing:.05em; text-transform:uppercase; padding:2px 8px; border-radius:999px; background:#dcfce7; color:#166534;}
+  .q{font-style:italic;}
+  @media (max-width:560px){ figure{flex-direction:column;} figure img{width:100%; height:180px;} figcaption{padding:12px 14px;} }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div>
+    <div class="eyebrow">Day 12 &middot; Mon 28 Dec &mdash; late afternoon + dinner, St. Wolfgang</div>
+    <h1>Eisstockschie&szlig;en + Dinner at the Dorf-Alm</h1>
+    <p class="sub">Two hours on a private indoor ice-stock lane, then dinner in the rustic Alm-hut restaurant in the same building. Everything is in the village centre, so you don't need to drive between the lane and dinner.</p>
+  </div>
+
+  <div class="status">Lane booked: Mon 28 Dec 2026, 16:30&ndash;18:30 &middot; private lane, 4 pax, 4 rental stocks &middot; pay on site</div>
+  <div class="status warn">To do: reserve the Dorf-Alm dinner table for 4 at 18:30 (reviewers say "it gets very busy")</div>
+
+  <div class="facts">
+    <div class="fact"><div class="k">Where</div><div class="v">Dorf-Alm zu St. Wolfgang, <b>Markt 123</b>, 5360 St. Wolfgang im Salzkammergut (village centre). The lane and the restaurant are in the same building. <a href="https://maps.google.com/?q=Dorf-Alm+zu+St.+Wolfgang,+Markt+123,+5360+St.+Wolfgang+im+Salzkammergut" target="_blank" rel="noopener">🔗 Map</a></div></div>
+    <div class="fact"><div class="k">Lane cost</div><div class="v">&euro;40/h &times; 2h + 4 stocks &times; &euro;2.50 = <b>&euro;90</b> (~S$133). 50% fee if you cancel less than 2 days before.</div></div>
+    <div class="fact"><div class="k">Dinner budget</div><div class="v">Mains &euro;17&ndash;30 &middot; with soup or dessert and a drink, about &euro;30pp &rarr; <b>~&euro;120 for 4</b> (~S$178)</div></div>
+    <div class="fact"><div class="k">Hours</div><div class="v">Kitchen 11:30&ndash;21:00. <b>Closed Tuesdays</b> and 21&ndash;24 Dec 2026, so Mon 28 Dec is fine. Rink open from 18 Dec 2026.</div></div>
+    <div class="fact"><div class="k">Payment</div><div class="v">The tourism listing gives <b>cash</b> as the payment method. Bring ~&euro;220 cash to be safe; another listing says cards are accepted, but it's unconfirmed.</div></div>
+    <div class="fact"><div class="k">Contacts</div><div class="v">Lane (Leopoldhof office): +43 6138 2438 &middot; office@leopoldhof.at<br>Restaurant: +43 6138 20145 &middot; st.wolfgang@dorf-alm.at</div></div>
+  </div>
+
+  <div>
+    <h2>Plan for the evening</h2>
+    <div class="timeline">
+      <div class="step"><span class="t">16:15</span> &mdash; Arrive at Markt 123. Wear warm, grippy flat shoes (no skates needed) and layers, because it's a real ice surface, so the hall will be cool.</div>
+      <div class="step"><span class="t">16:30&ndash;18:30</span> &mdash; Private lane. There's a bar right next to the lane, so order a round of Gl&uuml;hwein or Punsch between games.</div>
+      <div class="step"><span class="t">18:30 sharp</span> &mdash; Leave the lane on time, because the next group starts at 18:30.</div>
+      <div class="step"><span class="t">18:30&ndash;20:30</span> &mdash; Dinner at the Dorf-Alm next door (kitchen open until 21:00).</div>
+    </div>
+  </div>
+
+  <div>
+    <h2>What is Eisstockschie&szlig;en, and how is it different from curling?</h2>
+    <p class="sub" style="margin-bottom:12px;">Eisstockschie&szlig;en (also <i>Stockschie&szlig;en</i> or <i>St&ouml;ckeln</i>) is the Alpine folk version of curling, played for centuries on frozen ponds in Bavaria, Austria and South Tyrol. It's a classic village winter pastime, usually played with a hot drink in hand.</p>
+    <table class="cmp">
+      <tr><th></th><th>Eisstockschie&szlig;en (here)</th><th>Curling (e.g. Planica)</th></tr>
+      <tr><td>What you throw</td><td>An <b>Eisstock</b>: a round puck-like body with a <b>long upright handle</b> sticking out of the top, like a giant spinning top. It slides on a flat sole.</td><td>A heavy granite stone (~19 kg) with a <b>low curved handle</b></td></tr>
+      <tr><td>How you throw</td><td>Stand up, swing it <b>underarm like a bowling ball</b> and let it slide along the ice. No crouching.</td><td>Crouch and push off from a foothold (hack) while sliding forward with the stone</td></tr>
+      <tr><td>Brooms / sweeping</td><td><b>None.</b> Once it's thrown, it's out of your hands.</td><td>Yes. Teammates sweep to steer the stone and change its distance.</td></tr>
+      <tr><td>Spin</td><td>Little or none. It mostly goes straight where you aim it.</td><td>The stone is spun on purpose so it "curls" (curves).</td></tr>
+      <tr><td>Target</td><td>A small block called the <b>Daube</b> or a painted ring target. Get your stock closest to it.</td><td>A big ring target (the "house")</td></tr>
+      <tr><td>Vibe</td><td>Casual, social, beginner-friendly. You'll get the hang of it in about 5 minutes.</td><td>More technical. Usually needs instruction.</td></tr>
+    </table>
+  </div>
+
+  <div class="cols">
+    <div class="card">
+      <div class="pick">Simple rules for 4 of us</div>
+      <ol>
+        <li>Two teams of 2. Each team takes 2 stocks (tell them apart by colour or marking).</li>
+        <li>Teams take turns throwing, one stock at a time, until all 4 have been thrown. That's one round (<i>Kehre</i>).</li>
+        <li>The team whose stock is closest to the target scores. You get <b>1 point for each of your stocks closer than the other team's best one</b>.</li>
+        <li>Knocking the other team's stock away is allowed and encouraged.</li>
+        <li>Play to 11 points, swap teams, and repeat. Tradition says the <b>losing team buys the next round</b>.</li>
+      </ol>
+    </div>
+    <div class="card">
+      <div class="pick">Tips</div>
+      <ul>
+        <li>Keep the stock low and release it <b>flat on the ice</b>. Don't toss or drop it, because that damages the ice and the stock bounces off course.</li>
+        <li>The first throw nearly always goes too far. Start softer than you think.</li>
+        <li>Stand still when you throw. The ice is slippery, and you don't need to run up.</li>
+        <li>Stay off the lane while someone else is throwing.</li>
+        <li>Gloves help, because the handle gets cold.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="gallery">
+    <figure>
+      <img src="images/stwolfgang_eisstock/lane_play.jpg" alt="Player swinging an Eisstock underarm on the Dorf-Alm indoor lane, with stocks lined up on the right">
+      <figcaption><span class="tag">The actual lane</span><b>Indoor Eisstock lane, Dorf-Alm</b><span class="desc">This shows the underarm throw. The stocks with orange tops are lined up on the right, and the ring target is painted at the far end. The lane is indoors, so you can play in any weather.</span></figcaption>
+    </figure>
+    <figure>
+      <img src="images/stwolfgang_eisstock/lane_group.jpg" alt="Group playing on the Dorf-Alm indoor Eisstock lane">
+      <figcaption><b>A group playing on the lane</b><span class="desc">People play in normal winter clothes and street shoes, with no special gear.</span></figcaption>
+    </figure>
+  </div>
+
+  <div>
+    <h2>Dinner: what to eat</h2>
+    <p class="sub" style="margin-bottom:12px;">Classic Austrian Wirtshaus cooking in a wood-panelled Alm-hut room with 150 indoor seats. <b>Google 4.5&#9733; from ~3,000 reviews</b>, Tripadvisor 4.2 from ~400 (both via Wanderlog). Reviewers praise the friendly, quick service and the cosy, rustic feel. They also call it "a tourist hotspot" and "very busy", so reserve ahead.</p>
+    <div class="cols">
+      <div class="card">
+        <div class="pick">Order these</div>
+        <ul>
+          <li><b>Cordon Bleu vom Schwein</b>, &euro;20.50: breaded pork stuffed with ham and cheese, with potatoes or fries. The most praised dish: <span class="q">"our favorite here!"</span>, <span class="q">"perfect"</span>.</li>
+          <li><b>Wiener Schnitzel</b>, pork &euro;19.50 or turkey &euro;19.90: <span class="q">"tender"</span>, and it comes up again and again in reviews.</li>
+          <li><b>Rindsgulasch</b> with bread dumpling, &euro;18.90: beef goulash, ideal after an hour or two on the cold lane.</li>
+          <li><b>Gekochtes Rindfleisch "Steirer Art"</b>, &euro;23.90: boiled beef with fresh horseradish, the Austrian Tafelspitz style.</li>
+          <li>To start: <b>Gulaschsuppe</b> or <b>Salzburger Suppentopf</b> (&euro;8.90 each), or a <b>house-smoked trout fillet</b> (&euro;16.90) to share.</li>
+          <li>Dessert: <b>homemade Apfelstrudel</b>, &euro;4.90, with vanilla sauce for +&euro;2. Reviewers name it. Also check the cake cabinet, which has cakes from the in-house pastry chef.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="pick">Maybe skip / heads-up</div>
+        <ul>
+          <li><b>Dorfalmpfandl</b> (pork medallions with Sp&auml;tzle): one reviewer found the <span class="q">"Sp&auml;tzle a tad over cooked"</span>, though the pepper sauce <span class="q">"was tasty"</span>.</li>
+          <li><b>Grilled pork</b> (e.g. in the Almgrillteller): <span class="q">"a tad tough and salty"</span>, according to one Nov 2026 review.</li>
+          <li>Some reviewers find the menu a bit limited. It's honest, hearty home cooking, not fine dining. Save the fancy meal for the birthday dinner on 29 Dec.</li>
+          <li><b>Vegetarian:</b> Gem&uuml;senudeln, Veggie-Teller, Almsalat with sheep's cheese, and Mozzarella-Tomaten.</li>
+          <li>Live music: the hotel site says "every Monday", but the tourism listing says only April&ndash;September. Don't count on it for 28 Dec.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="gallery">
+    <figure>
+      <img src="images/stwolfgang_eisstock/schnitzel.jpg" alt="Wiener Schnitzel with parsley potatoes and cranberries at the Dorf-Alm">
+      <figcaption><span class="tag">From the Dorf-Alm</span><b>Wiener Schnitzel</b><span class="desc">With parsley potatoes, lemon and cranberries, plus a side salad and a beer. The restaurant's own photo.</span></figcaption>
+    </figure>
+    <figure>
+      <img src="images/stwolfgang_eisstock/stube.jpg" alt="Wood-panelled Dorf-Alm Stube with checked bench cushions">
+      <figcaption><b>The Stube</b><span class="desc">Wood-panelled walls and checked bench seats: the "Alm hut" look.</span></figcaption>
+    </figure>
+    <figure>
+      <img src="images/stwolfgang_eisstock/dining_room.jpg" alt="Dorf-Alm dining room with painted Alpine murals and server in dirndl">
+      <figcaption><b>Main dining room</b><span class="desc">Painted Alpine murals, wooden tables, and servers in dirndl.</span></figcaption>
+    </figure>
+    <figure>
+      <img src="images/food/apfelstrudel.jpg" alt="Apfelstrudel, illustrative">
+      <figcaption><span class="desc">Homemade Apfelstrudel, &euro;4.90 (illustrative photo, not the actual plate)</span></figcaption>
+    </figure>
+  </div>
+
+  <div>
+    <h2>Full menu &mdash; Dorf-Alm <span style="font-weight:400; color:var(--muted); font-size:13px;">(Speisekarte 2026/27, highlighted = recommended)</span></h2>
+    <table class="menu">
+      <tr><th>Soups</th><th></th></tr>
+      <tr><td>Kr&auml;ftige Rindsuppe &mdash; clear beef soup with pancake strips, noodles or a cheese dumpling</td><td>&euro;5.90</td></tr>
+      <tr class="rec"><td>Salzburger Suppentopf &mdash; beef broth, noodles, root vegetables, beef</td><td>&euro;8.90</td></tr>
+      <tr class="rec"><td>Hausgemachte Gulaschsuppe &mdash; homemade goulash soup, bread</td><td>&euro;8.90</td></tr>
+      <tr><th>Starters</th><th></th></tr>
+      <tr class="rec"><td>Hausger&auml;uchertes Forellenfilet &mdash; house-smoked trout, salad, horseradish cream, bread</td><td>&euro;16.90</td></tr>
+      <tr><td>Mozzarella mit Tomaten &mdash; olive oil, balsamic, basil pesto (veg)</td><td>&euro;12.90</td></tr>
+      <tr><td>Saures Rindfleisch &mdash; sliced boiled beef, vinegar &amp; pumpkin-seed oil, onions</td><td>&euro;16.90</td></tr>
+      <tr><th>Salads</th><th></th></tr>
+      <tr><td>Kleiner Beilagensalat &mdash; small mixed salad, yoghurt dressing (veg)</td><td>&euro;6.80</td></tr>
+      <tr><td>Vital Salat &mdash; grilled chicken strips on mixed salad</td><td>&euro;18.20</td></tr>
+      <tr><td>Steirischer Backhendlsalat &mdash; crispy fried chicken strips, pumpkin-seed oil dressing</td><td>&euro;18.90</td></tr>
+      <tr><td>Almsalat &mdash; Abersee sheep's-cheese rolls on mixed salad (veg)</td><td>&euro;18.90</td></tr>
+      <tr><th>From the grill</th><th></th></tr>
+      <tr><td>Almgrillteller &mdash; mixed grill of beef, pork &amp; chicken, sausage, fries, herb butter</td><td>&euro;25.90</td></tr>
+      <tr><td>Rumpsteak 250g &mdash; premium beef, medium, potato wedges, herb butter</td><td>&euro;29.90</td></tr>
+      <tr><td>Gegrilltes Zanderfilet &mdash; grilled pike-perch, parsley potatoes</td><td>&euro;24.90</td></tr>
+      <tr><td>H&uuml;hnerbrustfilet vom Grill &mdash; grilled chicken, butter rice</td><td>&euro;19.80</td></tr>
+      <tr><th>Alm classics</th><th></th></tr>
+      <tr class="rec"><td>Wiener Schnitzel vom Schwein &mdash; pork, parsley potatoes or fries, cranberries (turkey &euro;19.90)</td><td>&euro;19.50</td></tr>
+      <tr class="rec"><td>Cordon Bleu vom Schwein &mdash; pork filled with ham &amp; cheese, potatoes or fries</td><td>&euro;20.50</td></tr>
+      <tr class="rec"><td>Rindsgulasch &mdash; local beef goulash, bread dumpling</td><td>&euro;18.90</td></tr>
+      <tr><td>Dorfalmpfandl &mdash; pork medallions, pepper-cream sauce, Sp&auml;tzle, vegetables</td><td>&euro;23.50</td></tr>
+      <tr class="rec"><td>Gekochtes Rindfleisch "Steirer Art" &mdash; boiled beef, root veg, potatoes, fresh horseradish</td><td>&euro;23.90</td></tr>
+      <tr><td>Gefl&uuml;gel s&uuml;&szlig;-scharf &mdash; chicken strips in sweet-chilli sauce, rice</td><td>&euro;19.80</td></tr>
+      <tr><th>Pasta &amp; vegetarian</th><th></th></tr>
+      <tr><td>Spaghetti Bolognese &mdash; fresh parmesan (reviewers: "very good")</td><td>&euro;16.90</td></tr>
+      <tr><td>Veggie-Teller &mdash; seasonal vegetables, fried egg, parsley potatoes</td><td>&euro;17.90</td></tr>
+      <tr><td>Gem&uuml;senudeln &mdash; penne, pesto, tomato sauce, vegetables, parmesan</td><td>&euro;17.90</td></tr>
+      <tr><th>Desserts</th><th></th></tr>
+      <tr class="rec"><td>Hausgemachter Apfelstrudel / Topfenstrudel (+&euro;1 cream, +&euro;2 vanilla sauce)</td><td>&euro;4.90 / 5.40</td></tr>
+      <tr><td>Eispalatschinke &mdash; pancake, 2 scoops vanilla ice cream, cream, chocolate sauce</td><td>&euro;9.20</td></tr>
+      <tr><td>Lauwarmer Schoko-Gugelhupf &mdash; warm chocolate bundt cake, vanilla ice cream</td><td>&euro;8.90</td></tr>
+      <tr><td>Marillenpalatschinken &mdash; 2 apricot-jam pancakes</td><td>&euro;7.90</td></tr>
+      <tr><td>Topfen-Himbeerschnitte &mdash; homemade curd &amp; raspberry slice</td><td>&euro;4.90</td></tr>
+    </table>
+  </div>
+
+  <div class="card" style="background:var(--bg);">
+    <div class="pick">Table request (send to st.wolfgang@dorf-alm.at)</div>
+    <p style="margin:0;"><b>Betreff:</b> Tischreservierung f&uuml;r 4 Personen &ndash; Mo. 28.12.2026, 18:30 Uhr<br><br>
+    Sehr geehrtes Dorf-Alm-Team,<br>
+    wir haben am Montag, den 28.12.2026, von 16:30 bis 18:30 Uhr die Indoor-Eisstockbahn gebucht und m&ouml;chten danach gerne bei Ihnen essen. Bitte reservieren Sie uns einen Tisch f&uuml;r 4 Personen um 18:30 Uhr. K&ouml;nnten Sie die Reservierung bitte best&auml;tigen und mir mitteilen, ob Kartenzahlung m&ouml;glich ist?<br>
+    Mit freundlichen Gr&uuml;&szlig;en</p>
+    <p style="margin:8px 0 0; color:var(--muted); font-size:13px;">(Table for 4 at 18:30 on Mon 28 Dec after our 16:30&ndash;18:30 lane booking; please confirm, and do you accept cards?)</p>
+  </div>
+
+  <div class="note">
+    Wanderlog shows the Dorf-Alm as "temporarily closed". That looks out of date: the hotel published a 2026/27 menu in Nov 2026, the official tourism listing says the rink opens 18 Dec 2026, and your lane booking is confirmed. Still, the table-request email will double-check it. Menu prices come from the official Speisekarte 2026/27 and may change slightly.
+    <a href="https://www.leopoldhof.at/wp-content/uploads/2026/11/Speisekarte-Dorf-Alm_2026-27.pdf" target="_blank" rel="noopener">Menu PDF</a> &middot;
+    <a href="https://www.leopoldhof.at/dorf-alm/indoor-eisstockbahn/" target="_blank" rel="noopener">Lane page</a> &middot;
+    <a href="https://kalender.digital/758e232e985d7c864e3c" target="_blank" rel="noopener">Lane calendar</a> &middot;
+    <a href="https://wanderlog.com/place/details/644034/dorf-alm-zu-st-wolfgang" target="_blank" rel="noopener">Reviews (Wanderlog)</a>
+  </div>
+
+  <div class="foot">Slovenia / Austria Trip &middot; DASHBOARD_v3 reference card &middot; Day 12 (28 Dec) Eisstock + Dorf-Alm dinner &middot; photos via leopoldhof.at (Dorf-Alm's own site imagery, credited to the original owners) &middot; menu from Speisekarte 2026/27 &middot; reviews via Wanderlog (Google ratings), Dec 2026 &middot; illustrative strudel photo from the trip's food gallery</div>
+</div>
+</body>
+</html>
