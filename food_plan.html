@@ -30,6 +30,31 @@
     .foodcard img{height:180px;}
     .foodcard .text{padding:0 16px 16px;}
   }
+  .tags{display:flex; flex-wrap:wrap; gap:6px; margin-top:10px;}
+  .legend{display:flex; flex-wrap:wrap; gap:6px; margin-top:12px;}
+  .tag{display:inline-block; font-size:12.5px; line-height:1.4; padding:3px 9px; border-radius:999px; border:1px solid; max-width:100%;}
+  .tag.plan{background:#e2f0e8; border-color:#9cc9b0; color:#1c5a3c;}
+  .tag.market{background:#fbe6e4; border-color:#e5a8a1; color:#8a2a20;}
+  .tag.route{background:#e4ecf8; border-color:#a6bde0; color:#24477a;}
+  .tag.maybe{background:#efedf3; border-color:#c4bfd1; color:#4c4560;}
+  .tag.gap{background:#fdf0d8; border-color:#e6c27a; color:#7a4e05;}
+  @media (prefers-color-scheme: dark){
+    .tag.plan{background:#1d3328; border-color:#356b50; color:#a9e0c2;}
+    .tag.market{background:#3a2220; border-color:#7a3d36; color:#f2b8b0;}
+    .tag.route{background:#1f2a3a; border-color:#3e5880; color:#b6cdf0;}
+    .tag.maybe{background:#2a2830; border-color:#545066; color:#cfc9de;}
+    .tag.gap{background:#3a2e17; border-color:#80642a; color:#f0d398;}
+  }
+  .gaps{border:1px solid #e6c27a; border-radius:12px; padding:16px 18px; background:var(--accent-soft);}
+  .gaps h2{border-bottom-color:#e6c27a; font-size:19px;}
+  .gaps ul{margin:10px 0 0; padding-left:20px; font-size:14.5px; line-height:1.55;}
+  .gaps li{margin-bottom:6px;}
+  .gaps .note{font-size:13.5px; color:var(--muted); margin:10px 0 0;}
+  .minihead{font-size:16px; margin:26px 0 10px; color:var(--muted); font-weight:700;}
+  .minigrid{display:grid; grid-template-columns:repeat(auto-fill,minmax(330px,1fr)); gap:14px;}
+  .mini{border:1px solid var(--line); border-radius:12px; padding:14px 16px; background:var(--accent-soft); min-width:0;}
+  .mini h3{font-size:16.5px; margin:0 0 6px;}
+  .mini p{margin:0; font-size:14px; line-height:1.5;}
   .foot{font-family:'Consolas',monospace; font-size:11.5px; color:var(--muted); border-top:1px solid var(--line); padding-top:14px;}
   a{color:var(--accent); text-decoration-color:var(--line);}
 </style>
@@ -40,7 +65,29 @@
   <div>
     <div class="eyebrow">Reference card &middot; all bases</div>
     <h1>Slovenian &amp; Austrian Food Guide</h1>
-    <p class="sub">Iconic local dishes to look for along the route, organised block by block &mdash; Slovenia first, then Austria. Not a restaurant list, just what to recognise on a menu or at a Christmas market stall.</p>
+    <p class="sub">Iconic local dishes, cross-checked against the restaurants, huts and Christmas markets already in the plan. Each dish is tagged with where you will meet it, so you can see what is covered and what still needs a stop.</p>
+    <div class="legend">
+      <span class="tag plan">🍽️ On a menu in your plan</span>
+      <span class="tag market">🎄 Easily found at the Xmas markets</span>
+      <span class="tag route">📍 On your route, not slotted</span>
+      <span class="tag maybe">❔ Likely, not confirmed</span>
+      <span class="tag gap">⚠️ Gap: how to clear it</span>
+    </div>
+  </div>
+
+  <div class="gaps">
+    <h2>⚠️ What you could miss, and the easiest fix</h2>
+    <ul>
+      <li><strong>19 Dec Ljubljana lunch</strong> (near Prešeren Sq): pick a traditional <em>gostilna</em> over a café. This is the best chance for <strong>jota, žlikrofi and krvavica</strong>, none of which are on a booked menu. Buy a <strong>potica</strong> loaf the same day.</li>
+      <li><strong>21 Dec Vogel</strong>: the Merjasec hut lunch is marked &ldquo;optional&rdquo;. It is the trip's only <strong>žganci</strong> (with goulash, plus garlic soup with mohant cheese).</li>
+      <li><strong>24 Dec Soča trip</strong>: no lunch is slotted. Eat in Bovec or Kobarid for <strong>frika</strong> (and jota).</li>
+      <li><strong>26 Dec Hochwurzen</strong>: stop at a hut mid-run for <strong>Germknödel, Käsespätzle, Kaspressknödel</strong> and probably <strong>Kaiserschmarrn</strong>.</li>
+      <li><strong>27 Dec Salzburg</strong>: a 10-minute stop at Café Fürst (Alter Markt) for the original <strong>Mozartkugel</strong>.</li>
+      <li><strong>28 Dec</strong>: the Dorf-Alm table is still unbooked. It covers <strong>Apfelstrudel, goulash, Palatschinken and Semmelknödel</strong>.</li>
+      <li><strong>29 Dec, the double-booked dinner</strong>: <em>Rössl</em> gives you Salzburger Nockerl, Kaiserschmarrn, Tafelspitz and lake char. With <em>PAUL</em>, Nockerl and Tafelspitz are still covered at the Stiftskeller on 27 Dec, but <strong>Kaiserschmarrn</strong> then depends on the 26 Dec huts.</li>
+      <li><strong>31 Dec Vienna</strong>: <strong>Sachertorte and a Melange</strong> at Café Sacher, behind the Staatsoper (your 2:15pm stop). It is not slotted yet; expect a queue.</li>
+    </ul>
+    <p class="note">Already covered with no extra effort: Kranjska klobasa, štruklji, gibanica, mushroom soup, trout and Karst ham (24&ndash;25 Dec dinners), kremšnita (Bled), and Wiener Schnitzel, Tafelspitz, Apfelstrudel, Bosna, lake fish, Backhendl and all the market drinks and snacks.</p>
   </div>
 
   <div>
@@ -53,6 +100,7 @@
           <span class="native">Kranjska klobasa</span>
           <h3>Carniolan Sausage</h3>
           <p>Slovenia's signature pork sausage, lightly smoked and seasoned with garlic and pepper &mdash; EU-protected, so the real thing only comes from this region. Usually sliced and served simply with mustard, horseradish, sauerkraut and bread. Look for it at Ljubljana's Central Market or any "klobasarna" stall.</p>
+          <div class="tags"><span class="tag plan">🍽️ Kotnik, 25 Dec dinner: &ldquo;Carniolan sausage with mustard&rdquo; (&euro;10.40)</span><span class="tag market">🎄 Usually grilled at the Ljubljana market stalls, 19 &amp; 20 Dec</span><span class="tag route">📍 Ljubljana Central Market, 19 Dec 11:45</span></div>
         </div>
       </div>
 
@@ -62,6 +110,7 @@
           <span class="native">Potica</span>
           <h3>Rolled Walnut Cake</h3>
           <p>A rolled, yeasted pastry cake with a spiral of walnut filling, traditionally baked for Christmas and Easter. Other versions use poppy seed, tarragon or chocolate, but walnut is the classic. Served in thick slices with coffee &mdash; this is the dessert to try in December.</p>
+          <div class="tags"><span class="tag market">🎄 Ljubljana Xmas stalls &amp; bakeries, 19&ndash;20 Dec (seasonal)</span><span class="tag gap">⚠️ Not on the Kotnik or Magic Story menus. Buy a loaf in Ljubljana on 19 Dec: it keeps for days, so it can be breakfast at the Kranjska Gora apartment</span></div>
         </div>
       </div>
 
@@ -71,6 +120,7 @@
           <span class="native">Štruklji</span>
           <h3>Rolled Dumplings</h3>
           <p>Rolled dough parcels that can be sweet or savoury, filled most often with tarragon cottage cheese (skuta), then boiled or baked and sliced into rounds. Served either as a side to a meat main or on its own with breadcrumb butter. One of the most common items on any traditional Slovenian menu.</p>
+          <div class="tags"><span class="tag plan">🍽️ Kotnik, 25 Dec: cheese štruklji, savoury starter &euro;7 or sweet with vanilla cream &euro;6</span></div>
         </div>
       </div>
 
@@ -80,6 +130,7 @@
           <span class="native">Jota</span>
           <h3>Bean &amp; Sauerkraut Stew</h3>
           <p>A thick winter stew of beans, sauerkraut (or sour turnip), potato and smoked pork ribs or bacon &mdash; hearty, sour-edged comfort food from the Slovenian Littoral/Karst region. Exactly the kind of dish to order on a cold December day after a day outdoors.</p>
+          <div class="tags"><span class="tag gap">⚠️ Not on any booked menu. Fix: a traditional gostilna for the 19 Dec lunch near Prešeren Sq, or lunch in Kobarid on 24 Dec (jota comes from that region)</span></div>
         </div>
       </div>
 
@@ -89,6 +140,7 @@
           <span class="native">Idrijski žlikrofi</span>
           <h3>Idrija Dumplings</h3>
           <p>Small, ear-shaped pasta parcels filled with mashed potato, onion and bacon fat, boiled and typically topped with a bolognese-style meat sauce (bakalca). Native to the mining town of Idrija and the first Slovenian dish to earn EU-protected status &mdash; worth a detour if the route passes nearby.</p>
+          <div class="tags"><span class="tag gap">⚠️ Not on any planned menu. Fix: check the gostilna menus at the 19 Dec Ljubljana lunch. Optional: on 20 Dec, Idrija is ~40 min from Predjama, then ~1h back to Ljubljana before the 5pm market</span></div>
         </div>
       </div>
 
@@ -98,6 +150,7 @@
           <span class="native">Prekmurska gibanica</span>
           <h3>Layered Poppy-Seed Pastry</h3>
           <p>A dense, many-layered pastry stacking poppy seed, walnut, apple and quark (cottage cheese) fillings between sheets of filo, from the Prekmurje region near the Hungarian border. Rich and filling &mdash; one slice with coffee is usually enough. Also EU-protected as a Traditional Speciality.</p>
+          <div class="tags"><span class="tag plan">🍽️ Kotnik, 25 Dec: &ldquo;Certified Prekmurje layer cake&rdquo; (&euro;6.70)</span></div>
         </div>
       </div>
 
@@ -107,6 +160,7 @@
           <span class="native">Blejska kremšnita</span>
           <h3>Bled Cream Cake</h3>
           <p>A thick square of vanilla custard and whipped cream sandwiched between layers of crisp puff pastry, invented at Bled's Hotel Park in 1953 and still its signature dessert &mdash; millions sold since. A natural stop while at Lake Bled: grab a slice with a lake view.</p>
+          <div class="tags"><span class="tag plan">🍽️ 18 Dec Bled: Castle Coffeeshop, lower courtyard (open 8:00&ndash;18:00 in Dec)</span><span class="tag route">📍 The original: Park Café, Hotel Park, Bled town lakeside (~1 km walk)</span></div>
         </div>
       </div>
 
@@ -116,9 +170,67 @@
           <span class="native">Kuhano vino</span>
           <h3>Mulled Wine</h3>
           <p>Red wine warmed with cinnamon, cloves and citrus, sold at every Christmas market stall from Ljubljana's Prešeren Square to the smaller town markets. The default way to stay warm while wandering the markets in the evening &mdash; cheap, and usually served in a keepsake mug.</p>
+          <div class="tags"><span class="tag market">🎄 Every market: Ljubljana 19 &amp; 20 Dec, Alpska vasica 21&ndash;25 Dec. Also look for kuhan jabolčnik (mulled cider)</span></div>
         </div>
       </div>
 
+    </div>
+    <h3 class="minihead">More Slovenian dishes to look for</h3>
+    <div class="minigrid">
+      <div class="mini">
+        <span class="native">Žganci &middot; Bohinj specials</span>
+        <h3>Polenta-Style Žganci</h3>
+        <p>Crumbly cooked buckwheat or corn meal, Slovenia's old farmhouse staple. In Bohinj it is made from the local &ldquo;trdinka&rdquo; corn. Also there: garlic soup with mohant, Bohinj's pungent soft cheese.</p>
+        <div class="tags"><span class="tag plan">🍽️ Merjasec hut, Vogel, 21 Dec: goulash with Bohinj corn žganci; garlic soup with mohant</span><span class="tag gap">⚠️ The Vogel plan marks this lunch as optional. If you skip it, you miss žganci entirely</span></div>
+      </div>
+      <div class="mini">
+        <span class="native">Frika</span>
+        <h3>Cheese &amp; Potato Fry-Up</h3>
+        <p>A crisp, pan-fried cake of potato and the local Bovec cheese, from the Soča valley. A mountain dish made for cold days.</p>
+        <div class="tags"><span class="tag route">📍 24 Dec Soča trip passes Bovec and Kobarid around midday</span><span class="tag gap">⚠️ No lunch slotted. Fix: eat in Bovec or Kobarid and order frika (plus jota)</span></div>
+      </div>
+      <div class="mini">
+        <span class="native">Postrv &middot; Soška postrv</span>
+        <h3>Trout (Soča Marble Trout)</h3>
+        <p>Alpine river trout, grilled whole or smoked. The Soča marble trout is a native species and a point of local pride.</p>
+        <div class="tags"><span class="tag plan">🍽️ Magic Story, 24 Dec: smoked trout starter (&euro;13.90)</span><span class="tag plan">🍽️ Kotnik, 25 Dec: grilled trout, butter potatoes, chard (&euro;22)</span></div>
+      </div>
+      <div class="mini">
+        <span class="native">Gobova juha</span>
+        <h3>Mushroom Soup</h3>
+        <p>Creamy forest-mushroom soup, a winter standard on Slovenian menus. Sometimes it is served in a bread bowl.</p>
+        <div class="tags"><span class="tag plan">🍽️ Kotnik, 25 Dec: homemade mushroom soup (&euro;7)</span></div>
+      </div>
+      <div class="mini">
+        <span class="native">Kraški pršut &amp; sir</span>
+        <h3>Karst Ham &amp; Cheese Board</h3>
+        <p>Wind-dried ham from the Karst plateau, cut paper-thin, with local hard cheese. It is Slovenia's answer to prosciutto.</p>
+        <div class="tags"><span class="tag plan">🍽️ Magic Story, 24 Dec: &ldquo;Dark Salt&rdquo; Karst cold cuts with cheese (&euro;13.50)</span></div>
+      </div>
+      <div class="mini">
+        <span class="native">Ljubljanski zrezek</span>
+        <h3>Ljubljana-Style Schnitzel</h3>
+        <p>A breaded pork or turkey cutlet stuffed with ham and cheese, Ljubljana's own take on the schnitzel.</p>
+        <div class="tags"><span class="tag plan">🍽️ Kotnik, 25 Dec: pork &euro;12.90, turkey or chicken &euro;13.90</span></div>
+      </div>
+      <div class="mini">
+        <span class="native">Krvavica &middot; pečenica</span>
+        <h3>Winter Sausages with Sauerkraut</h3>
+        <p>Blood sausage with rice or barley, and a pale pork sausage. Both are made during the winter pig-slaughter season (koline) and served with sauerkraut or sour turnip and potatoes.</p>
+        <div class="tags"><span class="tag gap">⚠️ Not on any menu checked. Fix: look for &ldquo;koline&rdquo; on gostilna menu boards at the 19 Dec Ljubljana lunch</span></div>
+      </div>
+      <div class="mini">
+        <span class="native">Pečen kostanj</span>
+        <h3>Roasted Chestnuts</h3>
+        <p>Hot chestnuts in a paper cone from street braziers, the smell of December in Ljubljana.</p>
+        <div class="tags"><span class="tag market">🎄 Ljubljana markets &amp; riverside vendors, 19&ndash;20 Dec</span></div>
+      </div>
+      <div class="mini">
+        <span class="native">Medenjaki &middot; lect</span>
+        <h3>Honey Biscuits &amp; Lect Hearts</h3>
+        <p>Spiced honey biscuits, and the red, mirror-decorated lect hearts: a traditional Slovenian gift, more keepsake than snack.</p>
+        <div class="tags"><span class="tag market">🎄 Ljubljana markets, 19&ndash;20 Dec. A good small souvenir</span></div>
+      </div>
     </div>
   </div>
 
@@ -132,6 +244,7 @@
           <span class="native">Wiener Schnitzel</span>
           <h3>Viennese Schnitzel</h3>
           <p>A thin veal cutlet, breaded and pan-fried until golden and crisp, traditionally served with a lemon wedge and parsley or potato salad. Austria's best-known dish and on nearly every traditional menu in Vienna and Salzburg &mdash; the veal version is the authentic one, pork (Schweinsschnitzel) is the common cheaper substitute.</p>
+          <div class="tags"><span class="tag plan">🍽️ St. Peter Stiftskeller, 27 Dec</span><span class="tag plan">🍽️ Dorf-Alm, 28 Dec (pork &euro;19.50)</span><span class="tag plan">🍽️ 29 Dec: PAUL (veal &euro;29) or Rössl (veal &euro;30)</span><span class="tag plan">🍽️ Kotnik, 25 Dec (pork; also Ljubljana-style)</span></div>
         </div>
       </div>
 
@@ -141,6 +254,7 @@
           <span class="native">Kaiserschmarrn</span>
           <h3>Shredded Sugar Pancake</h3>
           <p>A fluffy, caramelised pancake torn into irregular pieces, dusted with powdered sugar and served with stewed apples (Apfelmus) or plum compote. Supposedly created for Emperor Franz Joseph I &mdash; a classic après-ski/mountain-hut dessert, so a good fit after a day in Ramsau or Hallstatt.</p>
+          <div class="tags"><span class="tag plan">🍽️ Weisses Rössl, 29 Dec: with stewed plums &euro;13. Only if you keep Rössl. PAUL has Topfenschmarrn (curd version, &euro;15)</span><span class="tag maybe">❔ Likely at the Hochwurzen huts, 26 Dec (standard hut dessert; menu not confirmed)</span></div>
         </div>
       </div>
 
@@ -150,6 +264,7 @@
           <span class="native">Sachertorte</span>
           <h3>Viennese Chocolate Cake</h3>
           <p>A dense chocolate sponge cake with a thin layer of apricot jam, coated in dark chocolate icing and served with a dollop of unsweetened whipped cream. Invented at Vienna's Hotel Sacher in 1832 and still their signature slice &mdash; worth having the "original" at Café Sacher itself while in Vienna.</p>
+          <div class="tags"><span class="tag route">📍 31 Dec Vienna: Café Sacher is directly behind the Staatsoper (your 2:15pm stop)</span><span class="tag gap">⚠️ Not slotted yet. Expect a queue and check its 31 Dec hours. The Sacher shop next door sells boxed slices to take away</span></div>
         </div>
       </div>
 
@@ -159,6 +274,7 @@
           <span class="native">Tafelspitz</span>
           <h3>Boiled Beef</h3>
           <p>Prime boiled beef simmered slowly in root-vegetable broth, served sliced with the broth as a soup course first, then the meat with horseradish, apple-horseradish sauce and roast potatoes. A reputed favourite of Emperor Franz Joseph I &mdash; the classic Viennese Sunday lunch.</p>
+          <div class="tags"><span class="tag plan">🍽️ St. Peter Stiftskeller, 27 Dec: the house classic, with creamed spinach &amp; apple-horseradish</span><span class="tag plan">🍽️ Rössl, 29 Dec (&euro;29). PAUL serves boiled Bio-Stier (&euro;31) and a Tafelspitz consommé instead</span></div>
         </div>
       </div>
 
@@ -168,6 +284,7 @@
           <span class="native">Apfelstrudel</span>
           <h3>Apple Strudel</h3>
           <p>Thin layers of flaky pastry rolled around a spiced apple, raisin and breadcrumb filling, served warm with vanilla sauce or whipped cream. Available everywhere from Vienna's grand cafés to mountain-hut menus &mdash; an easy, reliable dessert order anywhere on the Austrian leg.</p>
+          <div class="tags"><span class="tag plan">🍽️ Dorf-Alm, 28 Dec: homemade, &euro;4.90 (reviewers name it); also Topfenstrudel</span><span class="tag plan">🍽️ Rössl, 29 Dec</span><span class="tag plan">🍽️ Kotnik, 25 Dec</span></div>
         </div>
       </div>
 
@@ -177,6 +294,7 @@
           <span class="native">Semmelknödel</span>
           <h3>Bread Dumplings</h3>
           <p>Dense dumplings made from stale bread rolls, egg and herbs, boiled and sliced into rounds &mdash; the standard side dish for goulash, roast pork or game dishes instead of potatoes. A good gravy-soaking companion on a cold-weather menu.</p>
+          <div class="tags"><span class="tag plan">🍽️ Dorf-Alm, 28 Dec: with the Rindsgulasch</span><span class="tag plan">🍽️ Rössl, 29 Dec: with veal roast or venison ragout</span><span class="tag plan">🍽️ Kotnik, 25 Dec: game goulash with two bread dumplings</span></div>
         </div>
       </div>
 
@@ -186,6 +304,7 @@
           <span class="native">Käsespätzle</span>
           <h3>Cheese Noodles</h3>
           <p>Small, soft egg-noodle dumplings baked or tossed with melted mountain cheese and topped with crispy fried onions &mdash; the Austrian/Alpine answer to mac and cheese. A filling, comforting order after a day on the slopes in Ramsau or Salzburg's surrounding hills.</p>
+          <div class="tags"><span class="tag gap">⚠️ Not on any menu checked (Dorf-Alm only serves Spätzle as a side)</span><span class="tag maybe">❔ Likely at the Hochwurzen huts, 26 Dec. Close cousin: the &ldquo;Jenneralm Pfanne&rdquo; (spaetzle, pork, mushrooms, cheese) at the Jenner lunch, 28 Dec (on the 2023 winter menu; Bavaria)</span></div>
         </div>
       </div>
 
@@ -195,13 +314,125 @@
           <span class="native">Glühwein / Punsch</span>
           <h3>Mulled Wine &amp; Punch</h3>
           <p>Austria's Christmas market staple &mdash; spiced mulled wine (Glühwein) or a stronger spiced-rum punch (Punsch), served hot in a souvenir mug (a small deposit is usually added and refunded on return). Vienna's and Salzburg's markets both run exactly through the trip dates &mdash; budget time to just stand around one with a mug.</p>
+          <div class="tags"><span class="tag market">🎄 Salzburg Residenzplatz, 27 Dec: try Jagatee (hunter's tea with rum)</span><span class="tag market">🎄 Vienna Silvesterpfad, 31 Dec: punch stalls along the whole trail</span><span class="tag market">🎄 Kinderpunsch (alcohol-free) is sold at every stall</span></div>
         </div>
       </div>
 
     </div>
+    <h3 class="minihead">More Austrian dishes to look for</h3>
+    <div class="minigrid">
+      <div class="mini">
+        <span class="native">Salzburger Nockerl</span>
+        <h3>Salzburg Soufflé</h3>
+        <p>A golden mountain of sweet soufflé baked in three peaks (said to be Salzburg's three hills), served warm with berries. It is made to order, so it takes about 20 min.</p>
+        <div class="tags"><span class="tag plan">🍽️ St. Peter Stiftskeller, 27 Dec (about &euro;24.90 on one menu listing)</span><span class="tag plan">🍽️ Rössl, 29 Dec: &euro;22 for 2, with cranberries. Order on the night</span></div>
+      </div>
+      <div class="mini">
+        <span class="native">Bosna</span>
+        <h3>Salzburg's Curry-Onion Hot Dog</h3>
+        <p>Bratwurst in a toasted roll with onions, mustard and curry powder, created in Salzburg in the 1940s. The Balkan Grill sells almost nothing else; you order by number (spice level).</p>
+        <div class="tags"><span class="tag plan">🍽️ Balkan Grill, 27 Dec lunch (Getreidegasse)</span><span class="tag market">🎄 Christkindlmarkt version: the &ldquo;Haunsberger&rdquo;</span></div>
+      </div>
+      <div class="mini">
+        <span class="native">Mozartkugel</span>
+        <h3>Mozart Chocolate Ball</h3>
+        <p>Pistachio marzipan and nougat dipped in dark chocolate. The silver-and-blue &ldquo;Original Salzburger Mozartkugel&rdquo; is still hand-made, and sold only at Café-Konditorei Fürst, which invented it in 1890. The red-gold factory version is sold everywhere.</p>
+        <div class="tags"><span class="tag route">📍 27 Dec Salzburg: Fürst is at Alter Markt / Brodgasse, a few steps off your Mozartplatz &rarr; Getreidegasse route</span><span class="tag gap">⚠️ Not slotted yet. 10 minutes, good gift</span></div>
+      </div>
+      <div class="mini">
+        <span class="native">Reinanke &middot; Saibling &middot; Forelle</span>
+        <h3>Salzkammergut Lake Fish</h3>
+        <p>Whitefish, Arctic char and trout from Lake Hallstatt and the Wolfgangsee, pan-fried in brown butter (&ldquo;Müllerin&rdquo;) or smoked. The regional speciality of your St. Wolfgang base.</p>
+        <div class="tags"><span class="tag plan">🍽️ 29 Dec: Rössl (smoked char, char fillet, whole trout) or PAUL (Wolfgangsee trout &amp; char)</span><span class="tag plan">🍽️ Dorf-Alm, 28 Dec: house-smoked trout</span><span class="tag route">📍 Hallstatt lunch, 29 Dec (not booked): Seewirt Zauner is the known fish specialist</span></div>
+      </div>
+      <div class="mini">
+        <span class="native">Gulasch</span>
+        <h3>Austrian Goulash</h3>
+        <p>A rich paprika-onion beef stew from the Habsburg kitchen, served with a bread dumpling or roll. Gulaschsuppe is the soup version.</p>
+        <div class="tags"><span class="tag plan">🍽️ Dorf-Alm, 28 Dec: Rindsgulasch &amp; Gulaschsuppe</span><span class="tag plan">🍽️ PAUL, 29 Dec: veal cream goulash</span><span class="tag plan">🍽️ Kotnik, 25 Dec: game goulash</span></div>
+      </div>
+      <div class="mini">
+        <span class="native">Rindsuppe mit Frittaten / Leberknödel</span>
+        <h3>Clear Beef Soup</h3>
+        <p>The default Austrian starter: a clear beef broth with sliced pancake strips (Frittaten), a liver dumpling, or a Kaspressknödel.</p>
+        <div class="tags"><span class="tag plan">🍽️ Dorf-Alm 28 Dec, Rössl and PAUL 29 Dec, Kotnik 25 Dec: on every menu</span></div>
+      </div>
+      <div class="mini">
+        <span class="native">Backhendl</span>
+        <h3>Austrian Fried Chicken</h3>
+        <p>Breaded, deep-fried chicken, Viennese-schnitzel style. The Styrian salad version adds pumpkin-seed oil, a dark-green, nutty oil worth tasting on its own.</p>
+        <div class="tags"><span class="tag plan">🍽️ PAUL, 29 Dec: pumpkin-seed crust (&euro;24)</span><span class="tag plan">🍽️ Dorf-Alm, 28 Dec: Steirischer Backhendlsalat</span></div>
+      </div>
+      <div class="mini">
+        <span class="native">Zwiebelrostbraten</span>
+        <h3>Onion Roast Beef</h3>
+        <p>A seared beef steak in gravy, buried under crispy fried onions: a Viennese Wirtshaus classic.</p>
+        <div class="tags"><span class="tag plan">🍽️ PAUL, 29 Dec (&euro;28)</span></div>
+      </div>
+      <div class="mini">
+        <span class="native">Palatschinken</span>
+        <h3>Austrian Crêpes</h3>
+        <p>Thin pancakes rolled around apricot jam (Marille) or curd. Palačinke in Slovenia.</p>
+        <div class="tags"><span class="tag plan">🍽️ Dorf-Alm, 28 Dec: Marillenpalatschinken (&euro;7.90)</span><span class="tag plan">🍽️ Kotnik, 25 Dec: palačinke with chocolate, walnuts or jam</span></div>
+      </div>
+      <div class="mini">
+        <span class="native">Topfenknödel</span>
+        <h3>Curd Dumplings</h3>
+        <p>Light dumplings of fresh curd cheese rolled in buttery breadcrumbs. At PAUL they get a seasonal gingerbread twist.</p>
+        <div class="tags"><span class="tag plan">🍽️ PAUL, 29 Dec: Lebkuchen-Topfenknödel with baked apple (&euro;13)</span></div>
+      </div>
+      <div class="mini">
+        <span class="native">Kaspressknödel &middot; Brettljause</span>
+        <h3>Hut Food: Cheese Dumplings &amp; Cold-Cut Board</h3>
+        <p>Flattened, pan-fried dumplings of bread and mountain cheese, served in broth or with salad. The Brettljause is a wooden board of Speck, sausage, cheese and pickles. Both are mountain-hut staples.</p>
+        <div class="tags"><span class="tag plan">🍽️ PAUL, 29 Dec: consommé with Kaspressknödel; &ldquo;Wirtshaus Tapas&rdquo; board</span><span class="tag maybe">❔ Hochwurzen huts, 26 Dec: Hochwurzenhütte, Hochwurzenalm, Seiterhütte or Tauernalm (menus not confirmed)</span></div>
+      </div>
+      <div class="mini">
+        <span class="native">Germknödel</span>
+        <h3>Steamed Yeast Dumpling</h3>
+        <p>A huge, fluffy yeast dumpling filled with plum jam (Powidl), doused in melted butter and topped with poppy seeds and sugar. The ultimate après-ski dessert.</p>
+        <div class="tags"><span class="tag maybe">❔ Hochwurzen huts, 26 Dec (typical, not confirmed)</span><span class="tag gap">⚠️ Not on any confirmed menu. Fix: stop at a hut mid-run on 26 Dec</span></div>
+      </div>
+      <div class="mini">
+        <span class="native">Käsekrainer &middot; Würstelstand</span>
+        <h3>Cheese-Filled Sausage</h3>
+        <p>A smoked pork sausage with pockets of melting cheese, served at Vienna's sausage stands with mustard and a roll. Peak Vienna street food.</p>
+        <div class="tags"><span class="tag market">🎄 Vienna Silvesterpfad, 31 Dec: listed among the stand classics on the trail</span></div>
+      </div>
+      <div class="mini">
+        <span class="native">Maroni &middot; Erdäpfelpuffer</span>
+        <h3>Chestnuts &amp; Potato Fritters</h3>
+        <p>Roasted chestnuts and crisp fried potato pancakes, the two classic hot snacks at Austrian winter stalls.</p>
+        <div class="tags"><span class="tag market">🎄 Salzburg 27 Dec and Vienna 31 Dec markets</span></div>
+      </div>
+      <div class="mini">
+        <span class="native">Raclettebrot</span>
+        <h3>Raclette Bread</h3>
+        <p>Melted raclette cheese scraped over bread, optionally with bacon. Staff at the stall suggest cranberry jam on top.</p>
+        <div class="tags"><span class="tag market">🎄 Salzburg Christkindlmarkt, 27 Dec (e.g. the &ldquo;Speck Willi&rdquo; stall)</span></div>
+      </div>
+      <div class="mini">
+        <span class="native">Lebkuchen &middot; Vanillekipferl</span>
+        <h3>Gingerbread &amp; Christmas Cookies</h3>
+        <p>Honey-spice gingerbread and the crescent-shaped vanilla-almond Vanillekipferl, the signature Austrian Christmas biscuit.</p>
+        <div class="tags"><span class="tag market">🎄 Salzburg, 27 Dec: gingerbread stall in front of the Cathedral</span></div>
+      </div>
+      <div class="mini">
+        <span class="native">Kiachl</span>
+        <h3>Fried Dough with Sauerkraut</h3>
+        <p>A puffy fried dough disc from the Alpine countryside, eaten either with sauerkraut or with cranberry jam and icing sugar.</p>
+        <div class="tags"><span class="tag maybe">❔ Not guaranteed. Sometimes at Alpine Christmas markets, and at a stand in Salzburg's Old Town</span></div>
+      </div>
+      <div class="mini">
+        <span class="native">Wiener Melange</span>
+        <h3>Viennese Coffee</h3>
+        <p>Espresso with steamed milk and milk foam, served on a silver tray with a glass of water. The Vienna coffee-house ritual.</p>
+        <div class="tags"><span class="tag route">📍 31 Dec: pair with the Sachertorte at Café Sacher</span><span class="tag gap">⚠️ Not slotted yet</span></div>
+      </div>
+    </div>
   </div>
 
-  <div class="foot">Slovenia / Austria Trip &middot; food reference card &middot; all photos via Wikimedia Commons</div>
+  <div class="foot">Slovenia / Austria Trip &middot; food reference card &middot; photos via Wikimedia Commons &middot; menus checked Dec 2026: Kotnik (price list from Jun 2026), Magic Story (online preview only; its &ldquo;Grandma's Homemade Feast&rdquo; section was not readable), Merjasec (vogel.si), Stiftskeller (Schlemmer Atlas listing), Jenneralm (winter 2023 card), Dorf-Alm, PAUL &amp; Rössl (current cards); Hochwurzen huts not published online. Menus change, so treat the &euro; prices as indicative.</div>
 </div>
 </body>
 </html>
