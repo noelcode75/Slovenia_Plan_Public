@@ -49,6 +49,7 @@
   tr.stayrow:hover td { background:var(--stay-hover); }
   tr.transitrow td { background:var(--transit-bg); font-size:13px; color:var(--sub); }
   tr.transitrow:hover td { background:var(--transit-hover); }
+  tr.done td { text-decoration:line-through; opacity:.55; }
   .staytag { font-size:16px; }
   .nights { color:var(--sub); font-size:12px; }
   .card li.total { border-top:2px solid var(--line); border-bottom:none; margin-top:4px; padding-top:10px; font-weight:700; font-size:15px; }
@@ -66,7 +67,7 @@
   <table>
     <thead><tr><th>Day</th><th>Base</th><th>Highlight / Transit / Stay</th><th style="text-align:right">Cost EUR</th><th style="text-align:right">Cost SGD</th></tr></thead>
     <tbody>
-    <tr>
+    <tr class="done">
       <td><div class="daycell"><span class='daynum'>D0</span><span class="date">14 Dec (Mon)</span></div></td>
       <td><span class="basebadge" style="background:#374151">Pre-Departure</span></td>
       <td>EES Registration (all 4 pax) — on arrival at Frankfurt, one registration covers Germany + Slovenia + Austria<div class='todo'>⚠️ TODO: Register at the Frankfurt kiosk or border desk on 17 Dec — have all 4 passports ready; face photo + fingerprints taken there (no fingerprints under 12). Nothing to do in Singapore.</div></td>
@@ -80,42 +81,42 @@
       <td class="cost">—</td>
       <td class="cost">—</td>
     </tr>
-    <tr class="transitrow">
+    <tr class="done transitrow">
       <td><div class="daycell"><span class='daynum'>D1</span><span class="staytag">✈️</span><span class="date">17 Dec (Thu)</span></div></td>
       <td><span class="basebadge" style="background:#6b7280">&rarr; Frankfurt</span></td>
       <td>SQ326, Singapore Airlines (Airbus A380-800), Economy (X) · SIN Changi T3 12:55 → FRA Frankfurt Intl T1 19:30, 17 Dec (Thu), 13h35m · Confirmed<br>🧳 Checked bag: 2 pax Economy Saver (KrisFlyer award) 30 kg · 2 pax Economy Value 25 kg</td>
       <td class="cost">€1,667.21<span class="incl" title="Included in booked total">*</span></td>
       <td class="cost">S$2,450.80<span class="incl" title="Included in booked total">*</span></td>
     </tr>
-    <tr class="stayrow">
+    <tr class="done stayrow">
       <td><div class="daycell"><span class="staytag">🏨</span><span class="date">17 Dec&rarr;18 Dec <span class='nights'>(1 night)</span></span></div></td>
       <td><span class="basebadge" style="background:#6b7280">Frankfurt</span></td>
       <td>Hey Lou Hotel, Frankfurt Airport &mdash; Hey Lou Hotel, Frankfurt Airport (no breakfast, free airport transfer). Shuttle pickup: Terminal 1, Arrival Level, Exit 5, Area B, Level 1 @ 20:20 <a class="link" href="https://fra.heylouhotels.com/de/flughafen-shuttleservice/" target="_blank" rel="noopener">🔗</a><div class='todo'>⚠️ TODO: SQ326 lands 19:30 and EES queues could miss the 20:20 shuttle — check later shuttle times with Hey Lou.</div></td>
       <td class="cost">€95.64<span class="incl" title="Included in booked total">*</span></td>
       <td class="cost">S$140.59<span class="incl" title="Included in booked total">*</span></td>
     </tr>
-    <tr class="transitrow">
+    <tr class="done transitrow">
       <td><div class="daycell"><span class='daynum'>D2</span><span class="staytag">✈️</span><span class="date">18 Dec (Fri)</span></div></td>
       <td><span class="basebadge" style="background:#16a34a">&rarr; Ljubljana</span></td>
       <td>LH1458, Lufthansa (Airbus A319), Economy · FRA Frankfurt Intl T1 08:55 → LJU Ljubljana 10:05, 18 Dec (Fri) · Confirmed<br>⚠️ 🧳 Economy Light, <b>0 checked bags</b> on all 4 tickets (8 kg carry-on + personal item only). Add 4 × 23 kg bags online before 18 Dec, and pack the SQ/TK bags down to 23 kg.</td>
       <td class="cost">€707.34<span class="incl" title="Included in booked total">*</span></td>
       <td class="cost">S$1,039.79<span class="incl" title="Included in booked total">*</span></td>
     </tr>
-    <tr class="transitrow">
+    <tr class="done transitrow">
       <td><div class="daycell"><span class="staytag">🚗</span><span class="date">18 Dec→31 Dec (13 Days)</span></div></td>
       <td><span class="basebadge" style="background:#16a34a">&rarr; Ljubljana</span></td>
       <td>Rental car pickup: Toyota Corolla Touring Sports wagon or similar (automatic, class CWAR), Enterprise (via Trip.com) Ljubljana Airport, in terminal. Pick-up Fri 18 Dec 10:00am; drop-off Thu 31 Dec 10:00am Vienna Airport (Parking Garage 4). Prepaid S$923.18 (rental, basic cover); pay at pick-up &asymp;S$595.95 (&euro;350 one-way drop charge + VAT).<br>⚠️ Basic cover only: damage/theft excess &euro;1,200. Buy Enterprise's zero-excess cover at the counter (price TBC).<br>⚠️ Tell the counter you are driving into Austria and Germany (cross-border fee may apply). <a class="link" href="https://maps.google.com/?q=Airport+Ljubljana+Zgornji+Brnik+130A,+4210+Brnik,+Slovenia" target="_blank" rel="noopener">🔗</a></td>
       <td class="cost">€1,088.46<span class="incl" title="Included in booked total">*</span></td>
       <td class="cost">S$1,519.13<span class="incl" title="Included in booked total">*</span></td>
     </tr>
-    <tr>
+    <tr class="done">
       <td><div class="daycell"><span class="date">18 Dec (Fri)</span></div></td>
       <td><span class="basebadge" style="background:#16a34a">Ljubljana</span></td>
       <td><strong style="color:#dc2626">Lake Bled &amp; Bled Castle Day Trip</strong> (from airport, ~30min drive; return to Ljubljana Airbnb ~35min) &mdash; park at Bled Castle (&euro;2.50/hr), castle ticket covers Museum, Chapel, Printing exhibit, Wine cellar, viewpoints; lunch at the castle (no restaurants lakeside unless walking ~1km to town); free time by the lake, leave by 4pm (sunset ~5pm). All stops, schedule, ticket prices &amp; photos <a class="link" href="bled_plan.html" target="_blank" rel="noopener">Plan card</a></td>
       <td class="cost">€76<span class="plan" title="Planned, not yet booked">†</span></td>
       <td class="cost">S$111.72<span class="plan" title="Planned, not yet booked">†</span></td>
     </tr>
-    <tr class="stayrow">
+    <tr class="done stayrow">
       <td><div class="daycell"><span class="staytag">🏨</span><span class="date">18 Dec&rarr;21 Dec <span class='nights'>(3 nights)</span></span></div></td>
       <td><span class="basebadge" style="background:#16a34a">Ljubljana</span></td>
       <td> <a class="link" href="https://www.airbnb.com.sg/rooms/841786988358528692" target="_blank" rel="noopener">Home in Radovljica (Airbnb, hosted by Andrej)</a> &mdash; Radovljica, Slovenia</td>
