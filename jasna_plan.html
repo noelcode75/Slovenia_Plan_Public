@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lake Jasna Plan</title>
+<style>
+  :root{
+    --bg:#f3f1ea; --fg:#2b2822; --muted:#6b665c; --accent:#1f5c4e; --accent-soft:#e3ece7; --line:#dcd7c9;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#1b1d1b; --fg:#ece8df; --muted:#9a958a; --accent:#7fcfb6; --accent-soft:#23312c; --line:#3a3c38; }
+  }
+  *{box-sizing:border-box}
+  body{margin:0; background:var(--bg); color:var(--fg); font-family:'Segoe UI',system-ui,sans-serif; padding:32px 16px;}
+  .wrap{max-width:860px; margin:0 auto; display:flex; flex-direction:column; gap:28px;}
+  .eyebrow{font-family:'Consolas',monospace; font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:var(--muted);}
+  h1{font-size:clamp(28px,5vw,38px); margin:4px 0 6px; font-weight:700;}
+  h2{font-size:21px; margin:0 0 10px; font-weight:700;}
+  .sub{color:var(--muted); font-size:15px; max-width:70ch; margin:0;}
+  .status{display:inline-flex; align-items:center; gap:8px; font-family:'Consolas',monospace; font-size:12px; letter-spacing:.04em; background:var(--accent-soft); color:var(--accent); padding:6px 12px; border-radius:999px; width:fit-content;}
+  .status::before{content:"\25CF"; font-size:10px;}
+  .facts{display:grid; grid-template-columns:repeat(2,1fr); gap:1px; background:var(--line); border:1px solid var(--line); border-radius:10px; overflow:hidden;}
+  .fact{background:var(--bg); padding:14px 16px; min-width:0;}
+  .fact .k{font-family:'Consolas',monospace; font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); margin-bottom:4px;}
+  .fact .v{font-size:15px; line-height:1.4;}
+  @media (max-width:480px){ .facts{grid-template-columns:1fr;} }
+  .note{border-left:3px solid var(--accent); padding:4px 0 4px 16px; font-size:14px; color:var(--muted); line-height:1.6;}
+  .foot{font-family:'Consolas',monospace; font-size:11.5px; color:var(--muted); border-top:1px solid var(--line); padding-top:14px;}
+  a{color:var(--accent); text-decoration-color:var(--line);}
+  .gallery{display:flex; flex-direction:column; gap:14px;}
+  figure{margin:0; display:flex; gap:16px; border:1px solid var(--line); border-radius:12px; overflow:hidden; background:var(--accent-soft); min-width:0;}
+  figure img{width:220px; height:160px; object-fit:cover; display:block; flex:0 0 auto;}
+  figcaption{padding:14px 16px 14px 0; font-size:13.5px; color:var(--fg); line-height:1.5; display:flex; flex-direction:column; justify-content:center; gap:4px;}
+  figcaption .time{font-family:'Consolas',monospace; font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted);}
+  figcaption .desc{color:var(--muted); font-size:13px;}
+  @media (max-width:560px){ figure{flex-direction:column;} figure img{width:100%; height:180px;} figcaption{padding:12px 14px;} }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div>
+    <div class="eyebrow">Photo stop &middot; Kranjska Gora base</div>
+    <h1>Lake Jasna</h1>
+    <p class="sub">A turquoise alpine lake just south of Kranjska Gora, where the Vr&scaron;i&#269; road begins to climb. In winter it is a snowy photo stop with the Zlatorog (golden-horned chamois) statue on the north shore, with an optional walk along the Pi&scaron;nica stream.</p>
+  </div>
+
+  <div class="note"><b>Reference site:</b> <a href="https://kranjska-gora.si/en/attractions/jasna-lake" target="_blank" rel="noopener">kranjska-gora.si &mdash; Jasna Lake</a></div>
+
+  <div class="status">Easy stop &mdash; 20&ndash;30 min lake loop; 1.5&ndash;2h with the Pi&scaron;nica walk</div>
+
+  <div class="facts">
+    <div class="fact"><div class="k">Best parking (north lot)</div><div class="v">Paid lot on the <b>north</b> side of the lake, by Jasna Chalet Resort. Closest to the Zlatorog statue (on a large rock on the north shore). Open 24h, card payment only (Visa/Mastercard/Maestro). Fills up on weekends.</div></div>
+    <div class="fact"><div class="k">Backup parking (south lot)</div><div class="v">Larger paid lot (&approx;120 spaces) on the <b>south</b> side of the lake. Open 5:00&ndash;24:00, no parking midnight&ndash;5:00. A few minutes' walk to the water.</div></div>
+    <div class="fact"><div class="k">Parking prices*</div><div class="v">North: &euro;1.50 first hour, &euro;2.50 each extra hour, &euro;24/day, &euro;15 for 20:00&ndash;08:00. South: &euro;1.20 first hour, &euro;2 each extra hour, &euro;15/day max. <i>*Published late 2024 &mdash; check the machine.</i></div></div>
+    <div class="fact"><div class="k">Free option</div><div class="v">Park in Kranjska Gora centre (free public lots) and walk &approx;20 min, nearly flat, along the Vr&scaron;i&scaron;ka cesta sidewalk or the path beside the Pi&scaron;nica stream. A few roadside pull-offs along the main road were also reported, but check the signs for time limits.</div></div>
+    <div class="fact"><div class="k">From the stay</div><div class="v">&approx;5 min drive south from Kranjska Gora centre on road 206 (the Vr&scaron;i&#269; road). The lake is right on the road; you can't miss it.</div></div>
+    <div class="fact"><div class="k">Entry fee</div><div class="v">Free (lake and paths). Only parking is paid.</div></div>
+  </div>
+
+  <div>
+    <h2>Parking &mdash; where exactly</h2>
+    <p style="font-size:14.5px; line-height:1.6; margin:0;">
+      Drive south out of Kranjska Gora on road 206 toward Vr&scaron;i&#269;. The lake sits right beside the road, and the Vr&scaron;i&#269; road starts climbing just past its northern shore. <b>Take the north lot first</b>: it is beside Jasna Chalet Resort, on the north side of the lake, and the Zlatorog statue stands on the rock just by it. If it is full, continue to the <b>south lot</b> (120 spaces) and walk the lakeside path round to the statue. No source gives an exact walking distance, but both lots are described as a few minutes from the water. Pay with a <b>card</b> at the north machine (bring a coin backup for the south one); keep the ticket in the car.
+    </p>
+    <p style="font-size:14.5px; line-height:1.6; margin:10px 0 0;">
+      The north lot is reported to fill first, especially on weekends, and it is Christmas Eve. Arrive before about 10:00, or if you go in the afternoon, expect to use the south lot or walk from town.
+    </p>
+  </div>
+
+  <div>
+    <h2>The Pi&scaron;nica snowshoe walk &mdash; read first</h2>
+    <p style="font-size:14.5px; line-height:1.6; margin:0;">
+      The Pi&scaron;nica valley forest path starts near the lake. <b>If you park at the lake you must walk about 100 m back toward Kranjska Gora to find the valley path</b>, which is easy to miss. Komoot lists a Kranjska Gora &ndash; Jasna loop of about 4.5 km (&approx;1h) and a Pi&scaron;nica Valley &ndash; town centre loop of about 6.2 km (&approx;1h40, +70 m, rated easy).
+    </p>
+    <p style="font-size:14.5px; line-height:1.6; margin:10px 0 0;">
+      Caution: one source (Trekhunt) says the Pi&scaron;nica valley hike is <b>not recommended in winter</b>, and warns against going in the dark or bad weather. I found no snowshoe route specific to the valley; the dashboard line "self-guided snowshoe walk" is not confirmed. Check snow depth and the path on the day, and treat the lake loop as the fallback.
+    </p>
+  </div>
+
+  <div class="note">
+    <b>Winter notes:</b> The lake often freezes, but no source says the ice is checked for safety &mdash; <b>don't walk on it</b>. The Vr&scaron;i&#269; pass road above the lake is usually closed by snow from about November to May, so don't plan to drive past the lake. Rental kiosks are closed outside the warm season, and there is no winter bus. No source says whether the lots are ploughed, so wear grippy boots.
+  </div>
+
+  <div class="foot">Slovenia / Austria Trip &middot; Kranjska Gora reference card &middot; compiled from web guides (Moon &amp; Honey, Outdoor Slovenia, Tips in Slovenia, Komoot, Trekhunt, SummitPost) &mdash; prices and rules unverified on site</div>
+</div>
+</body>
+</html>
