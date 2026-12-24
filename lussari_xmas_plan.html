@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Monte Lussari Christmas Day Trip Plan</title>
+<style>
+  :root{
+    --bg:#f3f1ea; --fg:#2b2822; --muted:#6b665c; --accent:#1f5c4e; --accent-soft:#e3ece7; --line:#dcd7c9;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#1b1d1b; --fg:#ece8df; --muted:#9a958a; --accent:#7fcfb6; --accent-soft:#23312c; --line:#3a3c38; }
+  }
+  *{box-sizing:border-box}
+  body{margin:0; background:var(--bg); color:var(--fg); font-family:'Segoe UI',system-ui,sans-serif; padding:32px 16px;}
+  .wrap{max-width:860px; margin:0 auto; display:flex; flex-direction:column; gap:28px;}
+  .eyebrow{font-family:'Consolas',monospace; font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:var(--muted);}
+  h1{font-size:clamp(28px,5vw,38px); margin:4px 0 6px; font-weight:700;}
+  h2{font-size:21px; margin:0 0 10px; font-weight:700;}
+  .sub{color:var(--muted); font-size:15px; max-width:70ch; margin:0;}
+  .status{display:inline-flex; align-items:center; gap:8px; font-family:'Consolas',monospace; font-size:12px; letter-spacing:.04em; background:var(--accent-soft); color:var(--accent); padding:6px 12px; border-radius:999px; width:fit-content;}
+  .status::before{content:"\25CF"; font-size:10px;}
+  .facts{display:grid; grid-template-columns:repeat(2,1fr); gap:1px; background:var(--line); border:1px solid var(--line); border-radius:10px; overflow:hidden;}
+  .fact{background:var(--bg); padding:14px 16px; min-width:0;}
+  .fact .k{font-family:'Consolas',monospace; font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); margin-bottom:4px;}
+  .fact .v{font-size:15px; line-height:1.4;}
+  @media (max-width:480px){ .facts{grid-template-columns:1fr;} }
+  table.stops{width:100%; border-collapse:collapse; font-size:14px;}
+  table.stops th{text-align:left; font-family:'Consolas',monospace; font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); padding:0 8px 8px 0; border-bottom:1px solid var(--line);}
+  table.stops td{padding:10px 8px 10px 0; border-bottom:1px solid var(--line); vertical-align:top; line-height:1.5;}
+  table.stops tr:last-child td{border-bottom:none;}
+  .note{border-left:3px solid var(--accent); padding:4px 0 4px 16px; font-size:14px; color:var(--muted); line-height:1.6;}
+  .foot{font-family:'Consolas',monospace; font-size:11.5px; color:var(--muted); border-top:1px solid var(--line); padding-top:14px;}
+  a{color:var(--accent); text-decoration-color:var(--line);}
+  .gallery{display:flex; flex-direction:column; gap:14px;}
+  figure{margin:0; display:flex; gap:16px; border:1px solid var(--line); border-radius:12px; overflow:hidden; background:var(--accent-soft); min-width:0;}
+  figure img{width:220px; height:160px; object-fit:cover; display:block; flex:0 0 auto;}
+  figcaption{padding:14px 16px 14px 0; font-size:13.5px; color:var(--fg); line-height:1.5; display:flex; flex-direction:column; justify-content:center; gap:4px;}
+  figcaption .time{font-family:'Consolas',monospace; font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted);}
+  figcaption .desc{color:var(--muted); font-size:13px;}
+  @media (max-width:560px){ figure{flex-direction:column;} figure img{width:100%; height:180px;} figcaption{padding:12px 14px;} }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div>
+    <div class="eyebrow">Day trip to Italy &middot; Fri 25 Dec 2026 &middot; Kranjska Gora base</div>
+    <h1>Monte Santo di Lussari &mdash; Christmas Day</h1>
+    <p class="sub">Lago del Predil first, then the gondola up to the snowy pilgrimage village for the 12:00 Christmas mass and an Italian lunch on the summit. The Slizza gorge is closed, so the Fusine Lakes are the optional last stop on the way home.</p>
+  </div>
+
+  <div class="note"><b>Reference sites:</b> <a href="https://www.turismofvg.it/montagna/infoneve" target="_blank" rel="noopener">turismofvg.it Infoneve</a> (live lift status) &middot; <a href="https://www.turismofvg.it/it/montagna365/skipass/pedoni" target="_blank" rel="noopener">turismofvg.it</a> (walker fares) &middot; <a href="https://www.diocesiudine.it/monte-lussari-le-sante-messe-nel-periodo-invernale/" target="_blank" rel="noopener">diocesiudine.it</a> (mass times) &middot; <a href="https://rifugioalconvento.it/ristorante/" target="_blank" rel="noopener">rifugioalconvento.it</a> (lunch)</div>
+
+  <div class="status">DRAFT &mdash; three calls to make before you go</div>
+
+  <div>
+    <h2>Before you go</h2>
+    <ol style="font-size:14.5px; line-height:1.6; margin:0; padding-left:20px;">
+      <li><b>Rental car:</b> call Enterprise Ljubljana Airport, &#9742; +386 30 208 881 (07:00&ndash;23:00). The voucher declares only Austria and Germany, so <b>ask them to add Italy</b>. Undeclared border crossings can be fined.</li>
+      <li><b>Lunch:</b> call Da Jure, &#9742; +39 338 1781133. Ask if they serve lunch on 25 Dec and book 4 seats for 13:00.</li>
+      <li><b>Gondola:</b> check the live status in the morning or call &#9742; +39 0428 653915. Strong wind can stop it.</li>
+    </ol>
+  </div>
+
+  <div class="facts">
+    <div class="fact"><div class="k">Is it open on 25 Dec?</div><div class="v"><b>Gondola:</b> in season (5 Dec &ndash; 29 Mar) and running through the Christmas holidays. No separate 25 Dec timetable found.<br><b>Mass:</b> yes, daily at 12:00 from 20 Dec to 6 Jan.<br><b>Lago del Predil:</b> open access.<br><b>Slizza gorge:</b> closed.</div></div>
+    <div class="fact"><div class="k">Gondola hours</div><div class="v">Usually <b>09:00&ndash;16:00</b>, weather permitting. &approx;10&ndash;15 min each way. Confirm the last ride down at the ticket office.</div></div>
+    <div class="fact"><div class="k">Gondola price</div><div class="v">Return <b>&euro;20</b> adult / &euro;10 reduced. <b>&euro;80 for 4</b>, or &euro;70 if one of you was born in 2008 or later (bring ID).</div></div>
+    <div class="fact"><div class="k">Parking</div><div class="v">Free at the gondola valley station in Camporosso, a few metres from the ticket office. It fills on holidays, so arrive by 10:15.</div></div>
+    <div class="fact"><div class="k">Weather at the top (forecast 24 Dec)</div><div class="v">About &minus;1 to &minus;2&nbsp;&deg;C, overcast, a trace of snow around 11:00&ndash;12:00, gusts up to 20 km/h.</div></div>
+    <div class="fact"><div class="k">Bring</div><div class="v">Passports, snow boots with grip, warm layers, some cash. Winter tyres are needed, and lakeside car parks can be icy.</div></div>
+  </div>
+
+  <div>
+    <h2>Schedule</h2>
+    <table class="stops">
+      <tr><th>Time</th><th>Stop</th></tr>
+      <tr><td style="white-space:nowrap; padding-right:16px;">08:30</td><td>Leave Kranjska Gora. Drive via Rate&#269;e and Fusine to Tarvisio, then south on the SS54 (&approx;45 min)</td></tr>
+      <tr><td style="white-space:nowrap; padding-right:16px;">09:15&ndash;09:50</td><td><b>Lago del Predil</b>: park at the north end and take a short shore walk. The full loop takes &approx;2h30, so skip it</td></tr>
+      <tr><td style="white-space:nowrap; padding-right:16px;">09:50</td><td>Drive back through Tarvisio to Camporosso (&approx;25 min)</td></tr>
+      <tr><td style="white-space:nowrap; padding-right:16px;">10:15</td><td><b>Park at the Lussari gondola</b> and buy return tickets. <b>Ask for the time of the last ride down</b></td></tr>
+      <tr><td style="white-space:nowrap; padding-right:16px;">10:30</td><td><b>Gondola up</b> (&approx;10&ndash;15 min plus any queue)</td></tr>
+      <tr><td style="white-space:nowrap; padding-right:16px;">10:45&ndash;11:35</td><td>Short uphill walk to the village, photos and a hot drink</td></tr>
+      <tr><td style="white-space:nowrap; padding-right:16px;">11:40</td><td>Take seats in the church</td></tr>
+      <tr><td style="white-space:nowrap; padding-right:16px;">12:00</td><td><b>Christmas mass</b>, Santuario del Monte Lussari (&approx;1h)</td></tr>
+      <tr><td style="white-space:nowrap; padding-right:16px;">13:00&ndash;14:30</td><td><b>Italian lunch</b> at Da Jure, a few steps below the church</td></tr>
+      <tr><td style="white-space:nowrap; padding-right:16px;">14:45</td><td><b>Gondola down</b> (&approx;10&ndash;15 min), well before the usual 16:00 close</td></tr>
+      <tr><td style="white-space:nowrap; padding-right:16px;">15:25&ndash;16:05</td><td><i>(Optional, only if the road is clear)</i> <b>Fusine Lakes</b>, on the way home. This replaces the closed Slizza gorge</td></tr>
+      <tr><td style="white-space:nowrap; padding-right:16px;">&approx;16:35</td><td>Back in Kranjska Gora (&approx;15:45 without Fusine), in time for the 18:00 Kotnik dinner</td></tr>
+    </table>
+  </div>
+
+  <div>
+    <h2>Stops &mdash; tickets, parking &amp; GPS</h2>
+    <div style="overflow-x:auto;">
+    <table class="stops">
+      <tr><th>Stop</th><th>Time</th><th>Ticket</th><th>Parking / GPS</th></tr>
+      <tr><td><b>Lago del Predil</b><br><span style="color:var(--muted)">Lake at 969 m, usually frozen in winter. Stay off the ice</span></td><td>09:15</td><td>Open access, free</td><td>Lakeside by Chalet al Lago: <a href="https://www.google.com/maps?q=46.42706,13.56632" target="_blank" rel="noopener">46.42706, 13.56632</a><br><span style="color:var(--muted)">One lakeside lot is mapped as paid, so bring coins. Free lot just north: <a href="https://www.google.com/maps?q=46.43107,13.56755" target="_blank" rel="noopener">46.43107, 13.56755</a></span></td></tr>
+      <tr><td><b>Telecabina Monte Lussari</b>, Camporosso<br><span style="color:var(--muted)">805 m &rarr; &approx;1,790 m, 8-seat cabins. &#9742; +39 0428 653915</span></td><td>10:15 up<br>14:45 down</td><td><b>&euro;20 return</b> / &euro;10 reduced<br>&euro;15 one way / &euro;7.50 reduced</td><td>Free car park at the valley station: <a href="https://www.google.com/maps?q=46.50661,13.53314" target="_blank" rel="noopener">46.50661, 13.53314</a></td></tr>
+      <tr><td><b>Santuario del Monte Lussari</b></td><td>12:00 mass</td><td>Free</td><td>On foot from the top station: <a href="https://www.google.com/maps?q=46.48045,13.52278" target="_blank" rel="noopener">46.48045, 13.52278</a></td></tr>
+      <tr><td><b>Da Jure</b> (Rifugio Locanda al Convento)</td><td>13:00</td><td>&approx;&euro;30&ndash;40 per person (estimate)</td><td>On foot: <a href="https://www.google.com/maps?q=46.48077,13.52217" target="_blank" rel="noopener">46.48077, 13.52217</a></td></tr>
+      <tr><td><b>Fusine Lakes</b> (optional)<br><span style="color:var(--muted)">The road up may be snowy, and the current state is unknown</span></td><td>15:25</td><td>Free, but parking or access may be charged</td><td>Lower lake: <a href="https://www.google.com/maps?q=46.48118,13.67402" target="_blank" rel="noopener">46.48118, 13.67402</a><br>Upper lake: <a href="https://www.google.com/maps?q=46.47553,13.67187" target="_blank" rel="noopener">46.47553, 13.67187</a></td></tr>
+      <tr><td><b>Orrido dello Slizza</b>, Tarvisio</td><td>&mdash;</td><td><b>CLOSED, do not go</b></td><td>&mdash;</td></tr>
+    </table>
+    </div>
+  </div>
+
+  <div>
+    <h2>Italian lunch &mdash; who is open?</h2>
+    <p style="font-size:14.5px; line-height:1.6; margin:0 0 10px;"><b>No restaurant here has confirmed 25 Dec online</b>, so phone before you go. The three summit huts are the best bets because they run with the ski season.</p>
+    <div class="facts">
+    <div class="fact"><div class="k">1st choice &middot; summit</div><div class="v"><b>Da Jure</b> (Rifugio Locanda al Convento)<br>Facebook page says open 7 days a week, December to Easter.<br>&#9742; +39 338 1781133 &middot; +39 0428 63184<br><a href="https://rifugioalconvento.it/ristorante/" target="_blank" rel="noopener">rifugioalconvento.it</a></div></div>
+    <div class="fact"><div class="k">2nd choice &middot; summit</div><div class="v"><b>Rifugio Al Santuario</b><br>Site says open all year. Friulian food: frico, goulash, gnocchi with wild boar rag&ugrave;.<br>&#9742; +39 339 6480729<br><a href="https://www.rifugioalsantuario.it/ristorante-e-bar" target="_blank" rel="noopener">rifugioalsantuario.it</a></div></div>
+    <div class="fact"><div class="k">3rd choice &middot; summit</div><div class="v"><b>Rifugio Monte Lussari</b><br>Listed as open all year, kitchen 11:30&ndash;20:00.<br>&#9742; +39 0428 63242 &middot; +39 331 6813180</div></div>
+    <div class="fact"><div class="k">Valley backup</div><div class="v"><b>Osteria Hladik</b>, Via Romana 33, Tarvisio<br>A directory lists 11:00&ndash;14:30 on 25 Dec, but says holiday hours may vary.<br>&#9742; +39 0428 668343</div></div>
+    </div>
+    <p style="font-size:14px; line-height:1.6; margin:10px 0 0; color:var(--muted);"><b>Skip these:</b> Al Mangart (closed 21&ndash;25 Dec) and Trattoria Miramonti (lists 24 and 26 Dec, not 25).</p>
+  </div>
+
+  <div>
+    <h2>What each stop looks like</h2>
+    <div class="gallery">
+      <figure>
+        <img src="images/predil_winter.jpg" alt="Frozen Lago del Predil with the F&uuml;nfspitz peaks behind">
+        <figcaption><span class="time">09:15</span><b>Lago del Predil</b><span class="desc">Partly frozen lake with the Cinque Punte peaks behind (photo from March) &mdash; free</span></figcaption>
+      </figure>
+      <figure>
+        <img src="images/lussari_village_winter.jpg" alt="Monte Lussari village in snow with walkers and the Julian Alps">
+        <figcaption><span class="time">10:45</span><b>Lussari village</b><span class="desc">Snowy lanes and Julian Alps views, a short walk from the top station &mdash; gondola &euro;20 return</span></figcaption>
+      </figure>
+      <figure>
+        <img src="images/lussari_sanctuary_winter.jpg" alt="Sanctuary of Monte Lussari and village houses in snow">
+        <figcaption><span class="time">12:00</span><b>Santuario del Monte Lussari</b><span class="desc">Christmas mass in the hilltop church; the lunch huts are in the houses around it &mdash; free</span></figcaption>
+      </figure>
+      <figure>
+        <img src="images/fusine_lower_lake.jpg" alt="Lower Fusine Lake with forest and mountains in spring">
+        <figcaption><span class="time">15:25 (optional)</span><b>Fusine Lakes</b><span class="desc">Spring view shown; expect snow and ice in December &mdash; go only if the road is clear</span></figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <div class="note">
+    <b>Slizza gorge:</b> closed by Tarvisio council order 191/2026 (8 Sept 2026) after a rockfall, until further notice. No reopening notice found.<br>
+    <b>If the gondola stops for wind:</b> do Lago del Predil and Fusine, with lunch in Tarvisio. For mass, Kranjska Gora has one at 09:30, so check the lift status before leaving.<br>
+    <b>Clash:</b> this replaces the Ice Kingdom / ice climbing slot in Mojstrana. Cancel that reservation if you go.<br>
+    <b>Less certain:</b> the fares and the Slizza order come from search extracts because the official pages would not load. Mass language is not stated. Drive times are estimates.
+  </div>
+
+  <div class="foot">Slovenia / Austria Trip &middot; Kranjska Gora reference card &middot; updated 24 Dec 2026 &middot; photos via Wikimedia Commons: La cuscus, Johann Jaritz, Mauricio Fadel Argerich (CC BY-SA 4.0), Davide Bon (CC BY 3.0)</div>
+</div>
+</body>
+</html>
